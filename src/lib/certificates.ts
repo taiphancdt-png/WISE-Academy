@@ -1,25 +1,19 @@
 import { createSign } from "node:crypto";
+import { mapRows, normalizeCode } from "./cert-fields";
+import { getCertificate, getSettings, putImage, upsertCertificates } from "./cert-store";
 
-// Certificates are kept by WISE Academy in a Google Sheet (one row per certificate) and the certificate
-// images in Google Drive. The website reads them with a Google service account, so staff manage the data
-// with their own Google accounts: type rows, or import an Excel file into the sheet (File > Import).
+export { normalizeCode };
+
+// Certificates live in Netlify Blobs of this site (src/lib/cert-store.ts) and are managed on the admin page /quan-tri
+// (add / edit, Excel or CSV import, certificate images).
 //
-// Environment (set in the hosting provider, never commit real values):
-//   GOOGLE_SERVICE_ACCOUNT_EMAIL  service account e-mail (share the sheet and the image folder with it, Viewer)
-//   GOOGLE_PRIVATE_KEY            its private key, with "\n" for line breaks
-//   CERT_SHEET_ID                 id of the Google Sheet (the long part of its URL)
-//   CERT_SHEET_RANGE              optional, default "Certificates!A:Z"
-//   CERT_DRIVE_FOLDER_ID          id of the Drive folder holding the certificate images
+// The old source, a Google Sheet + Drive folder, is still asked while the admin page's "Google fallback" is on:
+// a code not yet stored here is looked up there and, when found, copied here with its image. Once everything is
+// imported the fallback is switched off and Google is no longer used.
 //
-// Or, without a service account: deploy docs/certificate-apps-script.gs from the sheet as a web app and set
-//   CERT_APPS_SCRIPT_URL          the web app URL
-//   CERT_APPS_SCRIPT_KEY          the SECRET written in that script
-//
-// Sheet columns are matched by their header in row 1 (any order), using WISE Academy's upload format:
-//   certificate_number | name | program | graduated_date | training_duration | method | facilitator | certificate_image
-// (Vietnamese headers such as "Mã chứng chỉ", "Họ và tên", "Ngày cấp"... are accepted too.)
-// certificate_image only needs the file name of an image in the Drive folder (e.g. "WISELF-K2501-001.jpg"); a Drive
-// link also works. Left empty, the image whose name is the certificate code (any extension) is used.
+// Old source environment (only needed while the fallback is on):
+//   GOOGLE_SERVICE_ACCOUNT_EMAIL, GOOGLE_PRIVATE_KEY, CERT_SHEET_ID, CERT_SHEET_RANGE, CERT_DRIVE_FOLDER_ID
+//   or CERT_APPS_SCRIPT_URL + CERT_APPS_SCRIPT_KEY (docs/certificate-apps-script.gs)
 
 export interface Certificate {
   code: string;
@@ -32,33 +26,8 @@ export interface Certificate {
   imageId: string | null;
 }
 
-// header aliases, compared lower-cased without accents/spaces
-const FIELDS: Record<keyof Omit<Certificate, "imageId"> | "image", string[]> = {
-  code: ["certificate_number", "certificatenumber", "machungchi", "ma", "code"],
-  name: ["name", "hovaten", "hoten", "hocvien"],
-  program: ["program", "chuongtrinh", "khoahoc"],
-  issued: ["graduated_date", "graduateddate", "ngaycap", "ngaytotnghiep", "date"],
-  duration: ["training_duration", "trainingduration", "thoiluong"],
-  method: ["method", "hinhthuc"],
-  facilitator: ["facilitator", "giangvien", "trainer"],
-  image: ["certificate_image", "certificateimage", "anhchungchi", "anh", "image"],
-};
-const key = (h: string) =>
-  h.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z_]/g, "");
-
-// Dates may come as dd/mm/yyyy text or as a spreadsheet serial number.
-function formatDate(v: string): string {
-  const s = v.trim();
-  if (/^\d{5}$/.test(s)) {
-    const d = new Date(Date.UTC(1899, 11, 30) + Number(s) * 86400000);
-    return `${String(d.getUTCDate()).padStart(2, "0")}/${String(d.getUTCMonth() + 1).padStart(2, "0")}/${d.getUTCFullYear()}`;
-  }
-  return s;
-}
-
 const SCOPES = "https://www.googleapis.com/auth/spreadsheets.readonly https://www.googleapis.com/auth/drive.readonly";
 
-export const normalizeCode = (s: string) => s.trim().toUpperCase().replace(/\s+/g, "");
 
 // Drive links come in several shapes: /file/d/<id>/view, open?id=<id>, uc?id=<id>, or the bare id.
 export function driveId(link: string): string | null {
@@ -138,26 +107,6 @@ async function loadRows(): Promise<Certificate[]> {
   return resolved;
 }
 
-// Sheet rows to certificates, with columns matched by header.
-function mapRows(header: string[], body: string[][]) {
-  const headers = header.map(key);
-  const col = (f: keyof typeof FIELDS) => headers.findIndex((h) => FIELDS[f].includes(h));
-  const idx = Object.fromEntries((Object.keys(FIELDS) as (keyof typeof FIELDS)[]).map((f) => [f, col(f)])) as Record<keyof typeof FIELDS, number>;
-  const cell = (r: string[], f: keyof typeof FIELDS) => (idx[f] >= 0 ? String(r[idx[f]] ?? "").trim() : "");
-  return body
-    .filter((r) => cell(r, "code"))
-    .map((r) => ({
-      code: normalizeCode(cell(r, "code")),
-      name: cell(r, "name"),
-      program: cell(r, "program"),
-      issued: formatDate(cell(r, "issued")),
-      duration: cell(r, "duration"),
-      method: cell(r, "method"),
-      facilitator: cell(r, "facilitator").replace(/\s*\/\s*/g, ", "),
-      imageRef: cell(r, "image"),
-    }));
-}
-
 // Image files in the certificate folder, by lower-case name and by name without extension.
 async function listFolder(): Promise<Map<string, string>> {
   const map = new Map<string, string>();
@@ -203,9 +152,8 @@ const DEMO: Certificate = {
   imageId: "demo",
 };
 
-export async function findCertificate(code: string): Promise<Certificate | null> {
-  const c = normalizeCode(code);
-  if (!isConfigured()) return c === DEMO.code ? DEMO : null;
+// The old Google source: one certificate by code (or null).
+async function findInGoogle(c: string): Promise<Certificate | null> {
   if (useScript()) {
     const r = await callScript<{ ok: boolean; headers?: string[]; row?: string[]; imageId?: string | null }>({ code: c });
     if (!r.ok || !r.headers || !r.row) return null;
@@ -215,6 +163,32 @@ export async function findCertificate(code: string): Promise<Certificate | null>
     return { ...cert, imageId: r.imageId || null };
   }
   return (await loadRows()).find((r) => r.code === c) || null;
+}
+
+/** imageId: "blobs" = stored here (served by code), a Drive id = old source, "demo", or null. */
+export async function findCertificate(code: string): Promise<Certificate | null> {
+  const c = normalizeCode(code);
+  const stored = await getCertificate(c);
+  if (stored) {
+    const { imageRef: _r, hasImage, ...cert } = stored; // updatedAt stays: it versions the image URL
+    return { ...cert, imageId: hasImage ? "blobs" : null };
+  }
+  if (!isConfigured()) return c === DEMO.code ? DEMO : null;
+  if (!(await getSettings()).googleFallback) return null;
+  const found = await findInGoogle(c);
+  if (found) await copyHere(found).catch((e) => console.error("[certificate] copy from Google failed", e));
+  return found;
+}
+
+// a certificate found in the old source is kept here from now on, with its image
+async function copyHere(cert: Certificate) {
+  const { imageId, ...rest } = cert;
+  await upsertCertificates([{ ...rest, imageRef: "" }]);
+  if (!imageId) return;
+  const res = await fetchImage(imageId);
+  if (!res) return;
+  const mime = res.headers.get("content-type") || "image/jpeg";
+  await putImage(cert.code, await res.arrayBuffer(), mime, `${cert.code}`);
 }
 
 // Streams a certificate image from Drive; only ids that belong to a certificate row are served.

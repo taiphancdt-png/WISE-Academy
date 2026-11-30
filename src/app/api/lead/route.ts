@@ -1,12 +1,14 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { rateLimited } from "@/lib/rate-limit";
+import { markLeadDelivered, saveLead, type Lead } from "@/lib/cert-store";
 
 // Sends website form submissions (homepage, contact, LSSI interest) straight to WISE's inboxes.
 // Two ways, configured in the hosting environment (never commit real values):
 //   - SMTP: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, optional SMTP_FROM and LEAD_RECIPIENTS (comma-separated);
 //   - otherwise the Google Apps Script web app already used for certificate lookup (CERT_APPS_SCRIPT_URL / _KEY):
 //     it e-mails the lead to its fixed recipients and logs it in the "Leads" tab (docs/certificate-apps-script.gs).
+// Every submission is first saved in Netlify Blobs (see the admin page /quan-tri), so none is lost if mail fails.
 
 export const runtime = "nodejs";
 
@@ -72,13 +74,22 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false, error: "missing_fields" }, { status: 400 });
   }
 
+  const title0 = FORM_TITLES[form];
+  let saved: Lead | null = null;
+  try {
+    saved = await saveLead(title0, rows);
+  } catch (err) {
+    console.error("[lead] could not save the lead", err);
+  }
+  const delivered = () => (saved ? markLeadDelivered(saved).catch(() => {}) : undefined);
+
   const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM, LEAD_RECIPIENTS } = process.env;
   const scriptUrl = envClean(process.env.CERT_APPS_SCRIPT_URL);
   const scriptKey = envClean(process.env.CERT_APPS_SCRIPT_KEY);
   const smtpReady = Boolean(SMTP_HOST && SMTP_USER && SMTP_PASS);
   if (!smtpReady && !(scriptUrl && scriptKey)) {
-    console.error("[lead] neither SMTP nor the Apps Script is configured; submission not sent");
-    return NextResponse.json({ ok: false, error: "not_configured" }, { status: 503 });
+    console.error("[lead] neither SMTP nor the Apps Script is configured; submission only saved");
+    return saved ? NextResponse.json({ ok: true }) : NextResponse.json({ ok: false, error: "not_configured" }, { status: 503 });
   }
 
   const title = FORM_TITLES[form];
@@ -111,10 +122,11 @@ export async function POST(request: Request) {
       });
       const out = (await res.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
       if (!out?.ok) throw new Error(`apps_script_${out?.error || res.status}`);
+      await delivered();
       return NextResponse.json({ ok: true });
     } catch (err) {
       console.error("[lead] send via Apps Script failed", err);
-      return NextResponse.json({ ok: false, error: "send_failed" }, { status: 502 });
+      return saved ? NextResponse.json({ ok: true }) : NextResponse.json({ ok: false, error: "send_failed" }, { status: 502 }); // saved: staff see it on /quan-tri
     }
   }
 
@@ -135,9 +147,10 @@ export async function POST(request: Request) {
       text,
       html,
     });
+    await delivered();
     return NextResponse.json({ ok: true });
   } catch (err) {
     console.error("[lead] send failed", err);
-    return NextResponse.json({ ok: false, error: "send_failed" }, { status: 502 });
+    return saved ? NextResponse.json({ ok: true }) : NextResponse.json({ ok: false, error: "send_failed" }, { status: 502 }); // saved: staff see it on /quan-tri
   }
 }
