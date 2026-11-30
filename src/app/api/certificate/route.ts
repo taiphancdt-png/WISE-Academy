@@ -18,13 +18,13 @@ export async function GET(request: Request) {
   try {
     const cert = await findCertificate(code);
     if (!cert) return NextResponse.json({ ok: false, error: "not_found" }, { status: 404 });
-    const { imageId, ...data } = cert;
+    const { imageId, ...data } = cert as typeof cert & { updatedAt?: string };
     return NextResponse.json(
       {
         ok: true,
         certificate: {
           ...data,
-          image: imageId === "demo" ? "/images/demo-certificate.webp" : imageId ? `/api/certificate/image?id=${imageId}` : null,
+          image: imageId === "demo" ? "/images/demo-certificate.webp" : imageId === "blobs" ? `/api/certificate/image?code=${encodeURIComponent(data.code)}&v=${encodeURIComponent(data.updatedAt || "")}` : imageId ? `/api/certificate/image?id=${imageId}` : null,
         },
       },
       { headers: { "cache-control": "no-store" } },
