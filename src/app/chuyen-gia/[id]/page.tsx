@@ -707,7 +707,7 @@ export default async function ExpertPage({
                     )}
                   </span>
                   <span>
-                    <span className="block text-[10px] font-bold uppercase tracking-wider text-[#C9500E] leading-snug">
+                    <span className="block text-[11px] font-bold uppercase tracking-wider text-[#C9500E] leading-snug">
                       {o.role}
                     </span>
                     <span className="mt-1 block font-semibold text-[#002F5B] group-hover:text-[#F76011] transition-colors">

@@ -62,7 +62,7 @@ export default function ToolkitPage() {
                           )}
                         </div>
                         <div className="p-4 flex flex-col flex-grow">
-                          <span className="text-[10px] font-bold uppercase tracking-wider text-[#C9500E] line-clamp-1">{tool.category}</span>
+                          <span className="text-[11px] font-bold uppercase tracking-wider text-[#C9500E] line-clamp-1">{tool.category}</span>
                           <h3 className="mt-1 text-sm sm:text-base font-semibold text-[#102A43] leading-snug group-hover:text-[#C9500E] transition-colors">
                             {tool.title}
                           </h3>

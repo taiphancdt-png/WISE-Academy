@@ -116,7 +116,7 @@ function CourseAccordionItem({ course, open, onToggle }: { course: Course; open:
           <img src={course.image} alt="" className="hidden sm:block w-20 h-12 rounded-md object-cover shrink-0" loading="lazy" />
         )}
         <span className="flex-grow min-w-0">
-          <span className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-[#486581]">
+          <span className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#486581]">
             <span className="w-2 h-2 rounded-full" style={{ backgroundColor: course.accent_color || "#002F5B" }} />
             {course.badge}
           </span>
@@ -191,7 +191,7 @@ function PractitionerSection({ courses }: { courses: Course[] }) {
                 {ti + 1}
               </span>
               {topic}
-              <span className="text-xs font-medium text-[#829AB1]">{list.length} chương trình</span>
+              <span className="text-xs font-medium text-[#486581]">{list.length} chương trình</span>
             </h3>
             <ul className="space-y-3">
               {list.map((c) => (

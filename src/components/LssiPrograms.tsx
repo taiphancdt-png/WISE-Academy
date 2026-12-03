@@ -209,7 +209,7 @@ export function LssiClients() {
           </div>
         ))}
       </div>
-      <p className="mt-8 text-center text-xs text-[#829AB1]">
+      <p className="mt-8 text-center text-xs text-[#486581]">
         Nguồn: <a href={LSSI_HOME} target="_blank" rel="noopener noreferrer" className="underline hover:text-[#C9500E]">leansixsigmainstitute.org</a>. Logo thuộc quyền sở hữu của các thương hiệu tương ứng.
       </p>
     </div>

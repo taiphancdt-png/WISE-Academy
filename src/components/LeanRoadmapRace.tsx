@@ -121,7 +121,7 @@ function Header({ title, description }: { title: React.ReactNode; description: s
         seen ? "opacity-100 translate-y-0 blur-0" : "opacity-0 translate-y-10 blur-sm motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:blur-0"
       }`}
     >
-      <span className="inline-flex rounded-full px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--rm-accent,#C9500E)] ring-1 ring-current/30 bg-[#F76011]/10">
+      <span className="inline-flex rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--rm-accent,#C9500E)] ring-1 ring-current/30 bg-[#F76011]/10">
         Lộ trình chuyển đổi
       </span>
       {/* heading and description share the same top edge */}

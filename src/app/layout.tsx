@@ -79,8 +79,14 @@ export default function RootLayout({
         />
       </head>
       <body id="top" className="min-h-screen flex flex-col font-sans bg-white text-[#102A43] antialiased">
+        <a
+          href="#noi-dung"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-[#002F5B] focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-white"
+        >
+          Bỏ qua đến nội dung chính
+        </a>
         <Header />
-        <main className="flex-grow">{children}</main>
+        <main id="noi-dung" tabIndex={-1} className="flex-grow focus:outline-none">{children}</main>
         <Footer />
         <ScrollReveal />
         <PhraseKeeper />

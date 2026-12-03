@@ -297,7 +297,7 @@ export default function ConsultingPage() {
               <p className="mt-5 text-xs font-bold uppercase tracking-wider text-[#002F5B]">Công cụ & kỹ thuật</p>
               <ul className="mt-2 flex flex-wrap gap-2">
                 {s.tools.map((t) => (
-                  <li key={t} className="rounded-full border border-[#F76011]/40 bg-[#FFF5EC] px-3 py-1 text-xs font-semibold text-[#C9500E]">
+                  <li key={t} className="rounded-full border border-[#F76011]/40 bg-[#FFF5EC] px-3 py-1 text-xs font-semibold text-[#B8480C]">
                     {t}
                   </li>
                 ))}

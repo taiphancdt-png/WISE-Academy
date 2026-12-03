@@ -258,7 +258,7 @@ export default function HomeClient({
               {rgpdcaSteps.map((step, i) => (
                 <li key={step.name} className="plus-item">
                   <span>
-                    <span className="text-[#F76011] mr-1">{String(i + 1).padStart(2, "0")}.</span> {step.name}
+                    <span className="text-[#C9500E] mr-1">{String(i + 1).padStart(2, "0")}.</span> {step.name}
                     <span className="block text-xs font-normal text-[#486581] mt-0.5">{step.vn}</span>
                   </span>
                 </li>

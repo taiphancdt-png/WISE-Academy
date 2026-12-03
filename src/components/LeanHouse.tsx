@@ -92,7 +92,7 @@ export default function LeanHouse() {
           </p>
         </div>
       </div>
-      <figcaption className="mt-3 text-center text-xs text-[#829AB1]">
+      <figcaption className="mt-3 text-center text-xs text-[#486581]">
         Ngôi nhà Lean: nền tảng cho các chương trình thực hành của WISE Academy
       </figcaption>
     </figure>

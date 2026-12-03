@@ -82,14 +82,16 @@ export default function Header() {
             />
           </Link>
 
-          <div className="hidden lg:flex items-center gap-1 xl:gap-2">
+          {/* the full bar needs about 1200px; narrower screens use the menu button */}
+          <div className="hidden xl:flex items-center gap-1 2xl:gap-2">
             <nav className="flex items-center whitespace-nowrap">
-              {navLinks.map((item) => (
+              {/* "Liên hệ" is the same page as the call-to-action button beside it, so the desktop bar leaves it out */}
+              {navLinks.filter((item) => item.href !== "/lien-he").map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`px-2 xl:px-4 py-2 text-[13px] xl:text-sm font-medium transition-colors ${
-                    isActive(item.href) ? "text-[#F76011]" : "text-[#486581] hover:text-[#002F5B]"
+                  className={`px-2 2xl:px-3 py-2 text-[13px] 2xl:text-sm font-medium transition-colors ${
+                    isActive(item.href) ? "text-[#C9500E]" : "text-[#486581] hover:text-[#002F5B]"
                   }`}
                 >
                   <span className="notranslate" translate="no">
@@ -100,7 +102,7 @@ export default function Header() {
             </nav>
             <Link
               href="/lien-he"
-              className="ml-2 inline-flex items-center bg-[#002F5B] hover:bg-[#F76011] text-white text-[13px] xl:text-sm font-semibold px-4 xl:px-5 py-2.5 rounded-full transition-colors whitespace-nowrap"
+              className="ml-2 inline-flex items-center bg-[#002F5B] hover:bg-[#F76011] text-white text-[13px] 2xl:text-sm font-semibold px-4 2xl:px-5 py-2.5 rounded-full transition-colors whitespace-nowrap"
             >
               <span className="notranslate" translate="no">{ctaLabel}</span>
             </Link>
@@ -108,8 +110,9 @@ export default function Header() {
 
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 text-[#002F5B] hover:text-[#F76011] transition-colors focus:outline-none"
-            aria-label="Toggle navigation menu"
+            className="xl:hidden p-2.5 -mr-2 text-[#002F5B] hover:text-[#F76011] transition-colors"
+            aria-label={mobileMenuOpen ? "Đóng menu" : "Mở menu"}
+            aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
           </button>
@@ -117,14 +120,14 @@ export default function Header() {
 
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6">
+          <div className="xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6">
             <div className="divide-y divide-slate-100">
               {navLinks.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
                   className={`flex items-center justify-between px-2 py-3.5 text-base font-medium ${
-                    isActive(item.href) ? "text-[#F76011]" : "text-[#102A43]"
+                    isActive(item.href) ? "text-[#C9500E]" : "text-[#102A43]"
                   }`}
                 >
                   <span className="notranslate" translate="no">

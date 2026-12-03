@@ -143,7 +143,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
               <div className="flex flex-wrap items-center gap-3 text-xs">
                 <Link
                   href={`/tri-thuc?chu-de=${encodeURIComponent(article.category)}`}
-                  className="font-semibold uppercase tracking-wider text-[#C9500E] bg-[#FFF5EC] hover:bg-[#F76011] hover:text-white px-3 py-1 rounded-full border border-[#F76011]/20 transition-colors"
+                  className="font-semibold uppercase tracking-wider text-[#B8480C] bg-[#FFF5EC] hover:bg-[#F76011] hover:text-white px-3 py-1 rounded-full border border-[#F76011]/20 transition-colors"
                 >
                   {article.category}
                 </Link>
@@ -223,7 +223,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                 <ArrowLeft className="w-4 h-4" />
                 <span>Quay lại danh sách bài viết</span>
               </Link>
-              <span className="text-xs text-slate-400">
+              <span className="text-xs text-slate-500">
                 Nguồn: Viện Đào Tạo & Tư Vấn WISE Academy
               </span>
             </div>
@@ -259,7 +259,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
 
             {/* Fast Consultation Box */}
             <div className="bg-white rounded-2xl p-6 shadow-[0_10px_40px_-8px_rgba(0,30,56,0.10)] space-y-4">
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-[#C9500E] bg-[#FFF5EC] px-2.5 py-0.5 rounded">
+              <span className="text-[11px] font-semibold uppercase tracking-wider text-[#B8480C] bg-[#FFF5EC] px-2.5 py-0.5 rounded">
                 TƯ VẤN TRỰC TIẾP
               </span>
               <h4 className="text-base font-semibold text-[#002F5B]">
@@ -315,7 +315,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                       <h5 className="text-xs font-bold text-[#002F5B] group-hover:text-[#C9500E] transition-colors line-clamp-2 leading-snug">
                         {rel.title}
                       </h5>
-                      <span className="text-[10px] text-slate-400 block">{rel.date}</span>
+                      <span className="text-[11px] text-slate-500 block">{rel.date}</span>
                     </div>
                   </Link>
                 ))}
@@ -362,7 +362,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                       <BookOpen className="w-8 h-8 text-[#FF7A30]" />
                     </div>
                   )}
-                  <span className="absolute top-3 left-3 bg-[#001E38]/85 text-[#FF7A30] text-[10px] font-bold px-2 py-0.5 rounded-full backdrop-blur-sm border border-white/10">
+                  <span className="absolute top-3 left-3 bg-[#001E38]/85 text-[#FF7A30] text-[11px] font-bold px-2 py-0.5 rounded-full backdrop-blur-sm border border-white/10">
                     {art.category}
                   </span>
                 </div>
