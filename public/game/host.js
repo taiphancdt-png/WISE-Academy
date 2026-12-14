@@ -287,7 +287,7 @@ function renderStage(changed) {
       </div>
       ${rev ? revealSummary(s, q) : `<div class="qtime" aria-hidden="true"><div id="qtime" style="width:${(left() / s.duration) * 100}%"></div></div>`}
       ${tilesHtml(rev ? s.dist : null, rev ? q.ans : null)}`; // the counts stay hidden until the answer is revealed, so the shared screen gives nothing away
-    if (changed && !rev) { H.beeped = {}; play(() => music.suspense(left)); }
+    if (changed && !rev) { H.beeped = {}; play(() => music.suspense(left, s.q)); }
     if (changed && rev) {
       play(() => music.fanfare());
       // after the class has seen the answer chart, the ranking opens on its own; the host does not need to click
@@ -335,6 +335,7 @@ function renderStage(changed) {
       </div>`;
     if (changed) H.prevRank = Object.fromEntries((s.board || []).map((b) => [b.id, b.rank]));
     if (changed && fin) play(() => music.champion());
+    if (changed && s.phase === 'leaderboard') play(() => music.board());
   }
 }
 
