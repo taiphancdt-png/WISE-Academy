@@ -5,7 +5,7 @@ const stageEl = $('#stage');
 
 const defaults = { picked: [], answers: {}, custom: [], duration: 15, title: 'Săn Lãng Phí 5′', autoReveal: true, earlyEnd: true, filter: 'all', onlyPicked: false };
 const S = Object.assign({}, defaults, store('slp-host-setup') || {});
-const H = { pin: '', key: '', s: null, players: [], answered: 0, dist: null, votes: null, voted: 0, poller: null, timer: null, lastKey: '', beeped: {}, auto: {}, musicOn: true, lobbyMusic: false };
+const H = { prevRank: null, pin: '', key: '', s: null, players: [], answered: 0, dist: null, votes: null, voted: 0, poller: null, timer: null, lastKey: '', beeped: {}, auto: {}, musicOn: true, lobbyMusic: false };
 
 const BOARD_DELAY = 6000; // ms the answer chart stays on screen before the ranking
 const saveSetup = () => store('slp-host-setup', S);
@@ -219,7 +219,35 @@ function barsHtml(dist, correct) {
   return `<div class="bars" id="bars">${WASTES.map((w, i) => `<div class="bar ${correct === w.k ? 'correct' : ''}"><b data-n="${w.k}">${correct === w.k ? '✓ ' : ''}${vals[i]}</b><div class="col" data-c="${w.k}" style="background:${w.color};height:${Math.round((vals[i] / max) * 200) + 4}px"></div><span>${w.k} · ${esc(w.short || w.name)}</span></div>`).join('')}</div>`;
 }
 
+// The 8 choices as big tiles on the projector, in the same order and colours as on the phones.
+// While the question runs they only show the choices; after the reveal each tile shows how many picked it,
+// the right one is ringed and the wrong ones fade back, so the room reads the result at a glance.
+function tilesHtml(dist, correct) {
+  const rev = Boolean(correct);
+  const vals = WASTES.map((w) => (dist ? dist[w.k] || 0 : 0));
+  const sum = vals.reduce((a, b) => a + b, 0);
+  return `<div class="tiles ${rev ? 'rev' : ''}" id="tiles">${WASTES.map((w, i) => {
+    const ok = correct === w.k;
+    const pct = sum ? Math.round((vals[i] / sum) * 100) : 0;
+    return `<div class="tile ${rev ? (ok ? 'ok' : 'off') : ''}" style="background:${w.color}">
+      <div class="hd"><span class="ic">${svgIcon(w.k, 30)}</span>${rev ? `<b class="cnt">${vals[i]}</b>` : `<b class="k">${w.k}</b>`}</div>
+      <div class="nm">${esc(w.name)}</div>
+      ${rev ? `<div class="meter"><div style="width:${pct}%"></div></div>` : ''}
+      ${ok ? '<span class="tick" aria-label="Đáp án đúng"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>' : ''}
+    </div>`;
+  }).join('')}</div>`;
+}
+
 function play(fn) { if (H.musicOn) fn(); }
+
+// One line under the question after the reveal: how much of the class got it, and that the ranking comes next by itself
+function revealSummary(s, q) {
+  const n = Object.values(s.dist || {}).reduce((a, b) => a + b, 0);
+  const right = (s.dist || {})[q.ans] || 0;
+  const pct = n ? Math.round((right / n) * 100) : 0;
+  return `<div class="revsum"><span><b>${right}/${n}</b> người trả lời đúng · <b>${pct}%</b></span>
+    <span class="autonext">Bảng xếp hạng tự hiện sau ${Math.round(BOARD_DELAY / 1000)} giây<i style="animation-duration:${BOARD_DELAY}ms"></i></span></div>`;
+}
 
 function renderStage(changed) {
   const s = H.s;
@@ -257,7 +285,8 @@ function renderStage(changed) {
         <p>${esc(q.t)}</p>
         ${rev && q.why ? `<div class="why"><b>Vì sao:</b> ${esc(q.why)}</div>` : ''}
       </div>
-      ${barsHtml(rev ? s.dist : null, rev ? q.ans : null)}`; // the answer chart stays empty until the answer is revealed, so the shared screen gives nothing away
+      ${rev ? revealSummary(s, q) : `<div class="qtime" aria-hidden="true"><div id="qtime" style="width:${(left() / s.duration) * 100}%"></div></div>`}
+      ${tilesHtml(rev ? s.dist : null, rev ? q.ans : null)}`; // the counts stay hidden until the answer is revealed, so the shared screen gives nothing away
     if (changed && !rev) { H.beeped = {}; play(() => music.suspense(left)); }
     if (changed && rev) {
       play(() => music.fanfare());
@@ -287,8 +316,9 @@ function renderStage(changed) {
     stageEl.innerHTML = `${topBar(ctl)}
       <div class="board">
         <div class="left">
-          <div><div class="eyebrow" style="color:var(--amber)">${fin ? 'VINH DANH' : `BẢNG XẾP HẠNG SAU CÂU ${s.q + 1}`}</div><h1 style="margin:4px 0 0;font-size:52px;line-height:1.05;font-weight:800">Top 5 Thợ săn lãng phí</h1></div>
-          ${top.map((b, i) => `<div class="rank-row ${i === 0 ? 'first' : ''}" style="animation-delay:${(top.length - i) * 0.25}s"><b class="r">${b.rank}</b><div class="n">${esc(b.nick)}<small>đúng ${b.correct}/${s.q + 1}${b.streak >= 3 ? ` · chuỗi ×${b.streak}` : ''}</small></div><span class="s">${fmt(b.score)}</span></div>`).join('') || '<p style="color:var(--muted)">Chưa có người chơi.</p>'}
+          <div><div class="eyebrow" style="color:var(--amber)">${fin ? 'VINH DANH' : `BẢNG XẾP HẠNG SAU CÂU ${s.q + 1}`}</div><h1 style="margin:4px 0 0;font-size:clamp(36px, 6vh, 52px);line-height:1.05;font-weight:800">Top 5 Thợ săn lãng phí</h1></div>
+          ${top.map((b, i) => rankRow(b, i, top, fin)).join('') || '<p style="color:var(--muted)">Chưa có người chơi.</p>'}
+          ${(s.board || []).length > top.length ? `<p class="more">+ ${s.board.length - top.length} người chơi khác · xem hạng của bạn trên điện thoại</p>` : ''}
         </div>
         ${fin && st ? `<div class="right">
           ${st.hardest ? `<div class="card-white" style="display:flex;flex-direction:column;gap:12px;border-radius:22px;padding:24px">
@@ -303,8 +333,24 @@ function renderStage(changed) {
           </div>
         </div>` : ''}
       </div>`;
+    if (changed) H.prevRank = Object.fromEntries((s.board || []).map((b) => [b.id, b.rank]));
     if (changed && fin) play(() => music.champion());
   }
+}
+
+// A leaderboard row: rank, how many places the player moved since the last ranking, points won on this question, score bar
+function rankRow(b, i, top, fin) {
+  const s = H.s;
+  const prev = H.prevRank && H.prevRank[b.id];
+  const move = prev ? prev - b.rank : 0;
+  const mv = !fin && move ? `<span class="mv ${move > 0 ? 'up' : 'down'}" aria-label="${move > 0 ? 'Tăng' : 'Giảm'} ${Math.abs(move)} hạng">${move > 0 ? '▲' : '▼'}${Math.abs(move)}</span>` : '';
+  const gain = !fin && b.lastPts ? `<span class="gain">+${fmt(b.lastPts)}</span>` : '';
+  const w = top[0] && top[0].score ? Math.max(4, Math.round((b.score / top[0].score) * 100)) : 4;
+  return `<div class="rank-row ${i === 0 ? 'first' : ''}" style="animation-delay:${(top.length - i) * 0.2}s">
+    <b class="r">${b.rank}</b>
+    <div class="n"><div class="nl"><span class="nick">${esc(b.nick)}</span>${mv}</div><small>Đúng ${b.correct}/${s.q + 1}${b.streak >= 3 ? ` · chuỗi đúng ×${b.streak}` : ''}</small><div class="sbar"><div style="width:${w}%"></div></div></div>
+    <div class="sc">${gain}<span class="s">${fmt(b.score)}</span></div>
+  </div>`;
 }
 
 function updateLive() {
@@ -335,6 +381,7 @@ function onTimer() {
   const l = left();
   const t = $('#htimer');
   if (t) { t.textContent = Math.ceil(l); t.classList.toggle('low', l <= 3); }
+  const tb = $('#qtime'); if (tb) { tb.style.width = `${(l / s.duration) * 100}%`; tb.classList.toggle('low', l <= 3); }
   const sec = Math.ceil(l);
   if (sec <= 3 && sec >= 1 && !H.beeped[sec]) { H.beeped[sec] = true; play(() => music.beep()); }
   if (l <= 0 && !H.beeped.end) {
