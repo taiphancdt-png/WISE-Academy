@@ -7,6 +7,7 @@ const defaults = { picked: [], answers: {}, custom: [], duration: 15, title: 'SÄ
 const S = Object.assign({}, defaults, store('slp-host-setup') || {});
 const H = { pin: '', key: '', s: null, players: [], answered: 0, dist: null, votes: null, voted: 0, poller: null, timer: null, lastKey: '', beeped: {}, auto: {}, musicOn: true, lobbyMusic: false };
 
+const BOARD_DELAY = 6000; // ms the answer chart stays on screen before the ranking
 const saveSetup = () => store('slp-host-setup', S);
 const allQ = () => BANK.concat(S.custom);
 const findQ = (id) => allQ().find((q) => q.id === id);
@@ -258,7 +259,13 @@ function renderStage(changed) {
       </div>
       ${barsHtml(rev ? s.dist : null, rev ? q.ans : null)}`; // the answer chart stays empty until the answer is revealed, so the shared screen gives nothing away
     if (changed && !rev) { H.beeped = {}; play(() => music.suspense(left)); }
-    if (changed && rev) play(() => music.fanfare());
+    if (changed && rev) {
+      play(() => music.fanfare());
+      // after the class has seen the answer chart, the ranking opens on its own; the host does not need to click
+      clearTimeout(H.boardTimer);
+      const q0 = s.q;
+      H.boardTimer = setTimeout(() => { if (H.s.phase === 'reveal' && H.s.q === q0) control('leaderboard'); }, BOARD_DELAY);
+    }
     return;
   }
   if (s.phase === 'leaderboard' || s.phase === 'final' || s.phase === 'poll' || s.phase === 'end') {
