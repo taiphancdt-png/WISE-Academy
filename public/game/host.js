@@ -205,7 +205,7 @@ function topBar(extraControls) {
   const s = H.s;
   const dots = s.questions.map((_, i) => `<span class="${i < s.q || (i === s.q && s.phase !== 'question') ? 'done' : i === s.q ? 'cur' : ''}"></span>`).join('');
   return `<div class="stage-top">
-    <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap"><span class="logo-chip"><img src="/images/brand/logo-transparent.png" alt="WISE Academy"></span>${s.q >= 0 ? `<b style="font-size:26px">Câu ${s.q + 1} / ${total()}</b><div class="dots">${dots}</div>` : `<b style="font-size:20px">${esc(s.title)}</b>`}</div>
+    <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap"><span class="logo-chip"><img src="/images/brand/logo-transparent.png" alt="WISE Academy"></span>${s.q >= 0 ? `<b style="font-size:26px">Câu ${s.q + 1} / ${total()}</b><div class="dots">${dots}</div>` : `<span class="room-tag">Phòng chờ</span>`}</div>
     <div class="controls">${extraControls}
       <button class="icon-btn" data-act="mute" type="button" aria-label="${H.musicOn ? 'Tắt nhạc' : 'Bật nhạc'}" aria-pressed="${!H.musicOn}">${H.musicOn ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>' : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>'}</button>
       <button class="icon-btn" data-act="fs" type="button" aria-label="Toàn màn hình"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
@@ -257,18 +257,24 @@ function renderStage(changed) {
     const joinUrl = `${location.origin}/game?pin=${s.pin}`;
     let qr = '';
     try { const g = qrcode(0, 'M'); g.addData(joinUrl); g.make(); qr = g.createSvgTag({ cellSize: 8, margin: 2, scalable: true }); } catch (e) { qr = ''; }
-    stageEl.innerHTML = `${topBar(`<button class="btn btn-ghost" data-act="lobbyMusic" type="button">${H.lobbyMusic ? 'Dừng nhạc chờ' : 'Phát nhạc chờ'}</button><button class="btn btn-ghost" data-act="copyLink" type="button">Sao chép link mời</button><button class="btn btn-ghost" data-act="cancel" type="button">Huỷ phòng</button><button class="btn btn-primary" data-act="start" data-q="0" type="button">Bắt đầu câu 1 ›</button>`)}
+    const host = location.host.replace(/^www\./, '');
+    stageEl.innerHTML = `${topBar(`<button class="btn btn-ghost btn-sm" data-act="lobbyMusic" type="button">${H.lobbyMusic ? 'Dừng nhạc chờ' : 'Phát nhạc chờ'}</button><button class="btn btn-ghost btn-sm" data-act="copyLink" type="button">Sao chép link</button><button class="btn btn-ghost btn-sm" data-act="cancel" type="button">Huỷ phòng</button><button class="btn btn-primary btn-sm" data-act="start" data-q="0" type="button">Bắt đầu ›</button>`)}
       <div class="lobby">
-        <div class="left">
-          <div class="strip" style="width:320px">${WASTES.map((w) => `<span style="background:${w.color}"></span>`).join('')}</div>
+        <div class="join">
+          <div class="strip">${WASTES.map((w) => `<span style="background:${w.color}"></span>`).join('')}</div>
           <h1>${esc(s.title)}</h1>
-          <div class="steps"><div><i>1</i>Quét QR hoặc bấm link trong khung chat</div><div><i>2</i>Nhập mã PIN</div><div><i>3</i>Đặt nickname của bạn</div></div>
-          <div style="margin-top:auto;display:flex;flex-direction:column;gap:12px">
-            <div style="display:flex;align-items:baseline;gap:12px"><b id="pcount" style="font-size:56px;color:var(--amber)">${H.players.length}</b><span style="font-size:24px;color:var(--muted-2)">người chơi đã vào</span></div>
-            <div class="names" id="names">${H.players.map((p) => `<span>${esc(p.nick)}</span>`).join('')}</div>
-          </div>
+          <p class="lead">${s.questions.length} tình huống · chọn đúng loại lãng phí, càng nhanh càng nhiều điểm</p>
+          <ol class="steps">
+            <li><i>1</i><span>Mở camera, quét mã QR<small>hoặc vào <b>${esc(host)}/game</b></small></span></li>
+            <li><i>2</i><span>Nhập mã PIN <b class="pin-inline">${s.pin.slice(0, 3)} ${s.pin.slice(3)}</b></span></li>
+            <li><i>3</i><span>Đặt nickname và chờ bắt đầu</span></li>
+          </ol>
         </div>
-        <div class="qrbox"><div class="qr" role="img" aria-label="Mã QR vào game">${qr}</div><span style="font-size:18px;color:var(--ink-3)">hoặc nhập mã PIN</span><div class="pinbig">${s.pin.slice(0, 3)} ${s.pin.slice(3)}</div></div>
+        <div class="qrbox"><div class="qr" role="img" aria-label="Mã QR vào game">${qr}</div><span class="qr-label">Mã PIN</span><div class="pinbig">${s.pin.slice(0, 3)} ${s.pin.slice(3)}</div></div>
+        <div class="players">
+          <div class="players-hd"><b id="pcount">${H.players.length}</b><span>người chơi đã vào</span></div>
+          <div class="names" id="names">${namesHtml()}</div>
+        </div>
       </div>`;
     if (changed && H.lobbyMusic) play(() => music.lobby());
     return;
@@ -354,13 +360,20 @@ function rankRow(b, i, top, fin) {
   </div>`;
 }
 
+// Lobby names; an empty room says it is waiting instead of showing a blank space
+function namesHtml() {
+  return H.players.length
+    ? H.players.map((p) => `<span>${esc(p.nick)}</span>`).join('')
+    : '<em class="waiting">Đang chờ người chơi đầu tiên…</em>';
+}
+
 function updateLive() {
   const s = H.s;
   if (s.phase === 'lobby') {
     const n = $('#pcount'); const names = $('#names');
     if (n && Number(n.textContent) !== H.players.length) {
       n.textContent = H.players.length;
-      names.innerHTML = H.players.map((p) => `<span>${esc(p.nick)}</span>`).join('');
+      names.innerHTML = namesHtml();
       if (H.musicOn && !H.lobbyMusic) music.pop();
     }
   }
