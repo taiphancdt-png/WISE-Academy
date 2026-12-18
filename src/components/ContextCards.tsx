@@ -29,7 +29,7 @@ export default function ContextCards({ items }: { items: CustomerContext[] }) {
               aria-controls={panelId}
               className="w-full flex items-center gap-4 px-6 py-5 text-left"
             >
-              <span className="text-2xl font-semibold text-[#F76011] leading-none">{String(i + 1).padStart(2, "0")}</span>
+              <span className="text-2xl font-extrabold text-[#F76011] leading-none">{String(i + 1).padStart(2, "0")}</span>
               <span className="flex-1 min-w-0">
                 <span className="block text-base sm:text-lg font-semibold text-[#002F5B] leading-snug">{c.title}</span>
                 <span className="mt-1 block text-xs sm:text-sm font-medium text-[#C9500E]">{c.hook}</span>
@@ -42,9 +42,9 @@ export default function ContextCards({ items }: { items: CustomerContext[] }) {
             >
               <div className="overflow-hidden">
                 <div className="px-6 pb-6">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#C9500E]">Bối cảnh</p>
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#C9500E]">Bối cảnh</p>
                   <p className="mt-2 text-sm text-[#486581] leading-relaxed">{c.context}</p>
-                  <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#C9500E]">Dịch vụ phù hợp</p>
+                  <p className="mt-4 text-xs font-bold uppercase tracking-wider text-[#C9500E]">Dịch vụ phù hợp</p>
                   <div className="mt-2 flex flex-wrap gap-2">
                     {c.services.map((s) => (
                       <a

@@ -98,7 +98,7 @@ export default function KnowledgeClient({ articles }: { articles: KnowledgeItem[
   };
 
   return (
-    <div className="bg-[#F5F5F7]">
+    <div className="bg-[#F8F9FA]">
       <PageHero
         eyebrow="Kinh nghiệm vận hành thực tế"
         image="/images/projects/samho-ag-lean-six-sigma-yellow-belt/photo_10.webp"
@@ -113,7 +113,7 @@ export default function KnowledgeClient({ articles }: { articles: KnowledgeItem[
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Tìm theo từ khóa, ví dụ: pareto, 5S, bảo trì..."
-            className="w-full pl-12 pr-4 py-3.5 rounded-full bg-white text-[#102A43] text-sm sm:text-base focus:outline-none focus:ring-4 focus:ring-[#F76011]/30"
+            className="w-full pl-12 pr-4 py-3.5 rounded-full bg-white text-[#102A43] text-sm sm:text-base shadow-lg focus:outline-none focus:ring-4 focus:ring-[#F76011]/30"
           />
         </label>
       </PageHero>
@@ -123,7 +123,7 @@ export default function KnowledgeClient({ articles }: { articles: KnowledgeItem[
           {/* Topics: sidebar on desktop, swipeable chips on mobile */}
           <aside>
             <div className="lg:sticky lg:top-24">
-              <h2 className="hidden lg:block text-xs font-semibold uppercase tracking-wider text-[#486581] mb-3 px-4">Chủ đề</h2>
+              <h2 className="hidden lg:block text-xs font-bold uppercase tracking-wider text-[#486581] mb-3 px-4">Chủ đề</h2>
               <nav aria-label="Lọc theo chủ đề" className="hidden lg:flex flex-col gap-1">
                 {topicButton(ALL, articles.length)}
                 {topics.map(([name, count]) => topicButton(name, count))}
@@ -216,7 +216,7 @@ export default function KnowledgeClient({ articles }: { articles: KnowledgeItem[
                         )}
                       </div>
                       <div className="p-5 sm:p-6 flex flex-col min-w-0">
-                        <span className="text-[11px] font-semibold uppercase tracking-wider text-[#C9500E]">{art.category}</span>
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#C9500E]">{art.category}</span>
                         <h3 className="mt-1.5 text-base sm:text-lg font-semibold text-[#102A43] leading-snug group-hover:text-[#C9500E] transition-colors">
                           {art.title}
                         </h3>

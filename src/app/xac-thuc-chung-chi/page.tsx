@@ -11,7 +11,7 @@ export const metadata = pageMeta({
 
 export default function CertificateVerificationPage() {
   return (
-    <div className="bg-[#F5F5F7]">
+    <div className="bg-[#F8F9FA]">
       <PageHero
         eyebrow="Xác thực chứng chỉ"
         image="/images/projects/aqua-growth-mindset-kaizen/photo_1.webp"

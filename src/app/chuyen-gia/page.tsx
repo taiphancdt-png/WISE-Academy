@@ -40,7 +40,7 @@ export default function ExpertsPage() {
   ];
 
   return (
-    <div className="bg-[#F5F5F7]">
+    <div className="bg-[#F8F9FA]">
       <PageHero
         eyebrow="Đội ngũ chuyên gia thực chiến"
         image="/images/projects/huali-group-khoa-dao-tao-tu-duy-va-ky-thuat-cai-tien-nang-suat-chuyen/photo_11.webp"
@@ -53,7 +53,7 @@ export default function ExpertsPage() {
         <dl className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
           {trust.map((t) => (
             <div key={t.label}>
-              <dd className="text-2xl sm:text-3xl font-semibold text-[#002F5B]">{t.value}</dd>
+              <dd className="text-2xl sm:text-3xl font-bold text-[#002F5B]">{t.value}</dd>
               <dt className="mt-1 text-xs sm:text-sm text-[#486581]">{t.label}</dt>
             </div>
           ))}
@@ -74,18 +74,18 @@ export default function ExpertsPage() {
                 <Link
                   key={exp.id}
                   href={`/chuyen-gia/${exp.id}`}
-                  className="group card-soft flex flex-col px-6 sm:px-8 pt-8 pb-7 text-center transition-transform duration-300"
+                  className="group card-soft flex flex-col px-6 sm:px-8 pt-8 pb-7 text-center transition-transform duration-300 hover:-translate-y-1"
                 >
-                  <div className="w-32 h-32 mx-auto rounded-full overflow-hidden ring-4 ring-white bg-slate-100">
+                  <div className="w-32 h-32 mx-auto rounded-full overflow-hidden ring-4 ring-white shadow-md bg-slate-100">
                     {exp.image ? (
                       <img src={exp.image} alt={exp.name} className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" loading="lazy" />
                     ) : (
-                      <span className="w-full h-full flex items-center justify-center bg-[#002F5B] text-white text-3xl font-semibold">
+                      <span className="w-full h-full flex items-center justify-center bg-[#002F5B] text-white text-3xl font-bold">
                         {exp.name.split(" ").pop()?.charAt(0)}
                       </span>
                     )}
                   </div>
-                  <p className="mt-5 text-[11px] font-semibold uppercase tracking-wider text-[#C9500E]">{exp.role}</p>
+                  <p className="mt-5 text-[11px] font-bold uppercase tracking-wider text-[#C9500E]">{exp.role}</p>
                   <h3 className="mt-2 text-xl font-semibold text-[#002F5B] group-hover:text-[#F76011] transition-colors">{exp.name}</h3>
                   <p className="mt-3 text-xs font-medium text-[#002F5B] bg-[#EBF3FA] px-3 py-2 rounded-lg">{exp.title}</p>
                   <span className="mt-auto pt-5 inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-[#C9500E]">

@@ -137,11 +137,11 @@ function StageBody({ stage, stacked = false }: { stage: RoadmapStage; stacked?: 
   return (
     <div className={`grid gap-5 ${stacked ? "" : "sm:grid-cols-2 sm:gap-8"}`}>
       <div>
-        <p className="flex items-center gap-2 text-sm xl:text-[15px] font-semibold uppercase tracking-[0.12em] text-[#002F5B]"><span aria-hidden="true" className="h-4 w-1 rounded-full bg-[#002F5B]" />Mục tiêu</p>
+        <p className="flex items-center gap-2 text-sm xl:text-[15px] font-extrabold uppercase tracking-[0.12em] text-[#002F5B]"><span aria-hidden="true" className="h-4 w-1 rounded-full bg-[#002F5B]" />Mục tiêu</p>
         <p className="mt-2 text-base xl:text-[17px] text-[#243B53] leading-relaxed">{stage.objective}</p>
       </div>
       <div className={stacked ? "border-t border-[#002F5B]/10 pt-5" : "sm:border-l sm:border-[#002F5B]/10 sm:pl-8"}>
-        <p className="flex items-center gap-2 text-sm xl:text-[15px] font-semibold uppercase tracking-[0.12em] text-[#E2560C]"><span aria-hidden="true" className="h-4 w-1 rounded-full bg-[#F76011]" />Kết quả</p>
+        <p className="flex items-center gap-2 text-sm xl:text-[15px] font-extrabold uppercase tracking-[0.12em] text-[#E2560C]"><span aria-hidden="true" className="h-4 w-1 rounded-full bg-[#F76011]" />Kết quả</p>
         <p className="mt-2 text-base xl:text-[17px] text-[#002F5B] leading-relaxed font-semibold">{stage.outcome}</p>
       </div>
     </div>
@@ -456,7 +456,7 @@ function PinnedRace({ stages, title, description }: { stages: RoadmapStage[]; ti
                   <div className="relative">
                     <span
                       aria-hidden="true"
-                      className={`absolute -top-24 -left-2 text-[170px] xl:text-[200px] font-semibold leading-none select-none [-webkit-text-stroke:2px_var(--rm-accent-line,rgba(247,96,17,0.45))] transition-colors duration-[1200ms] ${EASE} ${on ? "text-[var(--rm-accent-soft,rgba(247,96,17,0.1))]" : "text-transparent"}`}
+                      className={`absolute -top-24 -left-2 text-[170px] xl:text-[200px] font-bold leading-none select-none [-webkit-text-stroke:2px_var(--rm-accent-line,rgba(247,96,17,0.45))] transition-colors duration-[1200ms] ${EASE} ${on ? "text-[var(--rm-accent-soft,rgba(247,96,17,0.1))]" : "text-transparent"}`}
                     >
                       {pad(i + 1)}
                     </span>
@@ -466,8 +466,8 @@ function PinnedRace({ stages, title, description }: { stages: RoadmapStage[]; ti
                     </div>
                   </div>
                   </div>
-                  <div className="rm-in rounded-[28px] p-2 bg-white/60 ring-1 ring-[#002F5B]/[0.08]">
-                    <div className="rounded-[calc(2rem-0.5rem)] p-6 bg-white">
+                  <div className="rm-in rounded-[2rem] p-2 bg-white/60 ring-1 ring-[#002F5B]/[0.08]">
+                    <div className="rounded-[calc(2rem-0.5rem)] p-6 bg-white shadow-[0_24px_60px_-28px_rgba(0,47,91,0.35)]">
                       <StageBody stage={stage} stacked />
                     </div>
                   </div>
@@ -566,7 +566,7 @@ function PinnedRace({ stages, title, description }: { stages: RoadmapStage[]; ti
                     {/* leader from the label to the stage */}
                     <span aria-hidden="true" className={`absolute top-0 h-0 border-t-2 border-dashed ${on ? "border-[#F76011]" : "border-[#002F5B]/40"}`} style={{ right: 14, width: Math.max(0, pt[0] - edgeX - 14) }} />
                     <span
-                      className={`absolute left-0 top-0 -translate-x-1/2 -translate-y-1/2 w-6 h-6 rounded-full flex items-center justify-center text-[8px] font-semibold transition-all duration-500 ${EASE} group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-[#F76011] ${
+                      className={`absolute left-0 top-0 -translate-x-1/2 -translate-y-1/2 w-6 h-6 rounded-full flex items-center justify-center text-[8px] font-bold transition-all duration-500 ${EASE} group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-[#F76011] ${
                         on ? "bg-[#F76011] text-white scale-110 ring-2 ring-white" : "bg-white text-[#C9500E] ring-2 ring-[#F76011]"
                       }`}
                     >
@@ -575,7 +575,7 @@ function PinnedRace({ stages, title, description }: { stages: RoadmapStage[]; ti
                       {goal && <span aria-hidden="true" className="goal-ring absolute inset-0 rounded-full ring-2 ring-[#F76011]" />}
                     </span>
                     <span
-                      className={`absolute top-0 -translate-y-1/2 -translate-x-full whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] ${
+                      className={`absolute top-0 -translate-y-1/2 -translate-x-full whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-bold uppercase tracking-[0.12em] shadow-[0_6px_16px_-8px_rgba(0,47,91,0.4)] ${
                         goal ? "goal-blink bg-[#F76011] text-white" : "bg-white text-[#002F5B] ring-1 ring-[#002F5B]/10"
                       }`}
                       style={{ left: edgeX - pt[0] }}
@@ -652,16 +652,16 @@ function StackedRace({
               </span>
               <span
                 aria-hidden="true"
-                className={`absolute left-0 top-7 w-10 h-10 rounded-full flex items-center justify-center text-xs font-semibold transition-colors duration-500 ${
-                  isActive ? "bg-white ring-2 ring-[#F76011]" : on ? "bg-[#F76011] text-white" : "bg-white text-[#C9500E] ring-1 ring-[#F76011]/30"
+                className={`absolute left-0 top-7 w-10 h-10 rounded-full flex items-center justify-center text-xs font-bold transition-colors duration-500 ${
+                  isActive ? "bg-white ring-2 ring-[#F76011] shadow-md" : on ? "bg-[#F76011] text-white" : "bg-white text-[#C9500E] ring-1 ring-[#F76011]/30"
                 }`}
               >
                 {isActive ? <JoggingRunner /> : pad(i + 1)}
               </span>
-              <div className={`rounded-[28px] p-1.5 ring-1 transition-all duration-700 ${EASE} ${on ? "bg-white/70 ring-[#F76011]/40 opacity-100" : "bg-white/50 ring-[#002F5B]/10 opacity-60"}`}>
-                <div className="rounded-[calc(1.75rem-0.375rem)] p-6 bg-white">
+              <div className={`rounded-[1.75rem] p-1.5 ring-1 transition-all duration-700 ${EASE} ${on ? "bg-white/70 ring-[#F76011]/40 opacity-100" : "bg-white/50 ring-[#002F5B]/10 opacity-60"}`}>
+                <div className="rounded-[calc(1.75rem-0.375rem)] p-6 bg-white shadow-[0_18px_40px_-24px_rgba(0,47,91,0.35)]">
                   <div className="flex flex-wrap items-center gap-3">
-                    <span className="text-3xl font-semibold text-[#F76011]">{pad(i + 1)}</span>
+                    <span className="text-3xl font-bold text-[#F76011]">{pad(i + 1)}</span>
                     <span className="rounded-lg px-2.5 py-1 text-xs font-semibold bg-[#FFF1E8] text-[#C9500E]">{stage.time}</span>
                   </div>
                   <h3 className="mt-3 text-xl font-semibold leading-snug">{stage.name}</h3>

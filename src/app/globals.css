@@ -34,13 +34,10 @@
     font-family: var(--font-sans, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
   }
 
-  /* Apple-style type: compact display headings, 600 weight, tight tracking */
   h1, h2, h3 {
     text-wrap: balance;
     letter-spacing: -0.015em;
   }
-  h1 { letter-spacing: -0.025em; }
-  h2 { letter-spacing: -0.02em; }
   p, li {
     text-wrap: pretty;
   }
@@ -51,7 +48,6 @@
     margin: 0;
     padding: 0;
     line-height: 1.6;
-    letter-spacing: -0.006em;
     overflow-x: hidden;
   }
 }
@@ -88,15 +84,15 @@
 }
 
 /* LSSI-style soft elevated card */
-/* Flat gallery card: white on the mist band, 28px corners, hairline instead of a cast shadow */
 .card-soft {
   background: #FFFFFF;
-  border-radius: 28px;
-  box-shadow: 0 0 0 1px #E6E6E8;
-  transition: box-shadow 0.2s ease;
+  border-radius: 14px;
+  box-shadow: 0 10px 40px -8px rgba(0, 30, 56, 0.10);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 .card-soft:hover {
-  box-shadow: 0 0 0 1px #C9D3DE;
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px -10px rgba(0, 30, 56, 0.18);
 }
 
 /* "+" list item used in split sections */

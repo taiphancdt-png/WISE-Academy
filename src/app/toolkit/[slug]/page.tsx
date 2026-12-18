@@ -26,7 +26,7 @@ export default async function LeanToolPage({ params }: { params: Promise<{ slug:
   const src = tool.file || tool.url;
 
   return (
-    <div className="bg-[#F5F5F7]">
+    <div className="bg-[#F8F9FA]">
       <section className="bg-white border-b border-slate-200 px-4 sm:px-6 py-8">
         <div className="max-w-6xl mx-auto">
           <Link href="/toolkit" className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#C9500E] hover:underline">
@@ -34,7 +34,7 @@ export default async function LeanToolPage({ params }: { params: Promise<{ slug:
           </Link>
           <div className="mt-4 flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="max-w-3xl">
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-[#C9500E]">{tool.category}</span>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#C9500E]">{tool.category}</span>
               <h1 className="mt-1 text-2xl sm:text-3xl font-semibold text-[#002F5B]">{tool.title}</h1>
               <p className="mt-2 text-sm sm:text-base text-[#486581] leading-relaxed">{tool.summary}</p>
             </div>
@@ -72,7 +72,7 @@ export default async function LeanToolPage({ params }: { params: Promise<{ slug:
             <iframe
               src={src}
               title={tool.title}
-              className={`w-full ${tool.playerUrl ? "h-[calc(100vh-120px)] min-h-[680px]" : "h-[80vh] min-h-[600px]"} bg-white rounded-[28px]`}
+              className={`w-full ${tool.playerUrl ? "h-[calc(100vh-120px)] min-h-[680px]" : "h-[80vh] min-h-[600px]"} bg-white rounded-2xl shadow-[0_10px_40px_-8px_rgba(0,30,56,0.10)]`}
               sandbox={`allow-scripts allow-forms allow-downloads allow-popups allow-modals${tool.saves ? " allow-same-origin" : ""}`}
               allow="autoplay; fullscreen; clipboard-write"
               allowFullScreen

@@ -108,14 +108,14 @@ export default function AboutPage() {
           <blockquote className="text-sm sm:text-[17px] italic text-[#002F5B] leading-relaxed">
             “Sự phát triển và trưởng thành của nhân viên<br />là trách nhiệm cao cả của người lãnh đạo.”
           </blockquote>
-          <figcaption className="mt-4 text-xs uppercase font-semibold tracking-widest text-[#486581]">
+          <figcaption className="mt-4 text-xs uppercase font-bold tracking-widest text-[#486581]">
             Harvey S. Firestone
           </figcaption>
         </figure>
 
         {/* Message from WISE Academy, drawn from the quote above */}
         <div className="max-w-4xl mx-auto mt-12 text-center">
-          <h2 className="text-2xl sm:text-3xl font-semibold text-[#002F5B] uppercase">
+          <h2 className="text-2xl sm:text-3xl font-bold text-[#002F5B] uppercase">
             Thông điệp từ <span className="text-[#F76011]">WISE Academy</span>
           </h2>
           <div className="mt-4 space-y-4 text-sm sm:text-base text-[#486581] leading-relaxed">
@@ -141,7 +141,7 @@ export default function AboutPage() {
             {
               title: "Tầm nhìn",
               icon: <Binoculars weight="duotone" />,
-              className: "bg-[#002F5B] text-white",
+              className: "bg-gradient-to-br from-[#3A78B5] to-[#1C5690] text-white",
               body: (
                 <p className="text-white/90">
                   WISE Academy hướng tới trở thành <strong className="text-[#FFC79E]">đơn vị đáng tin cậy hàng đầu</strong> về tư vấn và đào tạo vận hành xuất sắc theo phương pháp Lean và Lean Six Sigma tại Việt Nam, đồng hành cùng doanh nghiệp hình thành văn hóa cải tiến liên tục và nâng tầm năng lực cạnh tranh trên trường quốc tế.
@@ -151,10 +151,10 @@ export default function AboutPage() {
             {
               title: "Sứ mệnh",
               icon: <Target weight="duotone" />,
-              className: "bg-[#C9500E] text-white",
+              className: "bg-gradient-to-br from-[#F79A5C] to-[#EC7428] text-white",
               body: (
                 <p className="text-white">
-                  WISE Academy đồng hành cùng doanh nghiệp sản xuất, logistics và dịch vụ <strong className="text-white font-semibold underline decoration-white/50 underline-offset-4">phát triển năng lực nội tại và tạo dựng giá trị bền vững</strong>, bằng phương thức Lean lấy con người làm trung tâm, kết hợp chuyên môn sâu rộng và kinh nghiệm thực chiến <br className="hidden lg:block" />của đội ngũ chuyên gia.
+                  WISE Academy đồng hành cùng doanh nghiệp sản xuất, logistics và dịch vụ <strong className="text-[#002F5B]">phát triển năng lực nội tại và tạo dựng giá trị bền vững</strong>, bằng phương thức Lean lấy con người làm trung tâm, kết hợp chuyên môn sâu rộng và kinh nghiệm thực chiến <br className="hidden lg:block" />của đội ngũ chuyên gia.
                 </p>
               ),
             },

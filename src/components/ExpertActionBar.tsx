@@ -22,7 +22,7 @@ export default function ExpertActionBar({ bookHref }: { bookHref: string }) {
       }`}
     >
       <div
-        className={`${show ? "pointer-events-auto" : ""} flex items-center gap-2 rounded-full bg-white/95 backdrop-blur p-1.5 ring-1 ring-[#002F5B]/10`}
+        className={`${show ? "pointer-events-auto" : ""} flex items-center gap-2 rounded-full bg-white/95 backdrop-blur p-1.5 shadow-[0_18px_40px_-12px_rgba(0,30,56,0.45)] ring-1 ring-[#002F5B]/10`}
       >
         <Link
           href="/chuyen-gia"

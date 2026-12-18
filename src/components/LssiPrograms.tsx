@@ -19,7 +19,7 @@ const TRUST_POINTS = [
 // Highlighted WISE × LSSI partnership band: message, trust points, logos and the three learning formats.
 export function LssiPartnerIntro() {
   return (
-    <div className="rounded-[28px] overflow-hidden bg-[#002F5B] text-white">
+    <div className="rounded-3xl overflow-hidden bg-[#002F5B] text-white shadow-[0_20px_50px_-15px_rgba(0,30,56,0.45)]">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 p-7 sm:p-10 lg:p-12 items-center">
         <div className="lg:col-span-7">
           <h3 className="text-2xl sm:text-3xl lg:text-[34px] font-semibold leading-tight">
@@ -38,7 +38,7 @@ export function LssiPartnerIntro() {
           </ul>
         </div>
         <div className="lg:col-span-5">
-          <div className="bg-white rounded-[28px] p-6 sm:p-8 flex flex-col items-center text-center">
+          <div className="bg-white rounded-2xl p-6 sm:p-8 flex flex-col items-center text-center">
             <div className="flex items-center justify-center gap-6 sm:gap-8">
               <a href={LSSI_HOME} target="_blank" rel="noopener noreferrer" aria-label="Lean Six Sigma Institute (LSSI Global)">
                 <img src="/images/brand/lssi-logo.png" alt="Lean Six Sigma Institute (LSSI) logo" width={800} height={323} className="h-14 sm:h-16 w-auto" />
@@ -56,7 +56,7 @@ export function LssiPartnerIntro() {
         </div>
       </div>
       <div className="border-t border-white/10 bg-[#00264A] px-7 sm:px-10 lg:px-12 py-6">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/60 mb-4">3 hình thức học cho mỗi chương trình</p>
+        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-white/60 mb-4">3 hình thức học cho mỗi chương trình</p>
         <ul className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           {FORMATS.map(({ name, icon: Icon, desc }) => (
             <li key={name} className="flex items-center gap-3">
@@ -134,7 +134,7 @@ const INCLUDED = [
 // Benefits common to every LSSI program.
 export function LssiIncluded() {
   return (
-    <div className="bg-white border border-slate-200 rounded-[28px] p-6 sm:p-8">
+    <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8">
       <h3 className="text-lg font-semibold text-[#002F5B] flex items-center gap-2">
         <Award className="w-5 h-5 text-[#F76011]" /> Quyền lợi chung của mọi chương trình
       </h3>
@@ -152,7 +152,7 @@ export function LssiIncluded() {
 // Key message: best pricing for Vietnam & Asia through WISE.
 export function LssiPricingCta({ href = "#dang-ky-lssi" }: { href?: string }) {
   return (
-    <div className="rounded-[28px] bg-[#FFF5EC] border border-[#F76011]/25 px-6 py-8 sm:px-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+    <div className="rounded-2xl bg-[#FFF5EC] border border-[#F76011]/25 px-6 py-8 sm:px-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
       <div>
         <p className="text-xl sm:text-2xl font-semibold leading-snug text-[#002F5B]">
           Liên hệ WISE Academy để có <span className="text-[#C9500E]">chính sách chi phí ưu đãi nhất</span> cho thị trường Việt Nam và châu Á
@@ -179,7 +179,7 @@ const LOGO_SCALE = 2 / 3;
 // Well-known organisations that have trained with LSSI, grouped by industry (logos from leansixsigmainstitute.org).
 export function LssiClients() {
   return (
-    <div className="bg-white border border-slate-200 rounded-[28px] p-6 sm:p-10">
+    <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10">
       <div className="text-center">
         <h3 className="text-2xl lg:text-[28px] font-semibold text-[#002F5B] leading-tight lg:whitespace-nowrap">
           Hàng trăm thương hiệu hàng đầu đã chọn chương trình của LSSI

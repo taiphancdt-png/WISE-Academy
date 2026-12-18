@@ -80,7 +80,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
   const articleUrl = `${SITE_URL}/tri-thuc/${article.slug || article.id}`;
 
   return (
-    <div className="bg-[#F5F5F7] min-h-screen">
+    <div className="bg-[#F8F9FA] min-h-screen">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={jsonLd({
@@ -123,7 +123,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
 
           <Link
             href="/tri-thuc"
-            className="hidden sm:inline-flex items-center gap-1 font-semibold text-[#C9500E] hover:text-[#002F5B] transition-colors shrink-0"
+            className="hidden sm:inline-flex items-center gap-1 font-bold text-[#C9500E] hover:text-[#002F5B] transition-colors shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>Tất cả bài viết</span>
@@ -136,7 +136,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           
           {/* Main Content Area (8 Cols) */}
-          <div className="lg:col-span-8 bg-white rounded-[28px] p-6 sm:p-10 lg:p-12 space-y-8">
+          <div className="lg:col-span-8 bg-white rounded-2xl p-6 sm:p-10 lg:p-12 shadow-[0_10px_40px_-8px_rgba(0,30,56,0.10)] space-y-8">
             
             {/* Header Details */}
             <div className="space-y-4 border-b border-slate-100 pb-8">
@@ -163,7 +163,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
 
               {/* Excerpt Lead */}
               {article.excerpt && (
-                <p className="text-base sm:text-lg text-[#486581] leading-relaxed italic bg-[#F5F5F7] p-5 rounded-[28px] border-l-4 border-[#002F5B]">
+                <p className="text-base sm:text-lg text-[#486581] leading-relaxed italic bg-[#F8F9FA] p-5 rounded-2xl border-l-4 border-[#002F5B]">
                   “{article.excerpt}”
                 </p>
               )}
@@ -171,7 +171,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
 
             {/* Featured Image if available */}
             {article.thumbnail && (
-              <div className="rounded-[28px] overflow-hidden border border-slate-200 bg-slate-50">
+              <div className="rounded-2xl overflow-hidden border border-slate-200 bg-slate-50 shadow-sm">
                 <img
                   src={article.thumbnail}
                   alt={article.title}
@@ -186,12 +186,12 @@ export default async function ArticleDetailPage({ params }: PageProps) {
             </div>
 
             {/* Post CTA Box */}
-            <div className="mt-12 bg-[#002F5B] rounded-[28px] p-6 sm:p-8 text-white space-y-4">
-              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#FF7A30]">
+            <div className="mt-12 bg-[#002F5B] rounded-2xl p-6 sm:p-8 text-white space-y-4">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#FF7A30]">
                 <Sparkles className="w-4 h-4" />
                 <span>Ứng Dụng Thực Tế Tại Doanh Nghiệp</span>
               </div>
-              <h3 className="text-xl sm:text-2xl font-semibold text-white">
+              <h3 className="text-xl sm:text-2xl font-bold text-white">
                 Bạn Muốn Chuyên Gia Khảo Sát & Tư Vấn Giải Pháp Này Cho Doanh Nghiệp?
               </h3>
               <p className="text-xs sm:text-sm text-[#C7D8E4] leading-relaxed">
@@ -200,7 +200,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
               <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
                 <Link
                   href="/lien-he"
-                  className="w-full sm:w-auto text-center bg-[#F76011] hover:bg-[#C9500E] text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-full transition-all"
+                  className="w-full sm:w-auto text-center bg-[#F76011] hover:bg-[#C9500E] text-white font-bold text-xs sm:text-sm px-6 py-3 rounded-full transition-all shadow-md"
                 >
                   Đặt lịch tư vấn miễn phí
                 </Link>
@@ -218,7 +218,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
             <div className="pt-6 border-t border-slate-100 flex items-center justify-between">
               <Link
                 href="/tri-thuc"
-                className="inline-flex items-center gap-2 text-xs font-semibold text-[#002F5B] hover:text-[#C9500E] transition-colors"
+                className="inline-flex items-center gap-2 text-xs font-bold text-[#002F5B] hover:text-[#C9500E] transition-colors"
               >
                 <ArrowLeft className="w-4 h-4" />
                 <span>Quay lại danh sách bài viết</span>
@@ -234,7 +234,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
             
             {/* Table of Contents Box */}
             {article.toc && article.toc.length > 0 && (
-              <div className="bg-white rounded-[28px] p-6 space-y-4">
+              <div className="bg-white rounded-2xl p-6 shadow-[0_10px_40px_-8px_rgba(0,30,56,0.10)] space-y-4">
                 <div className="flex items-center gap-2 pb-3 border-b border-slate-100">
                   <BookOpen className="w-4 h-4 text-[#C9500E]" />
                   <h3 className="text-sm font-semibold text-[#002F5B] uppercase tracking-wider">
@@ -258,7 +258,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
             )}
 
             {/* Fast Consultation Box */}
-            <div className="bg-white rounded-[28px] p-6 space-y-4">
+            <div className="bg-white rounded-2xl p-6 shadow-[0_10px_40px_-8px_rgba(0,30,56,0.10)] space-y-4">
               <span className="text-[11px] font-semibold uppercase tracking-wider text-[#B8480C] bg-[#FFF5EC] px-2.5 py-0.5 rounded">
                 TƯ VẤN TRỰC TIẾP
               </span>
@@ -271,14 +271,14 @@ export default async function ArticleDetailPage({ params }: PageProps) {
               <div className="space-y-2 pt-1">
                 <a
                   href="tel:0989002121"
-                  className="flex items-center gap-2 p-3 rounded-xl bg-[#F5F5F7] hover:bg-slate-100 text-xs font-semibold text-[#002F5B] transition-colors border border-slate-200"
+                  className="flex items-center gap-2 p-3 rounded-xl bg-[#F8F9FA] hover:bg-slate-100 text-xs font-bold text-[#002F5B] transition-colors border border-slate-200"
                 >
                   <Phone className="w-4 h-4 text-[#C9500E]" />
                   <span>0989 002 121 (Hotline / Zalo)</span>
                 </a>
                 <Link
                   href="/lien-he"
-                  className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-[#002F5B] hover:bg-[#F76011] text-white text-xs font-semibold transition-all"
+                  className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-[#002F5B] hover:bg-[#F76011] text-white text-xs font-bold transition-all shadow-sm"
                 >
                   <span>Đặt lịch tư vấn</span>
                   <ArrowUpRight className="w-4 h-4" />
@@ -287,7 +287,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
             </div>
 
             {/* Related Articles Mini List */}
-            <div className="bg-white rounded-[28px] p-6 space-y-4">
+            <div className="bg-white rounded-2xl p-6 shadow-[0_10px_40px_-8px_rgba(0,30,56,0.10)] space-y-4">
               <h4 className="text-xs font-semibold uppercase tracking-wider text-[#002F5B] border-b border-slate-100 pb-3">
                 Bài Viết Cùng Chuyên Mục
               </h4>
@@ -312,7 +312,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                       </div>
                     )}
                     <div className="space-y-1">
-                      <h5 className="text-xs font-semibold text-[#002F5B] group-hover:text-[#C9500E] transition-colors line-clamp-2 leading-snug">
+                      <h5 className="text-xs font-bold text-[#002F5B] group-hover:text-[#C9500E] transition-colors line-clamp-2 leading-snug">
                         {rel.title}
                       </h5>
                       <span className="text-[11px] text-slate-500 block">{rel.date}</span>
@@ -336,7 +336,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
             </div>
             <Link
               href="/tri-thuc"
-              className="text-xs font-semibold text-[#C9500E] hover:text-[#002F5B] transition-colors flex items-center gap-1"
+              className="text-xs font-bold text-[#C9500E] hover:text-[#002F5B] transition-colors flex items-center gap-1"
             >
               <span>Xem tất cả ({articles.length})</span>
               <ChevronRight className="w-4 h-4" />
@@ -348,7 +348,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
               <Link
                 key={art.id}
                 href={`/tri-thuc/${art.slug || art.id}`}
-                className="card-soft bg-[#F5F5F7] rounded-[28px] border border-slate-200 overflow-hidden flex flex-col justify-between group hover:border-[#002F5B] transition-all"
+                className="card-soft bg-[#F8F9FA] rounded-2xl border border-slate-200 overflow-hidden flex flex-col justify-between group hover:border-[#002F5B] transition-all"
               >
                 <div className="aspect-[16/9] bg-slate-100 overflow-hidden relative">
                   {art.thumbnail ? (
@@ -362,13 +362,13 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                       <BookOpen className="w-8 h-8 text-[#FF7A30]" />
                     </div>
                   )}
-                  <span className="absolute top-3 left-3 bg-[#001E38]/85 text-[#FF7A30] text-[11px] font-semibold px-2 py-0.5 rounded-full backdrop-blur-sm border border-white/10">
+                  <span className="absolute top-3 left-3 bg-[#001E38]/85 text-[#FF7A30] text-[11px] font-bold px-2 py-0.5 rounded-full backdrop-blur-sm border border-white/10">
                     {art.category}
                   </span>
                 </div>
 
                 <div className="p-5 space-y-2 flex-1 flex flex-col justify-between">
-                  <h3 className="text-sm font-semibold text-[#002F5B] group-hover:text-[#C9500E] transition-colors line-clamp-2 leading-snug">
+                  <h3 className="text-sm font-bold text-[#002F5B] group-hover:text-[#C9500E] transition-colors line-clamp-2 leading-snug">
                     {art.title}
                   </h3>
                   <div className="flex items-center justify-between text-[11px] text-[#486581] pt-2 border-t border-slate-200">

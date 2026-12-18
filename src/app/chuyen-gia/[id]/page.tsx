@@ -59,12 +59,12 @@ function Rail({
       <div className="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-[220px_minmax(0,1fr)] gap-6 lg:gap-12 py-14 lg:py-20 border-t border-[#002F5B]/10 first:border-t-0">
         <div className="lg:sticky lg:top-28 self-start">
           <span
-            className="block text-5xl font-semibold leading-none"
+            className="block text-5xl font-extrabold leading-none"
             style={{ color: "transparent", WebkitTextStroke: "1.2px #F76011" }}
           >
             {no}
           </span>
-          <h2 className="mt-3 text-sm font-semibold uppercase tracking-[0.16em] text-[#002F5B]">
+          <h2 className="mt-3 text-sm font-bold uppercase tracking-[0.16em] text-[#002F5B]">
             {label}
           </h2>
         </div>
@@ -73,7 +73,7 @@ function Rail({
           <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(0,380px)] gap-10 items-start">
             <div>{children}</div>
             <figure>
-              <div className="overflow-hidden rounded-[28px] aspect-[4/3] bg-slate-100">
+              <div className="overflow-hidden rounded-3xl aspect-[4/3] bg-slate-100 shadow-[0_30px_60px_-35px_rgba(0,47,91,0.55)]">
                 <img
                   src={photo.src}
                   alt={photo.caption}
@@ -178,7 +178,7 @@ export default async function ExpertPage({
         <div className="mt-10 pt-8 border-t border-[#002F5B]/10 grid grid-cols-1 md:grid-cols-2 gap-10">
           {exp.education && (
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#C9500E]">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#C9500E]">
                 Học vấn
               </p>
               <ul className="mt-4 space-y-4">
@@ -196,7 +196,7 @@ export default async function ExpertPage({
           )}
           {exp.languages && (
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#C9500E]">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#C9500E]">
                 Ngoại ngữ
               </p>
               <p className="mt-4 pl-4 border-l-2 border-[#F76011] text-[15px] text-[#102A43] leading-relaxed">
@@ -208,13 +208,13 @@ export default async function ExpertPage({
       )}
       {exp.regions && (
         <div className="mt-10 pt-8 border-t border-[#002F5B]/10">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#C9500E]">
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#C9500E]">
             Kinh nghiệm quốc tế
           </p>
           <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8">
             {exp.regions.map((r) => (
               <li key={r.country} className="py-3 border-b border-[#002F5B]/10">
-                <p className="text-sm font-semibold text-[#002F5B]">{r.country}</p>
+                <p className="text-sm font-bold text-[#002F5B]">{r.country}</p>
                 <p className="mt-0.5 text-xs text-[#486581] leading-relaxed">
                   {r.text}
                 </p>
@@ -228,7 +228,7 @@ export default async function ExpertPage({
 
   return (
     // data-no-reveal: the whole profile is shown at once, without the site-wide fade-in on scroll
-    <div className="bg-[#F5F5F7]" data-no-reveal>
+    <div className="bg-[#F8F9FA]" data-no-reveal>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={jsonLd({
@@ -272,13 +272,13 @@ export default async function ExpertPage({
         <div className="max-w-[1400px] mx-auto px-4 sm:px-8 xl:px-12 pt-12 lg:pt-16 pb-16 lg:pb-24">
           <div className="mt-6 grid grid-cols-1 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] gap-14 lg:gap-12 items-center lg:items-end">
             <div>
-              <span className="inline-flex items-center gap-2 rounded-full bg-[#002F5B] px-4 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-white">
+              <span className="inline-flex items-center gap-2 rounded-full bg-[#002F5B] px-4 py-1.5 text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-white">
                 <span className="w-2 h-2 rounded-full bg-[#F76011] animate-pulse" />
                 {exp.role}
               </span>
-              <h1 className="mt-5 text-4xl sm:text-6xl font-semibold leading-[1.05] tracking-tight text-[#002F5B]">
+              <h1 className="mt-5 text-4xl sm:text-6xl font-extrabold leading-[1.05] tracking-tight text-[#002F5B]">
                 {firstPart}{" "}
-                <span className="text-[#F76011]">
+                <span className="bg-gradient-to-r from-[#F76011] to-[#FF9F43] bg-clip-text text-transparent">
                   {lastPart}
                 </span>
               </h1>
@@ -289,7 +289,7 @@ export default async function ExpertPage({
                 {credentials.map((c) => (
                   <li
                     key={c}
-                    className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-2 text-xs sm:text-sm font-medium text-[#002F5B] ring-1 ring-[#002F5B]/[0.08]"
+                    className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-2 text-xs sm:text-sm font-medium text-[#002F5B] shadow-[0_8px_20px_-14px_rgba(0,47,91,0.5)] ring-1 ring-[#002F5B]/[0.08]"
                   >
                     <CheckCircle2
                       weight="fill"
@@ -302,7 +302,7 @@ export default async function ExpertPage({
               <div className="mt-9 flex flex-wrap items-center gap-3">
                 <Link
                   href={`/lien-he?expert=${encodeURIComponent(exp.name)}`}
-                  className="inline-flex items-center gap-2 rounded-full bg-[#F76011] hover:bg-[#C9500E] px-7 py-3.5 text-sm font-semibold text-white transition"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#F76011] hover:bg-[#C9500E] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_14px_30px_-12px_rgba(247,96,17,0.7)] transition"
                 >
                   <Calendar className="w-4 h-4" /> Đặt lịch tư vấn với chuyên
                   gia
@@ -369,7 +369,7 @@ export default async function ExpertPage({
                       className="w-full h-full object-cover object-top"
                     />
                   ) : (
-                    <span className="w-full h-full flex items-center justify-center text-7xl font-semibold text-[#002F5B]">
+                    <span className="w-full h-full flex items-center justify-center text-7xl font-bold text-[#002F5B]">
                       {initial}
                     </span>
                   )}
@@ -377,8 +377,8 @@ export default async function ExpertPage({
               )}
               {/* floating stat cards: kept clear of the face (top card above the forehead line, bottom card below the chin); hidden on phones, where the stats strip shows the same figures */}
               {exp.highlights?.[0] && (
-                <div className="float-y absolute hidden sm:block -left-4 sm:-left-8 -top-[3%] max-w-[10.5rem] rounded-[28px] bg-white px-4 py-3 ring-1 ring-[#002F5B]/[0.06]">
-                  <p className="text-2xl font-semibold text-[#F76011] leading-none">
+                <div className="float-y absolute hidden sm:block -left-4 sm:-left-8 -top-[3%] max-w-[10.5rem] rounded-2xl bg-white px-4 py-3 shadow-[0_18px_40px_-18px_rgba(0,47,91,0.5)] ring-1 ring-[#002F5B]/[0.06]">
+                  <p className="text-2xl font-extrabold text-[#F76011] leading-none">
                     {exp.highlights[0].value}
                   </p>
                   <p className="mt-1 text-[11px] font-semibold text-[#486581]">
@@ -387,8 +387,8 @@ export default async function ExpertPage({
                 </div>
               )}
               {exp.highlights?.[3] && (
-                <div className="float-y-slow absolute hidden sm:block -right-2 sm:-right-6 bottom-[22%] max-w-[10.5rem] rounded-[28px] bg-[#002F5B] px-4 py-3 text-white">
-                  <p className="text-2xl font-semibold leading-none">
+                <div className="float-y-slow absolute hidden sm:block -right-2 sm:-right-6 bottom-[22%] max-w-[10.5rem] rounded-2xl bg-[#002F5B] px-4 py-3 text-white shadow-[0_18px_40px_-18px_rgba(0,30,56,0.7)]">
+                  <p className="text-2xl font-extrabold leading-none">
                     {exp.highlights[3].value}
                   </p>
                   <p className="mt-1 text-[11px] font-semibold text-white/75">
@@ -396,7 +396,7 @@ export default async function ExpertPage({
                   </p>
                 </div>
               )}
-              <span className="absolute left-1/2 bottom-0 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-[#002F5B] ring-1 ring-[#002F5B]/10">
+              <span className="absolute left-1/2 bottom-0 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-4 py-1.5 text-xs font-bold text-[#002F5B] shadow-md ring-1 ring-[#002F5B]/10">
                 WISE Academy Expert
               </span>
             </div>
@@ -416,7 +416,7 @@ export default async function ExpertPage({
                   key={h.label}
                   className={`py-8 px-4 ${i % 2 ? "border-l" : "sm:border-l"} ${i === 0 ? "sm:border-l-0" : ""} border-[#002F5B]/10`}
                 >
-                  <dd className="text-3xl lg:text-[34px] font-semibold tracking-tight text-[#002F5B] leading-none">
+                  <dd className="text-3xl lg:text-[34px] font-extrabold tracking-tight text-[#002F5B] leading-none">
                     {num}
                     {plus && <span className="text-[#F76011]">+</span>}
                   </dd>
@@ -466,10 +466,10 @@ export default async function ExpertPage({
                     aria-hidden="true"
                     className="absolute left-0 top-0 h-0.5 w-0 bg-[#F76011] transition-all duration-500 group-hover:w-full"
                   />
-                  <span className="text-xs font-semibold tabular-nums text-[#F76011]">
+                  <span className="text-xs font-bold tabular-nums text-[#F76011]">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <p className="mt-3 text-base xl:text-[17px] font-semibold leading-snug text-[#002F5B]">
+                  <p className="mt-3 text-base xl:text-[17px] font-bold leading-snug text-[#002F5B]">
                     {c.name}
                   </p>
                   <p className="mt-2 text-xs uppercase tracking-[0.1em] text-[#486581]">
@@ -480,7 +480,7 @@ export default async function ExpertPage({
             </ul>
             {moreCerts.length > 0 && (
               <div className="mt-12">
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#C9500E]">
+                <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#C9500E]">
                   Các khóa đào tạo chuyên sâu khác
                 </p>
                 {/* further training grouped by theme, in tidy columns */}
@@ -494,7 +494,7 @@ export default async function ExpertPage({
                     )
                     .map((g) => (
                       <div key={g}>
-                        <h3 className="pb-3 border-b-2 border-[#002F5B] text-sm font-semibold text-[#002F5B]">
+                        <h3 className="pb-3 border-b-2 border-[#002F5B] text-sm font-bold text-[#002F5B]">
                           {g}
                         </h3>
                         <ul>
@@ -532,7 +532,7 @@ export default async function ExpertPage({
                   key={t}
                   className="group flex gap-5 py-5 border-b border-[#002F5B]/10"
                 >
-                  <span className="shrink-0 w-8 text-sm font-semibold tabular-nums text-[#F76011]">
+                  <span className="shrink-0 w-8 text-sm font-bold tabular-nums text-[#F76011]">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <span className="text-[15px] leading-relaxed text-[#102A43] group-hover:text-[#002F5B] transition-colors">
@@ -558,7 +558,7 @@ export default async function ExpertPage({
                   className="grid grid-cols-1 sm:grid-cols-[230px_1fr] gap-2 sm:gap-8 py-7 border-b border-[#002F5B]/10"
                 >
                   <span
-                    className="text-2xl sm:text-[28px] font-semibold tracking-tight leading-none whitespace-nowrap"
+                    className="text-2xl sm:text-[28px] font-extrabold tracking-tight leading-none whitespace-nowrap"
                     style={
                       i === 0
                         ? { color: "#F76011" }
@@ -571,7 +571,7 @@ export default async function ExpertPage({
                     {c.period}
                   </span>
                   <div>
-                    <h3 className="text-xl font-semibold text-[#002F5B]">
+                    <h3 className="text-xl font-bold text-[#002F5B]">
                       {c.org}
                     </h3>
                     <p className="mt-1.5 text-[15px] text-[#486581] leading-relaxed">
@@ -593,7 +593,7 @@ export default async function ExpertPage({
                   className="group grid grid-cols-1 md:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] gap-2 md:gap-10 py-6 border-b border-[#002F5B]/10"
                 >
                   <div>
-                    <h3 className="font-semibold text-[#002F5B] group-hover:text-[#C9500E] transition-colors">
+                    <h3 className="font-bold text-[#002F5B] group-hover:text-[#C9500E] transition-colors">
                       {e.client}
                     </h3>
                     {e.period && (
@@ -617,11 +617,11 @@ export default async function ExpertPage({
         <section className="relative isolate overflow-hidden bg-[#002F5B] text-white px-4 sm:px-8 xl:px-12 py-16 lg:py-24">
           <div aria-hidden="true" className="absolute -left-32 -top-32 -z-10 w-[460px] h-[460px] rounded-full bg-[#F76011]/15 blur-3xl" />
           <div className="max-w-[1400px] mx-auto">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#FFB27A]">Khách hàng nói gì</p>
-            <h2 className="mt-2 text-2xl sm:text-4xl font-semibold">Đối tác đánh giá về {exp.name.split(" (")[0]}</h2>
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#FFB27A]">Khách hàng nói gì</p>
+            <h2 className="mt-2 text-2xl sm:text-4xl font-bold">Đối tác đánh giá về {exp.name.split(" (")[0]}</h2>
             <div className="mt-10 columns-1 md:columns-2 xl:columns-3 gap-6">
               {exp.testimonials.map((t) => (
-                <figure key={t.name} className="mb-6 break-inside-avoid rounded-[28px] bg-white/[0.06] p-6 ring-1 ring-white/10">
+                <figure key={t.name} className="mb-6 break-inside-avoid rounded-2xl bg-white/[0.06] p-6 ring-1 ring-white/10">
                   <span aria-hidden="true" className="block text-5xl leading-none font-serif text-[#F76011]">&ldquo;</span>
                   <blockquote className="mt-1 text-[15px] leading-relaxed text-white/90">{t.quote}</blockquote>
                   <figcaption className="mt-5 pt-4 border-t border-white/10">
@@ -660,7 +660,7 @@ export default async function ExpertPage({
                     </div>
                   )}
                   <div className="p-5">
-                    <p className="text-[11px] font-semibold uppercase tracking-wider text-[#C9500E]">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#C9500E]">
                       {p.client}
                     </p>
                     <h3 className="mt-1.5 text-base font-semibold text-[#002F5B] leading-snug">
@@ -696,7 +696,7 @@ export default async function ExpertPage({
                   href={`/chuyen-gia/${o.id}`}
                   className="group card-soft flex items-center gap-4 p-5"
                 >
-                  <span className="w-16 h-16 shrink-0 rounded-full overflow-hidden bg-slate-100 ring-2 ring-white">
+                  <span className="w-16 h-16 shrink-0 rounded-full overflow-hidden bg-slate-100 ring-2 ring-white shadow">
                     {o.image && (
                       <img
                         src={o.image}
@@ -707,7 +707,7 @@ export default async function ExpertPage({
                     )}
                   </span>
                   <span>
-                    <span className="block text-[11px] font-semibold uppercase tracking-wider text-[#C9500E] leading-snug">
+                    <span className="block text-[11px] font-bold uppercase tracking-wider text-[#C9500E] leading-snug">
                       {o.role}
                     </span>
                     <span className="mt-1 block font-semibold text-[#002F5B] group-hover:text-[#F76011] transition-colors">

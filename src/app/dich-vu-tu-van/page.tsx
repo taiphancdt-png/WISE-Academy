@@ -241,7 +241,7 @@ export default function ConsultingPage() {
                 <span className="flex w-11 h-11 items-center justify-center rounded-full bg-[#FFF5EC] text-[#F76011] transition-colors group-hover:bg-[#F76011] group-hover:text-white">
                   <Icon weight="duotone" className="w-6 h-6" />
                 </span>
-                <p className="mt-4 text-base font-semibold text-[#002F5B] leading-snug transition-colors group-hover:text-[#C9500E]">
+                <p className="mt-4 text-base font-bold text-[#002F5B] leading-snug transition-colors group-hover:text-[#C9500E]">
                   {p.short}
                 </p>
                 <p className="mt-1.5 text-sm text-[#486581] leading-relaxed">{p.subtitle}.</p>
@@ -265,10 +265,10 @@ export default function ConsultingPage() {
 
       {/* The five services in detail: alternating image / text */}
       {services.map((s, idx) => (
-        <section key={s.id} id={`dich-vu-${s.id}`} className={`${idx % 2 ? "bg-[#F5F5F7]" : "bg-white"} py-16 lg:py-20 px-4 sm:px-6 scroll-mt-24`}>
+        <section key={s.id} id={`dich-vu-${s.id}`} className={`${idx % 2 ? "bg-[#F8F9FA]" : "bg-white"} py-16 lg:py-20 px-4 sm:px-6 scroll-mt-24`}>
           <div className={`max-w-[1400px] mx-auto grid grid-cols-1 gap-x-14 sm:px-2 xl:px-6 gap-y-8 lg:gap-y-0 lg:items-center ${idx % 2 ? "lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]" : "lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]"}`}>
             {/* shop-floor photo, landscape 4:3 in 5/12 of the width */}
-            <div className={`relative w-full aspect-[4/3] rounded-[28px] overflow-hidden bg-slate-100 lg:row-start-1 ${idx % 2 ? "lg:col-start-2" : "lg:col-start-1"}`}>
+            <div className={`relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-100 lg:row-start-1 ${idx % 2 ? "lg:col-start-2" : "lg:col-start-1"}`}>
               <img src={s.image} alt={s.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
               <span className="absolute left-4 top-4 rounded-full bg-[#002F5B]/90 px-3 py-1 text-xs font-semibold text-white">
                 {s.id} · {s.part}
@@ -285,7 +285,7 @@ export default function ConsultingPage() {
                   {s.results.map((r) => (
                     <div key={r.label} className="rounded-xl bg-white border border-[#002F5B]/10 px-3 py-2.5">
                       <dt className="sr-only">{r.label}</dt>
-                      <dd className="text-lg sm:text-xl font-semibold text-[#002F5B] leading-tight">{r.value}</dd>
+                      <dd className="text-lg sm:text-xl font-bold text-[#002F5B] leading-tight">{r.value}</dd>
                       <dd className="mt-0.5 text-xs text-[#486581] leading-snug">{r.label}</dd>
                     </div>
                   ))}
@@ -294,7 +294,7 @@ export default function ConsultingPage() {
               {"results" in s && s.results && (
                 <p className="mt-1.5 text-[11px] text-[#486581]">Mức cải thiện điển hình tại các doanh nghiệp sản xuất áp dụng Lean, mang tính tham khảo.</p>
               )}
-              <p className="mt-5 text-xs font-semibold uppercase tracking-wider text-[#002F5B]">Công cụ & kỹ thuật</p>
+              <p className="mt-5 text-xs font-bold uppercase tracking-wider text-[#002F5B]">Công cụ & kỹ thuật</p>
               <ul className="mt-2 flex flex-wrap gap-2">
                 {s.tools.map((t) => (
                   <li key={t} className="rounded-full border border-[#F76011]/40 bg-[#FFF5EC] px-3 py-1 text-xs font-semibold text-[#B8480C]">

@@ -6,7 +6,7 @@ export interface VisionMissionItem {
   title: string;
   icon: React.ReactNode;
   body: React.ReactNode;
-  className: string; // background, text colour and of the card
+  className: string; // background, text colour and shadow of the card
 }
 
 const D = 168; // the centre circle
@@ -18,10 +18,10 @@ const OUT = SIDE / 2; // the icon circles sit on the cards' outer edges, half ou
 const PAD_OUT = SIDE_NOTCH + 22; // text clears the outer notch
 // soft tints of each card's colour for its icon circle
 const TINT = [
-  { bg: "bg-[#EBF3FA]", ring: "border-[#002F5B]/25", icon: "text-[#002F5B]" },
-  { bg: "bg-[#FFF5EC]", ring: "border-[#F76011]/25", icon: "text-[#F76011]" },
+  { bg: "bg-gradient-to-br from-white to-[#E6EFF9]", ring: "border-[#3A78B5]/25", icon: "text-[#3A78B5]" },
+  { bg: "bg-gradient-to-br from-white to-[#FDECDF]", ring: "border-[#EC7428]/25", icon: "text-[#EC7428]" },
 ];
-const SHADOW = ["none", "none"]; // flat surfaces, no cast shadow
+const SHADOW = ["drop-shadow(0 22px 28px rgba(28,86,144,0.3))", "drop-shadow(0 22px 28px rgba(236,116,40,0.3))"];
 const smooth = (e0: number, e1: number, x: number) => {
   const t = Math.max(0, Math.min(1, (x - e0) / (e1 - e0)));
   return t * t * (3 - 2 * t);
@@ -126,6 +126,7 @@ export default function VisionMission({ items }: { items: [VisionMissionItem, Vi
   // the decorated circle shared by the W mark and the two icons
   const circle = (children: React.ReactNode, ring: number) => (
     <>
+      <div className="absolute -inset-5 rounded-full bg-[radial-gradient(circle,rgba(247,96,17,0.18),transparent_70%)]" />
       <div
         ref={(el) => {
           ringRefs.current[ring] = el;
@@ -135,7 +136,7 @@ export default function VisionMission({ items }: { items: [VisionMissionItem, Vi
         <div className="h-full w-full rounded-full bg-white" />
       </div>
       <div className="absolute inset-[10px] rounded-full border border-dashed border-[#002F5B]/20" />
-      <div className="absolute inset-[18px] rounded-full bg-white flex items-center justify-center">
+      <div className="absolute inset-[18px] rounded-full bg-white shadow-[0_18px_40px_-16px_rgba(0,47,91,0.45)] flex items-center justify-center">
         {children}
       </div>
     </>
@@ -183,7 +184,7 @@ export default function VisionMission({ items }: { items: [VisionMissionItem, Vi
             aria-hidden="true"
           >
             {/* lighter than the W circle: a soft tint of the card's colour, a white rim and a thin tinted line */}
-            <div className={`absolute inset-0 rounded-full border-4 border-white ${TINT[i].bg}`} />
+            <div className={`absolute inset-0 rounded-full border-4 border-white shadow-[0_14px_32px_-18px_rgba(0,47,91,0.35)] ${TINT[i].bg}`} />
             <div className={`absolute inset-[12px] rounded-full border ${TINT[i].ring}`} />
             <span className={`absolute inset-0 m-auto w-[44%] h-[44%] ${TINT[i].icon} [&>svg]:w-full [&>svg]:h-full`}>{it.icon}</span>
           </div>
@@ -196,7 +197,7 @@ export default function VisionMission({ items }: { items: [VisionMissionItem, Vi
             <span className="relative w-[50%]">
               <img src="/images/brand/logo-mark.png" alt="" className="w-full" />
               {/* beside the top of the W's right arm, with a small gap */}
-              <span className="absolute left-full top-[16%] ml-[3px] text-[26px] font-semibold leading-[0.6] text-[#002F5B]">®</span>
+              <span className="absolute left-full top-[16%] ml-[3px] text-[26px] font-bold leading-[0.6] text-[#002F5B]">®</span>
             </span>,
             0,
           )}
