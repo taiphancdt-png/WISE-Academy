@@ -8,7 +8,7 @@ import type { Course, Project, Expert, Article } from "@/types";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "WISE Academy | Đồng hành tối ưu vận hành, năng suất, chất lượng",
+  title: "WISE Academy | Tối ưu vận hành, năng suất, chất lượng",
   description:
     "WISE Academy đồng hành cùng doanh nghiệp tối ưu vận hành, tăng năng suất và chất lượng bền vững qua tư vấn hiện trường và đào tạo Lean Six Sigma, 5S, TPM.",
   path: "/",

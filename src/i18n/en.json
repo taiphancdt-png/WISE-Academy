@@ -13075,6 +13075,10 @@
   "s": "Ma trận quyền lực - mức độ quan tâm",
   "t": "The power - interest matrix"
  },
+ "cb0ae301a60db3f9": {
+  "s": "Tối ưu vận hành, năng suất, chất lượng",
+  "t": "Operational excellence, productivity and quality"
+ },
  "cb1c099563b91afb": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Trước khi lập phiếu, cần xác định rõ mục tiêu để thu thập đúng thông tin và chọn cách thực hiện phù hợp.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Before creating a check sheet, define the goal clearly so you collect the right information and choose a suitable method.</span>"

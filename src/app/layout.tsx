@@ -19,7 +19,7 @@ const sans = Be_Vietnam_Pro({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "WISE Academy | Đồng hành tối ưu vận hành, năng suất, chất lượng",
+    default: "WISE Academy | Tối ưu vận hành, năng suất, chất lượng",
     template: "%s",
   },
   description:
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   authors: [{ name: "WISE Academy" }],
   openGraph: {
     siteName: SITE_NAME,
-    title: "WISE Academy | Đồng hành tối ưu vận hành, năng suất, chất lượng",
+    title: "WISE Academy | Tối ưu vận hành, năng suất, chất lượng",
     description: "WISE Academy đồng hành cùng doanh nghiệp tối ưu vận hành, tăng năng suất và chất lượng bền vững qua tư vấn hiện trường và đào tạo Lean Six Sigma, 5S, TPM.",
     images: [OG_IMAGE],
     locale: "vi_VN",

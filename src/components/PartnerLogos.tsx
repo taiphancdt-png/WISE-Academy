@@ -29,11 +29,12 @@ export default function PartnerLogos({ className = "" }: { className?: string })
               <li
                 key={`${c.logo}-${i}`}
                 className="shrink-0 w-[200px] sm:w-[240px] flex items-center justify-center h-16"
+                // the second copy only closes the loop: it keeps its alt text for scanners but is hidden from screen readers
                 aria-hidden={i >= clients.length || undefined}
               >
                 <img
                   src={`/images/clients/${c.logo}.png`}
-                  alt={i >= clients.length ? "" : c.name}
+                  alt={c.name}
                   title={c.name}
                   width={c.w}
                   height={c.h}
