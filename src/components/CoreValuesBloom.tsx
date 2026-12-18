@@ -135,7 +135,7 @@ export default function CoreValuesBloom({
             transform={`translate(0 ${-PETAL_L * 0.9}) rotate(${-CLOSED_ANGLE[i]}) scale(${LETTER_CLOSED})`}
             textAnchor="middle"
             dominantBaseline="central"
-            className="font-extrabold"
+            className="font-semibold"
             fontSize={45}
             fill={PETAL_INK[i]}
             style={{ mixBlendMode: "normal" }}
@@ -151,13 +151,13 @@ export default function CoreValuesBloom({
   );
 
   const card = (v: CoreValue, i: number, extra = "") => (
-    <div className={`relative overflow-hidden rounded-2xl bg-white/90 p-4 xl:p-5 shadow-[0_18px_40px_-24px_rgba(0,47,91,0.45)] ring-1 ring-[#002F5B]/[0.06] ${extra}`}>
+    <div className={`relative overflow-hidden rounded-[28px] bg-white/90 p-4 xl:p-5 ring-1 ring-[#002F5B]/[0.06] ${extra}`}>
       {/* big see-through letter in the corner */}
-      <span aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-7 select-none text-[120px] font-extrabold leading-none" style={{ color: PETAL[i], opacity: 0.1 }}>
+      <span aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-7 select-none text-[120px] font-semibold leading-none" style={{ color: PETAL[i], opacity: 0.1 }}>
         {v.letter}
       </span>
       {/* the core value itself, as the card's headline label */}
-      <p className="relative text-xl xl:text-2xl font-extrabold uppercase leading-none tracking-[0.06em]" style={{ color: LABEL[i] }}>
+      <p className="relative text-xl xl:text-2xl font-semibold uppercase leading-none tracking-[0.06em]" style={{ color: LABEL[i] }}>
         {v.word}
       </p>
       <h3 className="relative mt-3 text-lg font-semibold leading-snug text-[#002F5B] whitespace-pre-line">{v.title}</h3>

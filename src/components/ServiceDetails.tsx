@@ -57,7 +57,7 @@ export default function ServiceDetails({
         className={`${col} lg:row-start-2 grid transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${open ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
       >
         <div className="overflow-hidden">
-          <h3 className="mt-6 text-xs font-bold uppercase tracking-wider text-[#002F5B]">{listTitle}</h3>
+          <h3 className="mt-6 text-xs font-semibold uppercase tracking-wider text-[#002F5B]">{listTitle}</h3>
           <ul className="mt-2">
             {items.map((d) => (
               <li key={d} className="plus-item !font-medium">

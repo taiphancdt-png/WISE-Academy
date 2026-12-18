@@ -53,7 +53,7 @@ function CourseCard({ course }: { course: Course }) {
           </div>
         )}
         <div className="pt-5 flex flex-col flex-grow">
-          <span className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#102A43]">
+          <span className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#102A43]">
             <span className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: course.accent_color || "#002F5B" }} />
             {course.badge}
           </span>
@@ -62,11 +62,11 @@ function CourseCard({ course }: { course: Course }) {
 
           <dl className="mt-4 space-y-3 text-sm">
             <div>
-              <dt className="text-[11px] font-bold uppercase tracking-wider text-[#002F5B]">Đối tượng</dt>
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#002F5B]">Đối tượng</dt>
               <dd className="mt-1 text-[#486581]">{course.target}</dd>
             </div>
             <div>
-              <dt className="text-[11px] font-bold uppercase tracking-wider text-[#002F5B]">Kết quả đạt được</dt>
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#002F5B]">Kết quả đạt được</dt>
               <dd>
                 <ul className="mt-1">
                   {course.outcomes.slice(0, 3).map((out) => (
@@ -105,18 +105,18 @@ function CourseCard({ course }: { course: Course }) {
 // One expandable row of the practitioner list; the open row shows the full course details.
 function CourseAccordionItem({ course, open, onToggle }: { course: Course; open: boolean; onToggle: () => void }) {
   return (
-    <li id={course.id} className="scroll-mt-40 bg-white border border-slate-200 rounded-xl overflow-hidden">
+    <li id={course.id} className="scroll-mt-40 bg-white border border-slate-200 rounded-[28px] overflow-hidden">
       <button
         type="button"
         onClick={onToggle}
         aria-expanded={open}
-        className="w-full flex items-center gap-4 px-4 sm:px-5 py-4 text-left hover:bg-[#F8F9FA] transition-colors"
+        className="w-full flex items-center gap-4 px-4 sm:px-5 py-4 text-left hover:bg-[#F5F5F7] transition-colors"
       >
         {course.image && (
           <img src={course.image} alt="" className="hidden sm:block w-20 h-12 rounded-md object-cover shrink-0" loading="lazy" />
         )}
         <span className="flex-grow min-w-0">
-          <span className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#486581]">
+          <span className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#486581]">
             <span className="w-2 h-2 rounded-full" style={{ backgroundColor: course.accent_color || "#002F5B" }} />
             {course.badge}
           </span>
@@ -135,15 +135,15 @@ function CourseAccordionItem({ course, open, onToggle }: { course: Course; open:
             {course.summary && <p className="mb-4 text-sm text-[#486581] leading-relaxed">{course.summary}</p>}
             <dl className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
               <div>
-                <dt className="text-[11px] font-bold uppercase tracking-wider text-[#002F5B]">Đối tượng</dt>
+                <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#002F5B]">Đối tượng</dt>
                 <dd className="mt-1 text-[#486581]">{course.target}</dd>
               </div>
               <div>
-                <dt className="text-[11px] font-bold uppercase tracking-wider text-[#002F5B]">Thời lượng</dt>
+                <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#002F5B]">Thời lượng</dt>
                 <dd className="mt-1 text-[#486581]">{course.duration}</dd>
               </div>
             </dl>
-            <p className="mt-4 text-[11px] font-bold uppercase tracking-wider text-[#002F5B]">Kết quả đạt được</p>
+            <p className="mt-4 text-[11px] font-semibold uppercase tracking-wider text-[#002F5B]">Kết quả đạt được</p>
             <ul className="mt-1">
               {course.outcomes.map((out) => (
                 <li key={out} className="plus-item !py-1.5 !border-0 !font-normal !text-[#486581]">
@@ -187,7 +187,7 @@ function PractitionerSection({ courses }: { courses: Course[] }) {
         return (
           <section key={topic} aria-label={topic}>
             <h3 className="mb-3 flex items-center gap-3 text-lg sm:text-xl font-semibold text-[#002F5B]">
-              <span className="w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0">
+              <span className="w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-semibold flex items-center justify-center shrink-0">
                 {ti + 1}
               </span>
               {topic}
@@ -232,7 +232,7 @@ export default function TrainingClient({ courses: allCourses }: { courses: Cours
   );
 
   return (
-    <div className="bg-[#F8F9FA]">
+    <div className="bg-[#F5F5F7]">
       <PageHero
         eyebrow="Chương trình đào tạo thực chiến"
         image="/images/projects/pouchen-group-khoa-dao-tao-lean-six-sigma-green-belt/photo_2.webp"
@@ -268,7 +268,7 @@ export default function TrainingClient({ courses: allCourses }: { courses: Cours
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Tìm kiếm chuyên đề..."
-              className="w-full pl-10 pr-4 py-2.5 rounded-full bg-[#F8F9FA] border border-slate-200 text-sm focus:outline-none focus:border-[#F76011] focus:ring-2 focus:ring-[#F76011]/15"
+              className="w-full pl-10 pr-4 py-2.5 rounded-full bg-[#F5F5F7] border border-slate-200 text-sm focus:outline-none focus:border-[#F76011] focus:ring-2 focus:ring-[#F76011]/15"
             />
           </label>
         </div>

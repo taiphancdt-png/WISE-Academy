@@ -11,7 +11,7 @@ interface SectionBadgeProps {
 export default function SectionBadge({ title, light = false }: SectionBadgeProps) {
   return (
     <span
-      className={`block text-[11px] sm:text-xs font-bold tracking-[0.2em] uppercase mb-3 ${
+      className={`block text-[11px] sm:text-xs font-semibold tracking-[0.2em] uppercase mb-3 ${
         light ? "text-[#FF7A30]" : "text-[#C9500E]"
       }`}
     >

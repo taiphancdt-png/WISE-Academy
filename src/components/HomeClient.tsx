@@ -152,7 +152,7 @@ export default function HomeClient({
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#001E38]/95 via-[#002F5B]/80 to-[#002F5B]/25" />
         <div className="hero-enter max-w-6xl mx-auto px-4 sm:px-6 pt-20 pb-24 sm:pt-24 sm:pb-32 lg:pb-36">
           <div className="max-w-2xl">
-            <h1 className="text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight leading-[1.1]">
+            <h1 className="text-4xl sm:text-5xl lg:text-[56px] font-semibold tracking-tight leading-[1.1]">
               <span className="block">Tối ưu vận hành,</span>
               <span className="block">tăng năng suất,</span>
               <span className="block text-[#FF7A30]">giảm chi phí</span>
@@ -186,7 +186,7 @@ export default function HomeClient({
       {/* 3. CONSULTING SOLUTIONS (collage left) */}
       <section className="bg-white py-16 lg:py-24 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          <div className="grid grid-cols-2 gap-3 rounded-2xl overflow-hidden">
+          <div className="grid grid-cols-2 gap-3 rounded-[28px] overflow-hidden">
             <img src={IMG.gemba} alt="Cải tiến tại hiện trường" className="w-full h-full object-cover row-span-2 aspect-[3/4]" loading="lazy" />
             <img src={IMG.workshop} alt="Workshop thực hành" className="w-full aspect-[4/3] object-cover" loading="lazy" />
             <img src={IMG.floor} alt="Cải tiến quy trình" className="w-full aspect-[4/3] object-cover" loading="lazy" />
@@ -265,7 +265,7 @@ export default function HomeClient({
               ))}
             </ol>
           </div>
-          <div className="order-1 lg:order-2 grid grid-cols-2 gap-3 rounded-2xl overflow-hidden">
+          <div className="order-1 lg:order-2 grid grid-cols-2 gap-3 rounded-[28px] overflow-hidden">
             <img src={IMG.classroom} alt="Đào tạo tại doanh nghiệp" className="w-full aspect-[4/3] object-cover" loading="lazy" />
             <img src={IMG.chart} alt="Đo lường kết quả" className="w-full aspect-[4/3] object-cover" loading="lazy" />
             <img src={IMG.lineBalance} alt="Cân bằng công việc tại hiện trường" className="w-full aspect-[4/3] object-cover" loading="lazy" />
@@ -277,7 +277,7 @@ export default function HomeClient({
       {/* 6. FEATURED PROJECT (image left) */}
       <section className="bg-white py-16 lg:py-24 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          <div className="rounded-2xl overflow-hidden aspect-[4/3] bg-slate-100">
+          <div className="rounded-[28px] overflow-hidden aspect-[4/3] bg-slate-100">
             <img
               key={activeProject.id}
               src={activeProject.cover || activeProject.gallery?.[0] || IMG.kickoff}
@@ -311,7 +311,7 @@ export default function HomeClient({
               {activeProject.results.map((res) => (
                 <li key={res.label} className="plus-item">
                   <span>
-                    <span className="text-[#F76011] font-extrabold mr-1.5">{res.metric}</span>
+                    <span className="text-[#F76011] font-semibold mr-1.5">{res.metric}</span>
                     {res.label}
                   </span>
                 </li>
@@ -328,11 +328,11 @@ export default function HomeClient({
       </section>
 
       {/* 7. STATS BAND */}
-      <section className="bg-[#F8F9FA] border-y border-slate-200 py-12 px-4 sm:px-6">
+      <section className="bg-[#F5F5F7] border-y border-slate-200 py-12 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
           {stats.map((s) => (
             <div key={s.label}>
-              <div className="text-3xl sm:text-4xl font-bold text-[#002F5B]">
+              <div className="text-3xl sm:text-4xl font-semibold text-[#002F5B]">
                 <CountUp value={s.value} />
               </div>
               <div className="mt-2 text-xs sm:text-sm text-[#486581]">{s.label}</div>
@@ -344,7 +344,7 @@ export default function HomeClient({
       {/* 8. WHY WISE */}
       <section className="bg-white py-16 lg:py-24 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          <div className="rounded-2xl overflow-hidden aspect-[4/3]">
+          <div className="rounded-[28px] overflow-hidden aspect-[4/3]">
             <img src={IMG.why} alt="Workshop cùng WISE Academy" className="w-full h-full object-cover" loading="lazy" />
           </div>
           <div>
@@ -383,11 +383,11 @@ export default function HomeClient({
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-14">
             {experts.map((expert) => (
               <div key={expert.id} className="card-soft relative pt-14 pb-6 px-6 text-center">
-                <div className="absolute -top-10 left-1/2 -translate-x-1/2 w-20 h-20 rounded-full overflow-hidden ring-4 ring-white shadow-md bg-[#002F5B]">
+                <div className="absolute -top-10 left-1/2 -translate-x-1/2 w-20 h-20 rounded-full overflow-hidden ring-4 ring-white bg-[#002F5B]">
                   {expert.image ? (
                     <img src={expert.image} alt={expert.name} className="w-full h-full object-cover object-top" />
                   ) : (
-                    <span className="w-full h-full flex items-center justify-center text-white text-2xl font-bold">
+                    <span className="w-full h-full flex items-center justify-center text-white text-2xl font-semibold">
                       {expert.name.split(" ").pop()?.charAt(0)}
                     </span>
                   )}
@@ -402,7 +402,7 @@ export default function HomeClient({
       </section>
 
       {/* 10. ARTICLES */}
-      <section className="bg-[#F8F9FA] py-16 lg:py-24 px-4 sm:px-6">
+      <section className="bg-[#F5F5F7] py-16 lg:py-24 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
             <div>
@@ -486,7 +486,7 @@ export default function HomeClient({
                 </span>
                 <span>
                   <span className="block text-xs text-[#486581]">Gọi trực tiếp</span>
-                  <span className="block text-lg font-bold text-[#002F5B] group-hover:text-[#F76011] transition-colors">
+                  <span className="block text-lg font-semibold text-[#002F5B] group-hover:text-[#F76011] transition-colors">
                     0989 002 121 (Ms. Thủy)
                   </span>
                 </span>

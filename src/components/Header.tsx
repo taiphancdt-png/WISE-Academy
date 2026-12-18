@@ -63,9 +63,7 @@ export default function Header() {
 
       {/* Main Navigation Header */}
       <header
-        className={`sticky top-0 z-50 w-full bg-white border-b border-slate-200 transition-shadow duration-300 ${
-          isScrolled ? "shadow-md shadow-[#001E38]/5" : ""
-        }`}
+        className="sticky top-0 z-50 w-full bg-white/85 backdrop-blur-xl backdrop-saturate-150 border-b border-black/[0.08]"
       >
         <div
           className={`w-full max-w-[1400px] mx-auto px-4 sm:px-8 xl:px-12 flex items-center justify-between gap-6 transition-all duration-300 ${

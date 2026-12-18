@@ -22,7 +22,7 @@ export default function ProjectDetails({
 
   const block = (title: string, body: React.ReactNode) => (
     <div>
-      <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-[#C9500E]">
+      <h3 className="text-xs font-semibold uppercase tracking-[0.14em] text-[#C9500E]">
         {title}
       </h3>
       <div className="mt-2 text-sm sm:text-[15px] text-[#486581] leading-relaxed">
@@ -69,7 +69,7 @@ export default function ProjectDetails({
                       <ol className="mt-4 space-y-2.5">
                         {project.steps.map((s, i) => (
                           <li key={s.name} className="flex gap-3">
-                            <span className="shrink-0 w-7 h-7 rounded-full bg-[#F76011] text-white text-xs font-bold flex items-center justify-center">
+                            <span className="shrink-0 w-7 h-7 rounded-full bg-[#F76011] text-white text-xs font-semibold flex items-center justify-center">
                               {s.name[0]}
                             </span>
                             <span>

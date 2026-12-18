@@ -237,13 +237,13 @@ export default function RgpdcaLoop({ steps }: { steps: RgpdcaStep[] }) {
           <li
             key={item.phase}
             className={`relative card-soft !transform-none p-6 lg:px-6 lg:py-4 transition-[box-shadow,outline-color] duration-500 outline outline-2 ${
-              on && animate ? "outline-[#F76011] shadow-[0_18px_40px_-12px_rgba(247,96,17,0.35)]" : "outline-transparent"
+              on && animate ? "outline-[#F76011]" : "outline-transparent"
             } ${PLACE[i]}`}
           >
             <div className="flex items-center gap-4">
               <span
                 translate="no"
-                className={`w-14 h-14 lg:w-11 lg:h-11 rounded-xl text-3xl lg:text-2xl font-extrabold flex items-center justify-center shrink-0 transition-colors duration-500 ${
+                className={`w-14 h-14 lg:w-11 lg:h-11 rounded-xl text-3xl lg:text-2xl font-semibold flex items-center justify-center shrink-0 transition-colors duration-500 ${
                   on ? "bg-[#F76011] text-white" : "bg-[#002F5B] text-[#FF7A30]"
                 }`}
               >
@@ -251,7 +251,7 @@ export default function RgpdcaLoop({ steps }: { steps: RgpdcaStep[] }) {
               </span>
               <span className="leading-tight">
                 <span className="block text-xs font-semibold text-[#486581]">Bước {String(step).padStart(2, "0")}</span>
-                <span className="block text-sm font-bold uppercase tracking-wide text-[#002F5B]">
+                <span className="block text-sm font-semibold uppercase tracking-wide text-[#002F5B]">
                   <span className="text-[#F76011]">{item.code.charAt(0)}</span>
                   {item.code.split(" - ")[1].slice(1)}
                 </span>
@@ -264,7 +264,7 @@ export default function RgpdcaLoop({ steps }: { steps: RgpdcaStep[] }) {
             {arrow && (
               <span
                 aria-hidden="true"
-                className={`hidden lg:flex absolute w-9 h-9 rounded-full bg-[#F76011] text-white items-center justify-center shadow-md shadow-[#F76011]/30 ${arrow.pos}`}
+                className={`hidden lg:flex absolute w-9 h-9 rounded-full bg-[#F76011] text-white items-center justify-center ${arrow.pos}`}
               >
                 <arrow.Icon className="w-5 h-5" />
               </span>
@@ -338,7 +338,7 @@ export default function RgpdcaLoop({ steps }: { steps: RgpdcaStep[] }) {
           {steps.map((item, i) => (
             <span
               key={item.phase}
-              className={`text-xl font-extrabold transition-all duration-500 ${
+              className={`text-xl font-semibold transition-all duration-500 ${
                 isOn(i) ? "scale-125" : "text-[#002F5B]/30"
               }`}
               style={isOn(i) ? { color: STEP_TEXT[i] } : undefined}

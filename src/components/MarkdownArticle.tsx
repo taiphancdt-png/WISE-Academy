@@ -73,7 +73,7 @@ export default function MarkdownArticle({ content }: MarkdownArticleProps) {
       const altText = imgMatch[1] || "Hình ảnh bài viết";
       const imgUrl = imgMatch[2];
       elements.push(
-        <figure key={`img-${elements.length}`} className="my-8 rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm group relative">
+        <figure key={`img-${elements.length}`} className="my-8 rounded-[28px] overflow-hidden border border-slate-200 bg-white group relative">
           <div className="relative aspect-auto max-h-[500px] overflow-hidden bg-slate-50 flex items-center justify-center">
             <img
               src={imgUrl}
@@ -140,7 +140,7 @@ export default function MarkdownArticle({ content }: MarkdownArticleProps) {
         <h3
           key={`h3-${elements.length}`}
           id={anchor}
-          className="text-lg sm:text-xl font-bold text-[#002F5B] mt-8 mb-3 scroll-mt-24 flex items-center gap-2"
+          className="text-lg sm:text-xl font-semibold text-[#002F5B] mt-8 mb-3 scroll-mt-24 flex items-center gap-2"
         >
           <span className="w-2 h-2 rounded-full bg-[#F76011]" />
           <span>{title}</span>

@@ -21,9 +21,9 @@ export function Section({
   id?: string;
   wide?: boolean;
 }) {
-  const bg = { white: "bg-white", muted: "bg-[#F8F9FA]", navy: "bg-[#001E38] text-white" }[tone];
+  const bg = { white: "bg-white", muted: "bg-[#F5F5F7]", navy: "bg-[#001E38] text-white" }[tone];
   return (
-    <section id={id} className={`${bg} py-16 lg:py-24 px-4 sm:px-6 ${className}`}>
+    <section id={id} className={`${bg} py-20 lg:py-[90px] px-4 sm:px-6 ${className}`}>
       <Container className={wide ? "max-w-7xl w-full" : "w-full"}>{children}</Container>
     </section>
   );
@@ -49,8 +49,8 @@ export function SectionHeader({
     return (
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
         <div className="max-w-2xl">
-          <h2 className={`text-3xl sm:text-[34px] font-semibold leading-tight ${titleColor}`}>{title}</h2>
-          {description && <p className={`mt-3 text-sm sm:text-base leading-relaxed ${descColor}`}>{description}</p>}
+          <h2 className={`text-[32px] sm:text-[40px] font-semibold leading-[1.1] tracking-[-0.02em] ${titleColor}`}>{title}</h2>
+          {description && <p className={`mt-4 text-base sm:text-[17px] leading-[1.47] tracking-[-0.01em] ${descColor}`}>{description}</p>}
         </div>
         <div className="shrink-0">{action}</div>
       </div>
@@ -58,8 +58,8 @@ export function SectionHeader({
   }
   return (
     <div className={`mb-12 ${align === "center" ? "text-center max-w-2xl mx-auto" : "max-w-2xl"}`}>
-      <h2 className={`text-3xl sm:text-[34px] font-semibold leading-tight ${titleColor}`}>{title}</h2>
-      {description && <p className={`mt-3 text-sm sm:text-base leading-relaxed ${descColor}`}>{description}</p>}
+      <h2 className={`text-[32px] sm:text-[40px] font-semibold leading-[1.1] tracking-[-0.02em] ${titleColor}`}>{title}</h2>
+      {description && <p className={`mt-4 text-base sm:text-[17px] leading-[1.47] tracking-[-0.01em] ${descColor}`}>{description}</p>}
     </div>
   );
 }
@@ -107,10 +107,10 @@ export function CtaBand({
   label?: string;
 }) {
   return (
-    <section className="bg-[#002F5B] text-white py-16 px-4 sm:px-6">
+    <section className="bg-[#002F5B] text-white py-20 lg:py-[90px] px-4 sm:px-6">
       <Container className="text-center max-w-3xl">
-        <h2 className="text-2xl sm:text-3xl font-semibold leading-tight">{title}</h2>
-        {description && <p className="mt-4 text-sm sm:text-base text-white/80 leading-relaxed">{description}</p>}
+        <h2 className="text-[32px] sm:text-[40px] font-semibold leading-[1.1] tracking-[-0.02em]">{title}</h2>
+        {description && <p className="mt-4 text-base sm:text-[17px] text-white/80 leading-[1.47]">{description}</p>}
         <div className="mt-8">
           <ButtonLink href={href}>{label}</ButtonLink>
         </div>

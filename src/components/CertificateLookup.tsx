@@ -97,7 +97,7 @@ export default function CertificateLookup() {
     <div>
       <form
         onSubmit={submit}
-        className="rounded-3xl bg-white p-6 sm:p-8 shadow-[0_24px_50px_-30px_rgba(0,47,91,0.45)] ring-1 ring-[#002F5B]/[0.06]"
+        className="rounded-[28px] bg-white p-6 sm:p-8 ring-1 ring-[#002F5B]/[0.06]"
       >
         <label
           htmlFor="cert-code"
@@ -128,7 +128,7 @@ export default function CertificateLookup() {
 
       {cert && (
         // data-no-reveal: the result appears below the fold on phones; the scroll fade-in must never hide it
-        <div ref={resultRef} data-no-reveal className="mt-8 scroll-mt-24 overflow-hidden rounded-3xl bg-white shadow-[0_24px_50px_-30px_rgba(0,47,91,0.45)] ring-1 ring-[#002F5B]/[0.06]">
+        <div ref={resultRef} data-no-reveal className="mt-8 scroll-mt-24 overflow-hidden rounded-[28px] bg-white ring-1 ring-[#002F5B]/[0.06]">
           <div className="flex items-center gap-3 bg-[#EAF7EF] px-6 sm:px-8 py-4">
             <CheckCircle2 weight="fill" className="w-6 h-6 text-[#1E9E5A]" />
             <p className="font-semibold text-[#14713F]">
@@ -145,7 +145,7 @@ export default function CertificateLookup() {
                   key={k}
                   className="grid grid-cols-1 sm:grid-cols-[160px_1fr] sm:items-baseline gap-1 py-3"
                 >
-                  <dt className="text-xs font-bold uppercase tracking-[0.12em] text-[#486581]">
+                  <dt className="text-xs font-semibold uppercase tracking-[0.12em] text-[#486581]">
                     {k}
                   </dt>
                   <dd className="text-[15px] leading-snug font-semibold text-[#002F5B]">
@@ -164,7 +164,7 @@ export default function CertificateLookup() {
                 <img
                   src={cert.image}
                   alt={`Chứng chỉ của ${cert.name}`}
-                  className="w-full rounded-xl ring-1 ring-slate-200 shadow-[0_18px_40px_-24px_rgba(0,47,91,0.5)] transition-transform group-hover:scale-[1.02]"
+                  className="w-full rounded-xl ring-1 ring-slate-200 transition-transform group-hover:scale-[1.02]"
                 />
                 <span className="mt-2 block text-center text-xs text-[#486581]">
                   Bấm vào ảnh để xem đầy đủ
