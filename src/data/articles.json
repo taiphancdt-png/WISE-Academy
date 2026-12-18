@@ -1,5 +1,168 @@
 [
   {
+    "id": "lean-la-gi",
+    "slug": "lean-la-gi",
+    "title": "Lean là gì? Nguyên lý, công cụ và cách áp dụng Lean trong doanh nghiệp",
+    "date": "2026-12-18",
+    "excerpt": "Lean là phương thức quản trị vận hành tập trung tạo ra giá trị cho khách hàng và loại bỏ mọi lãng phí. Bài viết giải thích Lean là gì, 5 nguyên lý, 8 loại lãng phí, các công cụ cốt lõi và lộ trình áp dụng Lean cho doanh nghiệp Việt Nam.",
+    "content": "Lean là phương thức quản trị vận hành tập trung vào một mục tiêu: tạo ra đúng giá trị khách hàng cần, với ít nguồn lực nhất, bằng cách liên tục nhận diện và loại bỏ lãng phí. Lean không phải một công cụ hay một dự án ngắn hạn, mà là cách cả tổ chức suy nghĩ, ra quyết định và cải tiến mỗi ngày.\n\nBài viết này tổng hợp những điều cốt lõi nhất về Lean: nguồn gốc, 5 nguyên lý, 8 loại lãng phí, các công cụ thường dùng, lợi ích thực tế và lộ trình áp dụng phù hợp với doanh nghiệp Việt Nam.\n\n## Lean là gì?\n\nLean (còn gọi là sản xuất tinh gọn hay quản trị tinh gọn) là hệ thống tư duy và phương pháp giúp doanh nghiệp làm ra sản phẩm, dịch vụ nhanh hơn, chất lượng hơn và chi phí thấp hơn. Cốt lõi của Lean là phân biệt rõ hoạt động tạo giá trị (khách hàng sẵn sàng trả tiền) với hoạt động không tạo giá trị (lãng phí), rồi cắt giảm phần lãng phí.\n\nTrong một quy trình sản xuất điển hình, thời gian thực sự gia công làm thay đổi sản phẩm thường chỉ chiếm một phần rất nhỏ tổng thời gian từ lúc nhận đơn đến lúc giao hàng. Phần còn lại là chờ đợi, vận chuyển, tồn kho, kiểm tra và sửa lỗi. Lean nhắm vào chính khoảng thời gian không tạo giá trị đó.\n\n## Nguồn gốc của Lean\n\nLean bắt nguồn từ Hệ thống sản xuất Toyota (Toyota Production System, TPS), được Taiichi Ohno và các cộng sự phát triển tại Nhật Bản từ sau Thế chiến thứ hai. Trong điều kiện thiếu vốn, thiếu mặt bằng và nhu cầu đa dạng, Toyota buộc phải sản xuất nhiều mẫu xe với lô nhỏ mà vẫn hiệu quả.\n\nThuật ngữ Lean được dùng phổ biến sau khi nhóm nghiên cứu của Viện Công nghệ Massachusetts (MIT) công bố cuốn sách The Machine That Changed the World năm 1990, so sánh các nhà máy ô tô trên thế giới. Năm 1996, James Womack và Daniel Jones tổng kết tư duy này thành 5 nguyên lý trong cuốn Lean Thinking. Từ đó Lean lan rộng sang dệt may, da giày, điện tử, logistics, y tế, ngân hàng và dịch vụ.\n\n## 5 nguyên lý của Lean\n\n1. Xác định giá trị: giá trị luôn được định nghĩa từ góc nhìn khách hàng, là điều khách hàng sẵn sàng trả tiền.\n2. Vẽ chuỗi giá trị: nhìn toàn bộ các bước từ nguyên liệu đến tay khách hàng để thấy bước nào tạo giá trị, bước nào là lãng phí.\n3. Tạo dòng chảy: sắp xếp để sản phẩm và thông tin đi qua các bước liên tục, không bị dừng, chờ hay quay ngược.\n4. Sản xuất theo nhu cầu kéo: chỉ sản xuất khi khâu sau hoặc khách hàng thực sự cần, thay vì đẩy hàng theo kế hoạch rồi chất thành tồn kho.\n5. Hướng tới hoàn hảo: cải tiến liên tục (Kaizen), vì luôn còn lãng phí để loại bỏ.\n\n## 8 loại lãng phí trong Lean\n\nLean nhóm các hoạt động không tạo giá trị thành 8 loại lãng phí, thường được nhớ bằng từ viết tắt DOWNTIME:\n\n- Defects (lỗi, khuyết tật): sản phẩm hỏng phải sửa hoặc huỷ, tốn vật tư, nhân công và uy tín.\n- Overproduction (sản xuất dư thừa): làm nhiều hơn hoặc sớm hơn nhu cầu, là lãng phí gây ra nhiều lãng phí khác.\n- Waiting (chờ đợi): người chờ máy, máy chờ người, công đoạn sau chờ công đoạn trước.\n- Non-utilized talent (không tận dụng năng lực con người): không lắng nghe ý tưởng cải tiến của người trực tiếp làm việc.\n- Transportation (vận chuyển): di chuyển vật tư, bán thành phẩm không cần thiết giữa các khu vực.\n- Inventory (tồn kho): nguyên liệu, bán thành phẩm, thành phẩm vượt mức cần thiết, chiếm vốn và che giấu vấn đề.\n- Motion (thao tác thừa): người lao động phải với, cúi, đi lại, tìm kiếm dụng cụ.\n- Extra processing (gia công thừa): làm nhiều hơn mức khách hàng yêu cầu, kiểm tra lặp lại, giấy tờ trùng lặp.\n\n## Các công cụ Lean cốt lõi\n\nLean có nhiều công cụ, nhưng doanh nghiệp không cần áp dụng tất cả cùng lúc. Các công cụ thường dùng nhất gồm:\n\n- 5S (Sàng lọc, Sắp xếp, Sạch sẽ, Săn sóc, Sẵn sàng): nền móng của mọi chương trình Lean, tạo nơi làm việc gọn gàng, an toàn và dễ phát hiện bất thường.\n- Quản lý trực quan: bảng tiến độ, vạch kẻ, màu sắc, đèn báo giúp ai cũng thấy ngay tình trạng bình thường hay bất thường.\n- Sơ đồ chuỗi giá trị (VSM): bản đồ dòng vật tư và thông tin, chỉ ra lãng phí lớn nhất và định hướng cải tiến.\n- Công việc chuẩn hoá: cách làm tốt nhất hiện tại được ghi lại, làm cơ sở để đào tạo và cải tiến tiếp.\n- Cân bằng chuyền và Takt time: phân bổ công việc theo nhịp nhu cầu khách hàng, giảm ùn tắc và chờ đợi.\n- SMED: rút ngắn thời gian chuyển đổi mã hàng, cho phép sản xuất lô nhỏ linh hoạt.\n- TPM và OEE: bảo trì năng suất toàn diện, đo và nâng hiệu suất sử dụng thiết bị.\n- Kanban và hệ thống kéo: tín hiệu đơn giản để khâu sau kéo vật tư từ khâu trước, kiểm soát tồn kho.\n- Poka-Yoke: thiết kế chống sai lỗi ngay tại nguồn.\n- Kaizen và PDCA: chu trình cải tiến nhỏ, liên tục, có sự tham gia của mọi người.\n\n## Lợi ích khi áp dụng Lean\n\nKhi triển khai bài bản, doanh nghiệp thường thấy kết quả ở bốn nhóm chỉ số: năng suất lao động tăng, thời gian giao hàng rút ngắn, tồn kho và mặt bằng giảm, tỷ lệ lỗi giảm. Quan trọng hơn, Lean xây dựng đội ngũ biết tự phát hiện và giải quyết vấn đề, nên kết quả được duy trì thay vì quay về như cũ sau vài tháng.\n\nMức cải thiện cụ thể phụ thuộc vào điểm xuất phát và mức độ cam kết của lãnh đạo. Vì vậy, trước khi đặt mục tiêu, doanh nghiệp nên đo hiện trạng bằng số liệu thực tế tại hiện trường.\n\n## Lean khác Six Sigma và Lean Six Sigma như thế nào?\n\nLean tập trung vào tốc độ và dòng chảy: loại bỏ lãng phí để quy trình nhanh và gọn. Six Sigma tập trung vào độ ổn định và chất lượng: dùng dữ liệu và thống kê để giảm biến động, giảm lỗi. Lean Six Sigma kết hợp cả hai, dùng quy trình DMAIC để giải quyết các vấn đề phức tạp cần phân tích dữ liệu.\n\nNhiều doanh nghiệp bắt đầu với Lean (5S, quản lý trực quan, Kaizen) để xây nền, sau đó đào tạo đội ngũ chủ chốt Lean Six Sigma Green Belt, Black Belt để giải quyết các bài toán chất lượng khó hơn. Xem thêm bài Lean Six Sigma là gì trong Góc tri thức của WISE Academy.\n\n## Lộ trình áp dụng Lean cho doanh nghiệp Việt Nam\n\n1. Chẩn đoán hiện trạng: khảo sát hiện trường, đo các chỉ số năng suất, chất lượng, giao hàng, tồn kho; xác định lãng phí lớn nhất.\n2. Đồng thuận lãnh đạo: ban lãnh đạo hiểu Lean, thống nhất mục tiêu và cam kết nguồn lực.\n3. Làm mẫu tại một khu vực: chọn một chuyền hoặc một quy trình làm pilot, áp dụng 5S, quản lý trực quan, công việc chuẩn, cân bằng chuyền.\n4. Đào tạo đội ngũ nòng cốt: xây dựng đội Lean nội bộ, đào tạo kỹ năng giải quyết vấn đề theo PDCA.\n5. Nhân rộng và duy trì: mở rộng sang các khu vực khác, quản trị bằng chỉ số, họp giao ca và Kaizen hằng ngày.\n\nSai lầm phổ biến là coi Lean như một phong trào dọn dẹp hoặc chỉ giao cho một phòng ban. Lean chỉ bền vững khi lãnh đạo trực tiếp tham gia và cải tiến trở thành công việc hằng ngày của mọi người.\n\n## Câu hỏi thường gặp về Lean\n\n### Lean có phù hợp với doanh nghiệp vừa và nhỏ không?\n\nCó. Doanh nghiệp vừa và nhỏ thường triển khai Lean nhanh hơn vì quy trình ngắn, ra quyết định gọn. Nên bắt đầu từ 5S, quản lý trực quan và giảm tồn kho, vì các công cụ này tốn ít chi phí nhưng thấy kết quả sớm.\n\n### Áp dụng Lean mất bao lâu thì thấy kết quả?\n\nỞ khu vực làm mẫu, kết quả đầu tiên thường thấy sau 2 đến 3 tháng. Để Lean trở thành văn hoá của cả tổ chức thường cần 1 đến 3 năm, tuỳ quy mô và mức độ cam kết.\n\n### Lean chỉ dành cho nhà máy sản xuất?\n\nKhông. Lean xuất phát từ sản xuất ô tô nhưng hiện được áp dụng rộng rãi trong logistics, kho vận, bệnh viện, ngân hàng, văn phòng và dịch vụ, ở bất cứ đâu có quy trình và có lãng phí.\n\n### Học Lean ở đâu?\n\nWISE Academy có các chương trình đào tạo Lean thực chiến cho chuyên viên, quản lý và lãnh đạo, từ Lean Fundamental, 5S, TPM, VSM đến Lean Leadership, kết hợp huấn luyện ngay tại hiện trường doanh nghiệp.",
+    "thumbnail": "/images/projects/huali-group-khoa-dao-tao-tu-duy-va-ky-thuat-cai-tien-nang-suat-chuyen_0.webp",
+    "images": [
+      "/images/projects/huali-group-khoa-dao-tao-tu-duy-va-ky-thuat-cai-tien-nang-suat-chuyen_0.webp"
+    ],
+    "toc": [
+      {
+        "level": 2,
+        "title": "Lean là gì?",
+        "anchor": "lean-là-gì"
+      },
+      {
+        "level": 2,
+        "title": "Nguồn gốc của Lean",
+        "anchor": "nguồn-gốc-của-lean"
+      },
+      {
+        "level": 2,
+        "title": "5 nguyên lý của Lean",
+        "anchor": "5-nguyên-lý-của-lean"
+      },
+      {
+        "level": 2,
+        "title": "8 loại lãng phí trong Lean",
+        "anchor": "8-loại-lãng-phí-trong-lean"
+      },
+      {
+        "level": 2,
+        "title": "Các công cụ Lean cốt lõi",
+        "anchor": "các-công-cụ-lean-cốt-lõi"
+      },
+      {
+        "level": 2,
+        "title": "Lợi ích khi áp dụng Lean",
+        "anchor": "lợi-ích-khi-áp-dụng-lean"
+      },
+      {
+        "level": 2,
+        "title": "Lean khác Six Sigma và Lean Six Sigma như thế nào?",
+        "anchor": "lean-khác-six-sigma-và-lean-six-sigma-như-thế-nào"
+      },
+      {
+        "level": 2,
+        "title": "Lộ trình áp dụng Lean cho doanh nghiệp Việt Nam",
+        "anchor": "lộ-trình-áp-dụng-lean-cho-doanh-nghiệp-việt-nam"
+      },
+      {
+        "level": 2,
+        "title": "Câu hỏi thường gặp về Lean",
+        "anchor": "câu-hỏi-thường-gặp-về-lean"
+      }
+    ],
+    "category": "Lean & Chuỗi giá trị",
+    "readTime": "8 phút đọc",
+    "author": "WISE Academy",
+    "topics": [
+      "5S & Quản lý trực quan",
+      "TPM & Bảo trì"
+    ],
+    "faq": [
+      {
+        "q": "Lean có phù hợp với doanh nghiệp vừa và nhỏ không?",
+        "a": "Có. Doanh nghiệp vừa và nhỏ thường triển khai Lean nhanh hơn vì quy trình ngắn, ra quyết định gọn. Nên bắt đầu từ 5S, quản lý trực quan và giảm tồn kho, vì các công cụ này tốn ít chi phí nhưng thấy kết quả sớm."
+      },
+      {
+        "q": "Áp dụng Lean mất bao lâu thì thấy kết quả?",
+        "a": "Ở khu vực làm mẫu, kết quả đầu tiên thường thấy sau 2 đến 3 tháng. Để Lean trở thành văn hoá của cả tổ chức thường cần 1 đến 3 năm, tuỳ quy mô và mức độ cam kết."
+      },
+      {
+        "q": "Lean chỉ dành cho nhà máy sản xuất?",
+        "a": "Không. Lean xuất phát từ sản xuất ô tô nhưng hiện được áp dụng rộng rãi trong logistics, kho vận, bệnh viện, ngân hàng, văn phòng và dịch vụ, ở bất cứ đâu có quy trình và có lãng phí."
+      },
+      {
+        "q": "Học Lean ở đâu?",
+        "a": "WISE Academy có các chương trình đào tạo Lean thực chiến cho chuyên viên, quản lý và lãnh đạo, từ Lean Fundamental, 5S, TPM, VSM đến Lean Leadership, kết hợp huấn luyện ngay tại hiện trường doanh nghiệp."
+      }
+    ]
+  },
+  {
+    "id": "lean-six-sigma-la-gi",
+    "slug": "lean-six-sigma-la-gi",
+    "title": "Lean Six Sigma là gì? DMAIC, các cấp đai và lộ trình chứng nhận quốc tế",
+    "date": "2026-12-18",
+    "excerpt": "Lean Six Sigma kết hợp tốc độ của Lean với độ chính xác của Six Sigma để giảm lãng phí và giảm lỗi. Bài viết giải thích Lean Six Sigma là gì, quy trình DMAIC, các cấp đai Yellow, Green, Black Belt và cách chọn lộ trình chứng nhận quốc tế.",
+    "content": "Lean Six Sigma là phương pháp cải tiến kết hợp hai hệ thống: Lean giúp quy trình nhanh và gọn bằng cách loại bỏ lãng phí, Six Sigma giúp quy trình ổn định và chính xác bằng cách giảm biến động dựa trên dữ liệu. Kết quả là doanh nghiệp vừa giao hàng nhanh hơn, vừa ít lỗi hơn, vừa giảm chi phí.\n\nBài viết này giải thích Lean Six Sigma là gì, quy trình DMAIC, ý nghĩa các cấp đai và cách chọn lộ trình chứng nhận Lean Six Sigma quốc tế phù hợp với từng vị trí.\n\n## Six Sigma là gì?\n\nSix Sigma là phương pháp quản lý chất lượng dựa trên dữ liệu, được Motorola phát triển từ giữa những năm 1980 và trở nên nổi tiếng khi General Electric áp dụng trên toàn tập đoàn vào cuối những năm 1990. Sigma là ký hiệu độ lệch chuẩn trong thống kê, đo mức độ biến động của một quá trình.\n\nMột quá trình đạt mức Six Sigma chỉ tạo ra khoảng 3,4 lỗi trên một triệu cơ hội. Con số này thể hiện mục tiêu: hiểu nguyên nhân gây biến động và kiểm soát chúng, thay vì kiểm tra và loại bỏ hàng lỗi ở cuối quy trình.\n\n## Lean Six Sigma là gì?\n\nLean và Six Sigma ra đời độc lập nhưng bổ trợ nhau rất tốt. Lean trả lời câu hỏi làm sao để nhanh hơn và ít lãng phí hơn. Six Sigma trả lời câu hỏi làm sao để ổn định hơn và ít lỗi hơn. Từ đầu những năm 2000, nhiều tổ chức kết hợp hai phương pháp thành Lean Six Sigma.\n\nMột quy trình nhanh nhưng nhiều lỗi sẽ phải làm lại, còn một quy trình chính xác nhưng chậm và tồn kho cao vẫn tốn kém. Lean Six Sigma giải quyết cả hai vấn đề trong cùng một khung làm việc, với ngôn ngữ chung cho cả tổ chức.\n\n## Quy trình DMAIC: xương sống của Lean Six Sigma\n\nCác dự án Lean Six Sigma đi theo 5 giai đoạn DMAIC:\n\n1. Define (Xác định): làm rõ vấn đề, phạm vi, mục tiêu và tiếng nói khách hàng; lập bản điều lệ dự án.\n2. Measure (Đo lường): thu thập dữ liệu hiện trạng, kiểm tra hệ thống đo, tính năng lực quá trình.\n3. Analyze (Phân tích): dùng công cụ thống kê và phân tích nguyên nhân gốc để tìm ra các yếu tố thực sự gây ra vấn đề.\n4. Improve (Cải tiến): thiết kế, thử nghiệm và triển khai giải pháp, chứng minh hiệu quả bằng dữ liệu.\n5. Control (Kiểm soát): chuẩn hoá cách làm mới, lập kế hoạch kiểm soát để kết quả không bị trượt lại.\n\nĐiểm mạnh của DMAIC là buộc đội dự án hiểu rõ vấn đề trước khi nhảy vào giải pháp. Rất nhiều cải tiến thất bại chỉ vì giải sai vấn đề.\n\n## Các cấp đai trong Lean Six Sigma\n\nLean Six Sigma dùng hệ thống đai để thể hiện mức năng lực và vai trò của mỗi người trong chương trình cải tiến:\n\n- White Belt: hiểu khái niệm cơ bản, tham gia hỗ trợ các dự án.\n- Yellow Belt: nắm các công cụ nền tảng, là thành viên tích cực trong dự án cải tiến, có thể dẫn dắt cải tiến nhỏ tại khu vực mình.\n- Green Belt: dẫn dắt dự án DMAIC trong phạm vi bộ phận, sử dụng thành thạo công cụ phân tích dữ liệu. Đây là cấp đai phổ biến nhất với kỹ sư, chuyên viên và quản lý cấp trung.\n- Black Belt: dẫn dắt dự án phức tạp, liên phòng ban, làm chuyên gia cải tiến toàn thời gian và huấn luyện cho Green Belt.\n- Master Black Belt: chuyên gia cấp cao nhất, xây dựng chiến lược cải tiến, đào tạo và hướng dẫn Black Belt.\n\n## Ai nên học Lean Six Sigma?\n\nLean Six Sigma phù hợp với kỹ sư sản xuất, kỹ sư chất lượng, kỹ sư công nghiệp, quản lý sản xuất, quản lý chuỗi cung ứng, nhân sự phụ trách cải tiến và cả khối văn phòng như tài chính, nhân sự, chăm sóc khách hàng. Với doanh nghiệp, đào tạo một nhóm Green Belt và Black Belt nòng cốt giúp hình thành đội ngũ tự giải quyết vấn đề, giảm phụ thuộc vào tư vấn bên ngoài.\n\n## Chứng nhận Lean Six Sigma quốc tế\n\nKhi chọn chương trình chứng nhận, nên xem xét ba yếu tố: tổ chức cấp chứng nhận có được kiểm định độc lập hay không, chương trình có yêu cầu dự án thực tế hay chỉ thi lý thuyết, và chứng nhận có được công nhận rộng rãi hay không.\n\nWISE Academy là đối tác uỷ quyền chính thức của LSSI Global (Lean Six Sigma Institute) tại Việt Nam. Chương trình của LSSI được Hội đồng Chứng nhận Six Sigma CSSC công nhận, gồm các cấp Yellow Belt, Green Belt, Black Belt và Master Black Belt, học theo ba hình thức: tự học trực tuyến, học trực tiếp hoặc lớp trực tuyến theo lịch, có giảng viên WISE Academy đồng hành và kèm cặp dự án thực tế tại doanh nghiệp.\n\n## Lộ trình học Lean Six Sigma gợi ý\n\n1. Nhân viên, tổ trưởng: bắt đầu với Yellow Belt để hiểu tư duy và công cụ nền tảng.\n2. Kỹ sư, chuyên viên, quản lý cấp trung: học Green Belt và hoàn thành ít nhất một dự án DMAIC tại đơn vị.\n3. Trưởng nhóm cải tiến, quản lý cấp cao: học Black Belt để dẫn dắt dự án liên phòng ban và huấn luyện Green Belt.\n4. Người xây dựng chương trình cải tiến toàn công ty: hướng tới Master Black Belt.\n\n## Câu hỏi thường gặp về Lean Six Sigma\n\n### Lean Six Sigma khác Lean như thế nào?\n\nLean tập trung loại bỏ lãng phí để quy trình nhanh và gọn. Lean Six Sigma bổ sung phương pháp DMAIC và công cụ thống kê của Six Sigma để giảm biến động và lỗi, phù hợp với các vấn đề phức tạp cần phân tích dữ liệu.\n\n### Học Green Belt có cần học Yellow Belt trước không?\n\nKhông bắt buộc. Người đã có kinh nghiệm sản xuất, chất lượng hoặc quản lý quy trình có thể học thẳng Green Belt. Người mới làm quen với cải tiến nên bắt đầu từ Yellow Belt.\n\n### Chứng nhận Lean Six Sigma có thời hạn không?\n\nChứng nhận Lean Six Sigma của LSSI Global có giá trị trọn đời và có thể tra cứu trực tuyến.\n\n### Học Lean Six Sigma ở đâu tại Việt Nam?\n\nWISE Academy là đối tác uỷ quyền chính thức của LSSI Global tại Việt Nam, đào tạo Lean Six Sigma Yellow Belt, Green Belt, Black Belt và Master Black Belt, có thể học trực tuyến hoặc trực tiếp và tổ chức lớp riêng tại doanh nghiệp.",
+    "thumbnail": "/images/projects/samho-ag-lean-six-sigma-yellow-belt_0.webp",
+    "images": [
+      "/images/projects/samho-ag-lean-six-sigma-yellow-belt_0.webp"
+    ],
+    "toc": [
+      {
+        "level": 2,
+        "title": "Six Sigma là gì?",
+        "anchor": "six-sigma-là-gì"
+      },
+      {
+        "level": 2,
+        "title": "Lean Six Sigma là gì?",
+        "anchor": "lean-six-sigma-là-gì"
+      },
+      {
+        "level": 2,
+        "title": "Quy trình DMAIC: xương sống của Lean Six Sigma",
+        "anchor": "quy-trình-dmaic-xương-sống-của-lean-six-sigma"
+      },
+      {
+        "level": 2,
+        "title": "Các cấp đai trong Lean Six Sigma",
+        "anchor": "các-cấp-đai-trong-lean-six-sigma"
+      },
+      {
+        "level": 2,
+        "title": "Ai nên học Lean Six Sigma?",
+        "anchor": "ai-nên-học-lean-six-sigma"
+      },
+      {
+        "level": 2,
+        "title": "Chứng nhận Lean Six Sigma quốc tế",
+        "anchor": "chứng-nhận-lean-six-sigma-quốc-tế"
+      },
+      {
+        "level": 2,
+        "title": "Lộ trình học Lean Six Sigma gợi ý",
+        "anchor": "lộ-trình-học-lean-six-sigma-gợi-ý"
+      },
+      {
+        "level": 2,
+        "title": "Câu hỏi thường gặp về Lean Six Sigma",
+        "anchor": "câu-hỏi-thường-gặp-về-lean-six-sigma"
+      }
+    ],
+    "category": "Six Sigma",
+    "readTime": "6 phút đọc",
+    "author": "WISE Academy",
+    "topics": [
+      "Lean & Chuỗi giá trị",
+      "Giải quyết vấn đề"
+    ],
+    "faq": [
+      {
+        "q": "Lean Six Sigma khác Lean như thế nào?",
+        "a": "Lean tập trung loại bỏ lãng phí để quy trình nhanh và gọn. Lean Six Sigma bổ sung phương pháp DMAIC và công cụ thống kê của Six Sigma để giảm biến động và lỗi, phù hợp với các vấn đề phức tạp cần phân tích dữ liệu."
+      },
+      {
+        "q": "Học Green Belt có cần học Yellow Belt trước không?",
+        "a": "Không bắt buộc. Người đã có kinh nghiệm sản xuất, chất lượng hoặc quản lý quy trình có thể học thẳng Green Belt. Người mới làm quen với cải tiến nên bắt đầu từ Yellow Belt."
+      },
+      {
+        "q": "Chứng nhận Lean Six Sigma có thời hạn không?",
+        "a": "Chứng nhận Lean Six Sigma của LSSI Global có giá trị trọn đời và có thể tra cứu trực tuyến."
+      },
+      {
+        "q": "Học Lean Six Sigma ở đâu tại Việt Nam?",
+        "a": "WISE Academy là đối tác uỷ quyền chính thức của LSSI Global tại Việt Nam, đào tạo Lean Six Sigma Yellow Belt, Green Belt, Black Belt và Master Black Belt, có thể học trực tuyến hoặc trực tiếp và tổ chức lớp riêng tại doanh nghiệp."
+      }
+    ]
+  },
+  {
     "id": "lean-hay-six-sigma-chon-cong-cu-theo-4-dang-van-de",
     "slug": "lean-hay-six-sigma-chon-cong-cu-theo-4-dang-van-de",
     "title": "Lean hay Six Sigma? Chọn công cụ theo 4 dạng vấn đề",

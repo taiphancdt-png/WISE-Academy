@@ -92,6 +92,8 @@ export interface Article {
   topics?: string[];
   /** "social" for posts imported from Facebook / LinkedIn */
   source?: string;
+  /** Questions answered in the article body, also published as FAQPage structured data */
+  faq?: { q: string; a: string }[];
 }
 
 export interface LeanTool {

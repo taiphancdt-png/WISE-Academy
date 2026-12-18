@@ -4,9 +4,9 @@ import type { Course } from "@/types";
 import { SITE_URL, jsonLd, metaDescription, pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Đào tạo Lean Six Sigma, 5S, TPM | WISE Academy",
+  title: "Đào tạo Lean doanh nghiệp: 5S, Kaizen, TPM | WISE Academy",
   description:
-    "Các chương trình đào tạo Lean Six Sigma Yellow Belt, Green Belt, 5S, TPM/OEE, Lean 4.0 và workshop mô phỏng cho lãnh đạo, quản lý và kỹ sư doanh nghiệp.",
+    "Đào tạo Lean thực chiến cho doanh nghiệp: hơn 35 chuyên đề 5S, Kaizen, TPM/OEE, VSM, SMED, cân bằng chuyền, Lean Leadership và Lean 4.0, huấn luyện tại hiện trường.",
   path: "/dao-tao",
 });
 

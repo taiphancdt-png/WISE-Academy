@@ -5,7 +5,7 @@ import LssiInterestForm from "@/components/LssiInterestForm";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Lean Six Sigma chuẩn quốc tế LSSI | WISE Academy",
+  title: "Đào tạo Lean Six Sigma chuẩn quốc tế LSSI | WISE Academy",
   description:
     "Đào tạo Lean Six Sigma chuẩn quốc tế LSSI Global tại Việt Nam: Yellow, Green, Black, Master Black Belt và thạc sĩ UCAM. Học online hoặc trực tiếp.",
   path: "/dao-tao-lean-six-sigma",

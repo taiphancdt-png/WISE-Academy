@@ -231,6 +231,10 @@
   "s": "Trần Thị Mỹ Hồng",
   "t": "Tran Thi My Hong"
  },
+ "043aea71f15bd351": {
+  "s": "WISE Academy là đối tác uỷ quyền của LSSI Global tại Việt Nam: Yellow Belt, Green Belt, Black Belt, Master Black Belt, có kèm cặp dự án thực tế.",
+  "t": "WISE Academy is the authorised partner of LSSI Global in Vietnam: Yellow Belt, Green Belt, Black Belt and Master Black Belt, with coaching on real projects."
+ },
  "045864fd1aa007ca": {
   "s": "Ba loại Leadtime cần phân biệt dựa trên việc xác định đúng phạm vi trong chuỗi lưu trình giá trị của bất kì doanh nghiệp lớn hay nhỏ nào.",
   "t": "Three types of lead time need to be distinguished, based on correctly defining the scope within the value stream of any business, large or small."
@@ -242,6 +246,10 @@
  "04998fd8d2eb8e58": {
   "s": "SPC & biểu đồ kiểm soát: Phát hiện quy trình lệch trước khi ra lỗi | Góc tri thức WISE Academy",
   "t": "SPC & control charts: spotting process drift before defects appear | WISE Academy Knowledge Hub"
+ },
+ "0499d877a6698e52": {
+  "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Chứng nhận Lean Six Sigma có thời hạn không?</span>",
+  "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Does Lean Six Sigma certification expire?</span>"
  },
  "04a905252c3b8393": {
   "s": "Khi nhà máy Aisin - nhà cung cấp độc quyền van phanh cho Toyota - bị thiêu rụi năm 1997, hệ thống JIT tưởng chừng sụp đổ vì chỉ còn tồn kho đủ dùng 2 ngày. Một mạng lưới gồm 200 nhà cung cấp khác đã tự tổ chức lại và phục hồi nguồn cung chỉ trong 2 ngày.",
@@ -311,6 +319,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Khi có yêu cầu mở rộng giữa chừng, dùng lại khung này để hỏi: thêm vào thì bỏ bớt gì, hoặc lùi hạn đến khi nào?</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>When there is a request to expand mid-way, use this frame again to ask: if we add this, what do we drop, or how far do we push the deadline?</span>"
  },
+ "05df2101b8746f33": {
+  "s": "Điểm mạnh của DMAIC là buộc đội dự án hiểu rõ vấn đề trước khi nhảy vào giải pháp. Rất nhiều cải tiến thất bại chỉ vì giải sai vấn đề.",
+  "t": "The strength of DMAIC is that it forces the project team to understand the problem before jumping to solutions. Many improvements fail simply because they solve the wrong problem."
+ },
  "05e0777029c0efb7": {
   "s": "BIỂU ĐỒ PHÂN TÁN? CÁCH VẼ BIỂU ĐỒ BẰNG EXCEL? | Góc tri thức WISE Academy",
   "t": "SCATTER DIAGRAM? HOW TO DRAW ONE IN EXCEL? | WISE Academy Knowledge Hub"
@@ -350,6 +362,10 @@
  "066a7232a7951b3e": {
   "s": "nên hạn chế các báo cáo chữ viết, thay vào đó thiết kế hệ thống thông tin trực quan tích hợp ngay tại nơi làm việc để bất kỳ ai cũng có thể nhận diện ngay lập tức sự sai lệch khỏi tiêu chuẩn.",
   "t": "should limit written reports and instead design visual information systems built into the workplace, so anyone can immediately recognise a deviation from standard."
+ },
+ "0683b860f18f9528": {
+  "s": "Lean Six Sigma là gì?",
+  "t": "What is Lean Six Sigma?"
  },
  "068e2d2b5e2b24c3": {
   "s": "COPQ dùng ở Define để lập business case và chọn dự án, và ở Control để xác nhận lợi ích tài chính thực tế. Công cụ liên quan: Project Selection Matrix, Project Charter, Pareto theo chi phí.",
@@ -467,9 +483,17 @@
   "s": "Tối ưu robot Fanuc xếp pallet phôi nhôm tự động; tự động hóa pa lăng điện nâng hạ bồn vệ sinh tiêu chuẩn Mỹ.",
   "t": "Optimised a Fanuc robot for automatic aluminium billet palletising; automated electric hoists for lifting US-standard toilet bowls."
  },
+ "07c3ca7e5877aaac": {
+  "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Học Lean ở đâu?</span>",
+  "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Where can I learn Lean?</span>"
+ },
  "07c9c16e86812986": {
   "s": "Sắp xếp & tối ưu lại quy trình",
   "t": "Process redesign & optimisation"
+ },
+ "07d74092fb3181c0": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Poka-Yoke: thiết kế chống sai lỗi ngay tại nguồn.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Poka-Yoke: mistake-proofing designed in at the source.</span>"
  },
  "07fd9626660de08f": {
   "s": "Kỹ sư Cơ điện tử",
@@ -486,6 +510,10 @@
  "081b3cb9ccdbde88": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Herzberg với thuyết hai yếu tố (động lực - duy trì) giải thích rõ nguyên nhân khiến nhân viên hài lòng hoặc không hài lòng.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Herzberg's two-factor theory (motivators - hygiene factors), which explains why employees are satisfied or dissatisfied.</span>"
+ },
+ "0826ae378b3606d6": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Xác định giá trị: giá trị luôn được định nghĩa từ góc nhìn khách hàng, là điều khách hàng sẵn sàng trả tiền.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Define value: value is always defined from the customer's point of view, as what the customer is willing to pay for.</span>"
  },
  "082c1f961a5023fd": {
   "s": "TÍNH TỰ CHỦ CỦA NHÂN VIÊN THỪA HÀNH CHÌA KHÓA ĐỂ ĐẠT ĐƯỢC MỤC TIÊU VẬN HÀNH & KINH DOANH CỦA CÔNG TY",
@@ -530,6 +558,10 @@
  "092811500d7951e9": {
   "s": "Khóa đào tạo Lean Six Sigma Yellow Belt",
   "t": "Lean Six Sigma Yellow Belt training course"
+ },
+ "092ef7308afafcdd": {
+  "s": "<span>TPM &amp; Bảo trì</span><span class=\"text-xs tabular-nums text-[#486581]\">5</span>",
+  "t": "<span>TPM &amp; Maintenance</span><span class=\"text-xs tabular-nums text-[#486581]\">5</span>"
  },
  "0941164742108aa5": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>**Nền tảng training** - Nhân viên mới học đúng ngay từ đầu</span>",
@@ -809,7 +841,7 @@
  },
  "0d32170449bc38f3": {
   "s": "Gage R&R trả lời câu hỏi gì",
-  "t": "What question Gage R&amp;R answers"
+  "t": "What question Gage R&R answers"
  },
  "0d37ce1e2613a94e": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Gán người phụ trách cho từng việc và cập nhật tiến độ hằng tuần.</span>",
@@ -959,6 +991,10 @@
   "s": "Tư duy người dẫn dắt thay đổi",
   "t": "The change leader's mindset"
  },
+ "100267ffafd0c0f4": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Nhân viên, tổ trưởng: bắt đầu với Yellow Belt để hiểu tư duy và công cụ nền tảng.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Staff and team leaders: start with Yellow Belt to learn the mindset and foundation tools.</span>"
+ },
  "1020ea934ed5e506": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Nâng năng lực (Elevate) - Nếu sau 3 bước trên vẫn chưa đủ, lúc này mới đầu tư: thêm ca, thêm máy, thuê ngoài, cải tiến công nghệ để nâng trần năng lực điểm nghẽn.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Elevate - if the first 3 steps are still not enough, only then invest: add shifts, add machines, outsource or improve technology to raise the bottleneck's capacity ceiling.</span>"
@@ -1075,6 +1111,10 @@
   "s": "❓ Tại sao? → Không có quy trình bảo trì phòng ngừa",
   "t": "❓ Why? → There was no preventive maintenance process"
  },
+ "12014e0a870fb9c4": {
+  "s": "Thuật ngữ Lean được dùng phổ biến sau khi nhóm nghiên cứu của Viện Công nghệ Massachusetts (MIT) công bố cuốn sách The Machine That Changed the World năm 1990, so sánh các nhà máy ô tô trên thế giới. Năm 1996, James Womack và Daniel Jones tổng kết tư duy này thành 5 nguyên lý trong cuốn Lean Thinking. Từ đó Lean lan rộng sang dệt may, da giày, điện tử, logistics, y tế, ngân hàng và dịch vụ.",
+  "t": "The term Lean came into wide use after a research team at the Massachusetts Institute of Technology (MIT) published The Machine That Changed the World in 1990, comparing car plants around the world. In 1996 James Womack and Daniel Jones distilled this thinking into 5 principles in Lean Thinking. Since then Lean has spread to textiles and garments, footwear, electronics, logistics, healthcare, banking and services."
+ },
  "12021d77083040d4": {
   "s": "Vì sao cần ma trận chọn dự án",
   "t": "Why you need a project selection matrix"
@@ -1174,6 +1214,10 @@
  "1350109a18354695": {
   "s": "Trước cải tiến, mức năng lực quy trình chỉ ở Sigma 2,2, với tỷ lệ vải bị loại 2,0% - thấp hơn đáng kể so với kỳ vọng chất lượng của khách hàng.",
   "t": "Before the improvement, process capability was only at Sigma 2.2, with a fabric rejection rate of 2.0% - well below customers' quality expectations."
+ },
+ "135b7921624ffe79": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Kaizen và PDCA: chu trình cải tiến nhỏ, liên tục, có sự tham gia của mọi người.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Kaizen and PDCA: small, continuous improvement cycles that involve everyone.</span>"
  },
  "135ceb420b414779": {
   "s": "Dùng khi lập kế hoạch dự án ở Define và đặc biệt hữu ích khi lập kế hoạch triển khai ở Improve. Công cụ liên quan: Gantt Chart, Project Charter, FMEA cho kế hoạch triển khai.",
@@ -1311,6 +1355,10 @@
   "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Quản lý trực quan - Tạo khả năng kiểm soát bằng mắt</span>",
   "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Visual management - control at a glance</span>"
  },
+ "14a4666e9f5e3549": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Hướng tới hoàn hảo: cải tiến liên tục (Kaizen), vì luôn còn lãng phí để loại bỏ.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Pursue perfection: improve continuously (Kaizen), because there is always more waste to remove.</span>"
+ },
  "14a50e721b1a699b": {
   "s": "Chúng tôi có thể <span class=\"text-[#F76011]\">giúp gì</span> cho doanh nghiệp?",
   "t": "How can we <span class=\"text-[#F76011]\">help</span> your business?"
@@ -1435,6 +1483,10 @@
   "s": "Dự án thí điểm & kèm cặp tại hiện trường",
   "t": "Pilot projects & on-site coaching"
  },
+ "16f31ff0a2006a4f": {
+  "s": "Đào tạo Lean Six Sigma chuẩn quốc tế LSSI",
+  "t": "International Lean Six Sigma training, LSSI certified"
+ },
  "16fb282d5d16a7ce": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Đưa người vận hành và kỹ thuật sản xuất vào nhóm thiết kế ngay từ đầu.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Bring operators and production engineers into the design team from the start.</span>"
@@ -1519,6 +1571,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Từ 10% đến 30%: có thể chấp nhận tuỳ mức độ quan trọng của đặc tính, chi phí thiết bị và chi phí cải thiện.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>From 10% to 30%: may be acceptable depending on the importance of the characteristic, equipment cost and cost of improvement.</span>"
  },
+ "182fe4be17bb07a0": {
+  "s": "Lean là gì?",
+  "t": "What is Lean?"
+ },
  "185771cb5b6e32a2": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Lỗi sản phẩm B chiếm 25% tổng số lỗi.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Product B defects account for 25% of all defects.</span>"
@@ -1562,6 +1618,10 @@
  "18d4c01be1ec7023": {
   "s": "Cp và Cpk đo lường quy trình của bạn \"khít\" đến mức nào so với yêu cầu của khách hàng.",
   "t": "Cp and Cpk measure how well your process \"fits\" the customer's requirements."
+ },
+ "18d6857ad55f70da": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>TPM và OEE: bảo trì năng suất toàn diện, đo và nâng hiệu suất sử dụng thiết bị.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>TPM and OEE: Total Productive Maintenance, measuring and raising Overall Equipment Effectiveness.</span>"
  },
  "18e440d6760c5cdf": {
   "s": "Lập kế hoạch (Plan)",
@@ -1647,6 +1707,10 @@
   "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Mục tiêu của TPM</span>",
   "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Goals of TPM</span>"
  },
+ "1a34d76f2311be19": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Kỹ sư, chuyên viên, quản lý cấp trung: học Green Belt và hoàn thành ít nhất một dự án DMAIC tại đơn vị.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Engineers, specialists and middle managers: take Green Belt and complete at least one DMAIC project in their unit.</span>"
+ },
  "1a354f6e9eb0833a": {
   "s": "Đứng lớp đào tạo năng suất cho đội ngũ quản lý sản xuất",
   "t": "Teaching a productivity class for production managers"
@@ -1718,6 +1782,10 @@
  "1b1c9a30f2ca3b99": {
   "s": "Đào tạo",
   "t": "Training"
+ },
+ "1b3abdb46b7af7bd": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Extra processing (gia công thừa): làm nhiều hơn mức khách hàng yêu cầu, kiểm tra lặp lại, giấy tờ trùng lặp.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Extra processing: doing more than the customer requires, repeated inspections, duplicated paperwork.</span>"
  },
  "1b66d98cc73d11b9": {
   "s": "Khi cần kiểm định sự khác biệt",
@@ -1943,6 +2011,10 @@
   "s": "Học viên được đào tạo",
   "t": "Learners trained"
  },
+ "1e35905d23f3b6df": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Sơ đồ chuỗi giá trị (VSM): bản đồ dòng vật tư và thông tin, chỉ ra lãng phí lớn nhất và định hướng cải tiến.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Value Stream Mapping (VSM): a map of material and information flow that reveals the biggest wastes and sets the direction for improvement.</span>"
+ },
  "1e3e360aafb42e84": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Vẽ biểu đồ phân tán giữa Y và từng X để nhìn dạng quan hệ.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Draw a scatter plot of Y against each X to see the shape of the relationship.</span>"
@@ -2159,6 +2231,10 @@
   "s": "Toshiba, Yuki, Nidec, Cát Thái, Duy Khánh, CNS Amura, New Hanam, Dynamo",
   "t": "Toshiba, Yuki, Nidec, Cat Thai, Duy Khanh, CNS Amura, New Hanam, Dynamo"
  },
+ "215d4f6785b92779": {
+  "s": "Chứng nhận Lean Six Sigma quốc tế",
+  "t": "International Lean Six Sigma certification"
+ },
  "215e86795fd48beb": {
   "s": "Một nhóm kỹ sư thực hiện Phân tích phần tử hữu hạn (FEA) từng mất trung bình 38 ngày cho một dự án, phần lớn thời gian là chờ đợi và làm lại. Bằng cách giới hạn mỗi người chỉ nhận tối đa 6 dự án cùng lúc, thời gian chờ giảm xuống còn 16 ngày và năng suất được giải phóng thêm 25% mà không cần thuê thêm nhân sự.",
   "t": "A team of engineers doing Finite Element Analysis (FEA) used to take an average of 38 days per project, most of it waiting and rework. By limiting each person to a maximum of 6 projects at a time, waiting time fell to 16 days and 25% more productivity was freed up without hiring more staff."
@@ -2255,6 +2331,10 @@
   "s": "Xây dựng tổ chức chất lượng và chuỗi cung ứng từ đầu: vận hành sau 1,5 tháng, đạt chứng nhận ISO 9001 trong 6 tháng và được Honeywell, Sharp, KHL phê duyệt nhà cung cấp trong một năm.",
   "t": "Built the quality and supply chain organisation from scratch: operational within 1.5 months, ISO 9001 certified within 6 months and approved as a supplier by Honeywell, Sharp and KHL within a year."
  },
+ "2274dfd78b5a8753": {
+  "s": "Không bắt buộc. Người đã có kinh nghiệm sản xuất, chất lượng hoặc quản lý quy trình có thể học thẳng Green Belt. Người mới làm quen với cải tiến nên bắt đầu từ Yellow Belt.",
+  "t": "No. People with experience in production, quality or process management can go straight to Green Belt. Those new to improvement work should start with Yellow Belt."
+ },
  "227793a6acfabe42": {
   "s": "Hoạt động này hỗ trợ gián tiếp cho sản xuất bằng cách thu thập, xử lý thông tin, phục vụ các nhu cầu sản xuất, và bắt đầu sau khi thực hiện bảo dưỡng tự chủ, cải tiến, bảo dưỡng có kế hoạch, và duy trì chất lượng. Mục tiêu là loại bỏ lãng phí liên quan như xử lý công việc, tồn kho cao, mất thông tin liên lạc, và các tổn thất khác như hỏng hóc thiết bị, tìm kiếm thông tin, khiếu nại khách hàng, và chi phí xử lý văn bản.",
   "t": "This activity indirectly supports production by collecting and processing information and serving production needs, and starts after autonomous maintenance, improvement, planned maintenance and quality maintenance are in place. The aim is to eliminate related waste such as work processing, high inventory and lost communication, and other losses such as equipment breakdowns, searching for information, customer complaints and document handling costs."
@@ -2318,6 +2398,10 @@
  "23dbd796e2606c24": {
   "s": "IFC, Coach Đàm Minh Hạnh",
   "t": "IFC, Coach Dam Minh Hanh"
+ },
+ "23e29182f48fb920": {
+  "s": "Mở menu",
+  "t": "Open menu"
  },
  "23e6ccde1c06064b": {
   "s": "Gage R&R (MSA): Thiết bị đo của bạn có nói thật? | Góc tri thức WISE Academy",
@@ -2395,6 +2479,10 @@
   "s": "Phương Pháp 5S",
   "t": "The 5S Method"
  },
+ "252945826fd7acbe": {
+  "s": "<a href=\"#six-sigma-là-gì\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Six Sigma là gì?</a><a href=\"#lean-six-sigma-là-gì\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Lean Six Sigma là gì?</a><a href=\"#quy-trình-dmaic-xương-sống-của-lean-six-sigma\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Quy trình DMAIC: xương sống của Lean Six Sigma</a><a href=\"#các-cấp-đai-trong-lean-six-sigma\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Các cấp đai trong Lean Six Sigma</a><a href=\"#ai-nên-học-lean-six-sigma\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Ai nên học Lean Six Sigma?</a><a href=\"#chứng-nhận-lean-six-sigma-quốc-tế\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Chứng nhận Lean Six Sigma quốc tế</a><a href=\"#lộ-trình-học-lean-six-sigma-gợi-ý\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Lộ trình học Lean Six Sigma gợi ý</a><a href=\"#câu-hỏi-thường-gặp-về-lean-six-sigma\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Câu hỏi thường gặp về Lean Six Sigma</a>",
+  "t": "<a href=\"#six-sigma-là-gì\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">What is Six Sigma?</a><a href=\"#lean-six-sigma-là-gì\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">What is Lean Six Sigma?</a><a href=\"#quy-trình-dmaic-xương-sống-của-lean-six-sigma\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">DMAIC: the backbone of Lean Six Sigma</a><a href=\"#các-cấp-đai-trong-lean-six-sigma\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">The belt levels in Lean Six Sigma</a><a href=\"#ai-nên-học-lean-six-sigma\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Who should learn Lean Six Sigma?</a><a href=\"#chứng-nhận-lean-six-sigma-quốc-tế\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">International Lean Six Sigma certification</a><a href=\"#lộ-trình-học-lean-six-sigma-gợi-ý\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">A suggested Lean Six Sigma learning path</a><a href=\"#câu-hỏi-thường-gặp-về-lean-six-sigma\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Frequently asked questions about Lean Six Sigma</a>"
+ },
  "252fd5b1c6156085": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>“Chúng ta đã bàn về vấn đề này suốt một thời gian dài. Vậy mà vẫn gặp lại những vấn đề cũ lặp đi lặp lại.” Không có quy trình phân tích nguyên nhân gốc rễ (root cause analysis), dẫn đến việc giải quyết chỉ là “dập lửa” tạm thời, không triệt để.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>“We have been discussing this problem for a long time. Yet the same old problems keep coming back.” Without a root cause analysis process, problem solving is just temporary “firefighting”, never a lasting fix.</span>"
@@ -2406,6 +2494,10 @@
  "2542e13605b57f02": {
   "s": "Tự tay thiết kế lại chuyền sản xuất và cảm nhận năng suất tăng vọt sau mỗi vòng",
   "t": "Redesign the production line yourselves and feel productivity jump after every round"
+ },
+ "25443036a3a06594": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Trưởng nhóm cải tiến, quản lý cấp cao: học Black Belt để dẫn dắt dự án liên phòng ban và huấn luyện Green Belt.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Improvement team leaders and senior managers: take Black Belt to lead cross-functional projects and coach Green Belts.</span>"
  },
  "254cf3777ada58da": {
   "s": "<span class=\"shrink-0 w-7 h-7 rounded-full bg-[#F76011] text-white text-xs font-bold flex items-center justify-center\">A</span><span><strong class=\"text-[#002F5B]\">Analyze</strong>: Phân tích dữ liệu, tìm nguyên nhân gốc rễ bằng công cụ thống kê.</span>",
@@ -2474,6 +2566,10 @@
  "2657e4baabef1cfe": {
   "s": "Nghiên cứu công việc",
   "t": "Work study"
+ },
+ "2667ccdb15b7e679": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Cân bằng chuyền và Takt time: phân bổ công việc theo nhịp nhu cầu khách hàng, giảm ùn tắc và chờ đợi.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Line balancing and takt time: distributing work to the rhythm of customer demand, reducing bottlenecks and waiting.</span>"
  },
  "266e9b421af753be": {
   "s": "Phan Tấn Tài giới thiệu chương trình đào tạo Lean cho đội ngũ Apache Footwear",
@@ -2699,6 +2795,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Động lực nội tại quan trọng hơn phần thưởng vật chất</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Intrinsic motivation matters more than material rewards</span>"
  },
+ "29b7c14df266c9fa": {
+  "s": "Câu hỏi thường gặp về Lean Six Sigma",
+  "t": "Frequently asked questions about Lean Six Sigma"
+ },
  "29db86646037db52": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Tính cỡ mẫu cần thiết.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Calculate the required sample size.</span>"
@@ -2815,6 +2915,10 @@
   "s": "Dịch Vụ Tư Vấn Tinh Gọn Hiện Trường",
   "t": "Gemba Lean Consulting Services"
  },
+ "2b3803f322378836": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Đồng thuận lãnh đạo: ban lãnh đạo hiểu Lean, thống nhất mục tiêu và cam kết nguồn lực.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Align leadership: the leadership team understands Lean, agrees on targets and commits resources.</span>"
+ },
  "2b3cbdcd3ea48b21": {
   "s": "Trường Cao đẳng Nghề số 8 (Bộ Quốc phòng)",
   "t": "Vocational College No. 8 (Ministry of National Defence)"
@@ -2854,6 +2958,10 @@
  "2bee0fa849b16438": {
   "s": "PROJECT SELECTION MATRIX - chọn đúng trận để đánh trước | Góc tri thức WISE Academy",
   "t": "PROJECT SELECTION MATRIX - pick the right battles first | WISE Academy Knowledge Hub"
+ },
+ "2bffb518b303957a": {
+  "s": "Đọc: Lean Six Sigma là gì? DMAIC và các cấp đai",
+  "t": "Read: What is Lean Six Sigma? DMAIC and the belt levels"
  },
  "2c0b0390c2f77538": {
   "s": "SAMPLING TECHNIQUES - không cần đo hết, chỉ cần đo đúng | Góc tri thức WISE Academy",
@@ -2979,6 +3087,10 @@
   "s": "Six Sigma Master Black Belt · MBA (Tsinghua University) · LSSI Senior Consultant, Trainer & Coach khu vực Trung Quốc",
   "t": "Six Sigma Master Black Belt · MBA (Tsinghua University) · LSSI Senior Consultant, Trainer & Coach for the China region"
  },
+ "2e19881ecd2081aa": {
+  "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Lean Six Sigma khác Lean như thế nào?</span>",
+  "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>How is Lean Six Sigma different from Lean?</span>"
+ },
  "2e73d2845360dd89": {
   "s": "Góc tri thức",
   "t": "Knowledge hub"
@@ -3042,6 +3154,10 @@
  "2fa566dea52c7c87": {
   "s": "Tải ebook Lean UX của Jeff Gothelf | Góc tri thức WISE Academy",
   "t": "Download the ebook Lean UX by Jeff Gothelf | WISE Academy Knowledge Hub"
+ },
+ "2fba66ee2c7fe9f8": {
+  "s": "5S &amp; Quản lý trực quan <span class=\"opacity-70\">(5)</span>",
+  "t": "5S &amp; Visual management <span class=\"opacity-70\">(5)</span>"
  },
  "2fc5f7d45525b1de": {
   "s": "Huali Industrial Group (华利实业集团) là tập đoàn công nghiệp quy mô lớn chuyên sản xuất giày dép, đối tác chiến lược của nhiều thương hiệu hàng đầu thế giới. Sau chương trình cải tiến năng suất chuyền, Huali tiếp tục cùng WISE Academy đầu tư vào năng lực cải tiến của đội ngũ bằng một chứng nhận quốc tế.",
@@ -3134,6 +3250,10 @@
  "30f2fb5fb0553e50": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Khoảng 233 DPMO ≈ 5σ</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>About 233 DPMO ≈ 5σ</span>"
+ },
+ "30fb00f0d91a2c54": {
+  "s": "Lean và Six Sigma ra đời độc lập nhưng bổ trợ nhau rất tốt. Lean trả lời câu hỏi làm sao để nhanh hơn và ít lãng phí hơn. Six Sigma trả lời câu hỏi làm sao để ổn định hơn và ít lỗi hơn. Từ đầu những năm 2000, nhiều tổ chức kết hợp hai phương pháp thành Lean Six Sigma.",
+  "t": "Lean and Six Sigma were developed independently but complement each other very well. Lean answers the question of how to be faster with less waste. Six Sigma answers the question of how to be more stable with fewer defects. Since the early 2000s, many organisations have combined the two methods into Lean Six Sigma."
  },
  "3120f6db0137887c": {
   "s": "Chưa xác định",
@@ -3499,6 +3619,10 @@
   "s": "Giờ đào tạo",
   "t": "Training hours"
  },
+ "36709853e94d0ed9": {
+  "s": "Chứng nhận Lean Six Sigma của LSSI Global có giá trị trọn đời và có thể tra cứu trực tuyến.",
+  "t": "LSSI Global Lean Six Sigma certification is valid for life and can be verified online."
+ },
  "367d4535f38e66b2": {
   "s": "5S, Safety & Visual Management: Tổ chức nơi làm việc khoa học, an toàn và trực quan",
   "t": "5S, Safety & Visual Management: an organised, safe and visual workplace"
@@ -3666,6 +3790,10 @@
  "38404c95e7b738f4": {
   "s": "📊 Control Chart hoạt động thế nào?",
   "t": "📊 How does a Control Chart work?"
+ },
+ "3847ff08c145d1ae": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Đào tạo đội ngũ nòng cốt: xây dựng đội Lean nội bộ, đào tạo kỹ năng giải quyết vấn đề theo PDCA.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Train a core team: build an internal Lean team and train PDCA problem-solving skills.</span>"
  },
  "384ef1691d003c3e": {
   "s": "A3 là phương pháp giải quyết vấn đề có cấu trúc do Toyota phát triển - tên gọi đến từ khổ giấy A3 (29,7 × 42 cm) mà toàn bộ quá trình phân tích được trình bày trên đó. Nguyên tắc: mọi vấn đề phức tạp đều có thể - và phải - được tóm gọn trên một tờ giấy duy nhất, buộc team phải tư duy rõ ràng và ưu tiên đúng.",
@@ -3879,6 +4007,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>**Pull System** - Sản xuất theo tín hiệu từ phía sau</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>**Pull System** - producing on a signal from downstream</span>"
  },
+ "3b7f5e0933580573": {
+  "s": "Áp dụng Lean vào chính nhà máy của bạn",
+  "t": "Apply Lean in your own plant"
+ },
  "3b833377db982b4e": {
   "s": "Không phải năng suất. Không phải công nghệ hiện đại. Không phải tỷ lệ sử dụng máy móc cao. Tất cả chỉ là phương tiện. Mục tiêu cuối cùng của doanh nghiệp là kiếm ra tiền - hôm nay và cả trong tương lai.",
   "t": "Not productivity. Not modern technology. Not high machine utilisation. These are all just means. The ultimate goal of a business is to make money - today and in the future."
@@ -3886,6 +4018,10 @@
  "3b9088b7bca0cc77": {
   "s": "Drum-Buffer-Rope: để cả nhà máy chạy theo một nhịp",
   "t": "Drum-Buffer-Rope: keeping the whole plant on one beat"
+ },
+ "3b91048f32998de7": {
+  "s": "Lean Six Sigma kết hợp tốc độ của Lean với độ chính xác của Six Sigma để giảm lãng phí và giảm lỗi. Bài viết giải thích Lean Six Sigma là gì, quy trình DMAIC, các cấp đai Yellow, Green, Black Belt và cách chọn lộ trình chứng nhận quốc tế.",
+  "t": "Lean Six Sigma combines the speed of Lean with the precision of Six Sigma to cut both waste and defects. This article explains what Lean Six Sigma is, the DMAIC process, the Yellow, Green and Black Belt levels and how to choose an international certification path."
  },
  "3bc55b93cfddc296": {
   "s": "<a href=\"#định-nghĩa\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Định nghĩa</a><a href=\"#mục-đích\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Mục đích</a><a href=\"#ứng-dụng\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Ứng dụng</a><a href=\"#ví-dụ-thực-tế-mô-phỏng-đào-tạo\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Ví dụ thực tế (mô phỏng đào tạo)</a><a href=\"#vì-sao-phải-kiểm-tra-hệ-thống-đo-trước\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Vì sao phải kiểm tra hệ thống đo trước</a><a href=\"#các-thành-phần-sai-số-của-hệ-thống-đo\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Các thành phần sai số của hệ thống đo</a><a href=\"#chọn-phương-pháp-msa-phù-hợp\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Chọn phương pháp MSA phù hợp</a><a href=\"#ví-dụ-minh-hoạ\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Ví dụ minh hoạ</a><a href=\"#những-lỗi-thường-gặp\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Những lỗi thường gặp</a><a href=\"#mẹo-từ-chuyên-gia-wise\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Mẹo từ chuyên gia WISE Academy</a><a href=\"#liên-kết-trong-dmaic\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Liên kết trong DMAIC</a>",
@@ -3967,9 +4103,17 @@
   "s": "<span class=\"shrink-0 w-8 text-sm font-bold tabular-nums text-[#F76011]\">02</span><span class=\"text-[15px] leading-relaxed text-[#102A43] group-hover:text-[#002F5B] transition-colors\">Khung ESG tích hợp: môi trường (ISO 14001, 50001, 14064, FSC, GRS, EUDR, LCA), xã hội (BSCI amfori, SA 8000, Sedex SMETA, RBA), quản trị (ISO 37001, 31000, 22301, 19600, kiểm soát nội bộ)</span>",
   "t": "<span class=\"shrink-0 w-8 text-sm font-bold tabular-nums text-[#F76011]\">02</span><span class=\"text-[15px] leading-relaxed text-[#102A43] group-hover:text-[#002F5B] transition-colors\">Integrated ESG framework: environment (ISO 14001, 50001, 14064, FSC, GRS, EUDR, LCA), social (BSCI amfori, SA 8000, Sedex SMETA, RBA), governance (ISO 37001, 31000, 22301, 19600, internal control)</span>"
  },
+ "3cd091003ed4f5cd": {
+  "s": "Lean Six Sigma dùng hệ thống đai để thể hiện mức năng lực và vai trò của mỗi người trong chương trình cải tiến:",
+  "t": "Lean Six Sigma uses a belt system to show each person's level of competence and role in the improvement programme:"
+ },
  "3cf9886222540f49": {
   "s": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">4</span>Kỹ năng<span class=\"text-xs font-medium text-[#829AB1]\">2 chương trình</span>",
   "t": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">4</span>Skills<span class=\"text-xs font-medium text-[#829AB1]\">2<!-- --> programmes</span>"
+ },
+ "3d147062a74e6bab": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Công việc chuẩn hoá: cách làm tốt nhất hiện tại được ghi lại, làm cơ sở để đào tạo và cải tiến tiếp.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Standard Work: the current best way of working, written down as the basis for training and further improvement.</span>"
  },
  "3d176be197c840a4": {
   "s": "Tổng Giám đốc, nhà sản xuất linh kiện ép nhựa cho Huami, Sonim và các thương hiệu điện tử",
@@ -4055,6 +4199,10 @@
   "s": "Nguyễn Quốc Huy",
   "t": "Nguyen Quoc Huy"
  },
+ "3eaf5a28baff7288": {
+  "s": "<span class=\"block mb-4 text-sm sm:text-base font-semibold tracking-normal text-[#FF9A5C]\">Đào tạo &amp; tư vấn Lean, Lean Six Sigma</span> <span class=\"block\">Tối ưu vận hành,</span><span class=\"block\">tăng năng suất,</span><span class=\"block text-[#FF7A30]\">giảm chi phí</span>",
+  "t": "<span class=\"block mb-4 text-sm sm:text-base font-semibold tracking-normal text-[#FF9A5C]\">Lean &amp; Lean Six Sigma training and consulting</span> <span class=\"block\">Optimise operations,</span><span class=\"block\">raise productivity,</span><span class=\"block text-[#FF7A30]\">cut costs</span>"
+ },
  "3eb2d866145103d7": {
   "s": "Cỡ mẫu phụ thuộc vào điều gì",
   "t": "What sample size depends on"
@@ -4070,6 +4218,10 @@
  "3eeeb005b9c583fe": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Xác định nguyên nhân chính và tập trung cải tiến vào các yếu tố quan trọng nhất.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Identify the main causes and focus improvement on the most important factors.</span>"
+ },
+ "3f0e9b7a2f932f6e": {
+  "s": "Lợi ích khi áp dụng Lean",
+  "t": "The benefits of Lean"
  },
  "3f1d22e99792d306": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Elton Mayo và thí nghiệm Hawthorne nhấn mạnh vai trò của yếu tố con người và các mối quan hệ xã hội trong tổ chức.</span>",
@@ -4091,6 +4243,10 @@
   "s": "Tư vấn chuyển đổi số: cơ cấu nguồn nhân lực, chuỗi cung ứng và tối ưu quy trình sản xuất.",
   "t": "Digital transformation consulting: workforce structure, supply chain and production process optimisation."
  },
+ "3f54718d62a13d06": {
+  "s": "Các cấp đai trong Lean Six Sigma",
+  "t": "The belt levels in Lean Six Sigma"
+ },
  "3f59e167f7fb6dd7": {
   "s": "Mô hình bốn nhóm chi phí (PAF)",
   "t": "The four cost categories model (PAF)"
@@ -4102,6 +4258,10 @@
  "3f7e1b01ae296ca8": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Kết hợp với Critical Path Method để biết việc nào tuyệt đối không được trễ.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Combine it with the Critical Path Method to know which tasks absolutely cannot slip.</span>"
+ },
+ "3f9c9aa34d7e4197": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Kanban và hệ thống kéo: tín hiệu đơn giản để khâu sau kéo vật tư từ khâu trước, kiểm soát tồn kho.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Kanban and pull systems: simple signals that let the next process pull materials from the previous one, keeping inventory under control.</span>"
  },
  "3fa0b657dc09879e": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Điểm yếu (Weaknesses) - bên trong: thiếu người có kỹ năng phân tích dữ liệu, hệ thống đo lường chưa tin cậy, tỷ lệ nghỉ việc cao.</span>",
@@ -4118,6 +4278,10 @@
  "3fe5c16b67f16f21": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Tích hợp AI để nâng tầm, không phải để thay thế</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Integrating AI to elevate people, not replace them</span>"
+ },
+ "3fe8f3d9e962c1e8": {
+  "s": "Lean bắt nguồn từ Hệ thống sản xuất Toyota (Toyota Production System, TPS), được Taiichi Ohno và các cộng sự phát triển tại Nhật Bản từ sau Thế chiến thứ hai. Trong điều kiện thiếu vốn, thiếu mặt bằng và nhu cầu đa dạng, Toyota buộc phải sản xuất nhiều mẫu xe với lô nhỏ mà vẫn hiệu quả.",
+  "t": "Lean grew out of the Toyota Production System (TPS), developed in Japan by Taiichi Ohno and his colleagues after the Second World War. Short of capital and space and facing varied demand, Toyota had to build many models in small batches and still stay efficient."
  },
  "3fff76bbfa9fb8fc": {
   "s": "Ngăn dự án phình to (scope creep) bằng cách thống nhất sớm cái gì KHÔNG thuộc dự án.",
@@ -4355,6 +4519,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Sort (Sàng lọc) - Loại bỏ mọi thứ không cần thiết</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Sort - Remove everything that is not needed</span>"
  },
+ "435502bf8a45e3a5": {
+  "s": "8 phút đọc",
+  "t": "8 min read"
+ },
  "43942615a18cccab": {
   "s": "5️⃣ Reverse (Ngược chiều): Một số khách hàng thích, một số lại không",
   "t": "5⃣ Reverse: some customers like it, others don't"
@@ -4374,6 +4542,10 @@
  "43b145c933daa7a0": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Mất điểm do: dừng máy đột xuất, setup, bảo trì ngoài kế hoạch</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Lost to: unplanned stoppages, setups, unscheduled maintenance</span>"
+ },
+ "43caeeaac4eeaa86": {
+  "s": "Tất cả <span class=\"opacity-70\">(113)</span>",
+  "t": "All <span class=\"opacity-70\">(113)</span>"
  },
  "43d480efd38dd2a9": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Độ lặp lại (repeatability) kém: kiểm tra thiết bị, độ phân giải, đồ gá, điều kiện môi trường; cân nhắc thiết bị tốt hơn.</span>",
@@ -4406,6 +4578,10 @@
  "446dc69f8bbe4812": {
   "s": "Đồng giảng viên các chương trình Lean Fundamental, vòng tròn Ohno và loại bỏ 10 lãng phí, đào tạo và tư vấn 5S, Hoshin Kanri.",
   "t": "Co-trainer for Lean Fundamental, the Ohno circle and eliminating the 10 wastes; 5S and Hoshin Kanri training and consulting."
+ },
+ "448a7b1ab13cfe3b": {
+  "s": "Mức cải thiện cụ thể phụ thuộc vào điểm xuất phát và mức độ cam kết của lãnh đạo. Vì vậy, trước khi đặt mục tiêu, doanh nghiệp nên đo hiện trạng bằng số liệu thực tế tại hiện trường.",
+  "t": "The exact level of improvement depends on the starting point and on how committed leadership is. That is why a business should measure its current state with real data from the shop floor before setting targets."
  },
  "448e60aa921dfdd8": {
   "s": "Workshop tại lớp kết hợp thực hành hiện trường (Gemba)",
@@ -4499,6 +4675,10 @@
   "s": "<a href=\"#dich-vu-01\" class=\"rounded-full border border-[#002F5B]/20 px-3 py-1.5 text-xs font-semibold text-[#002F5B] transition-colors hover:border-[#F76011] hover:text-[#C9500E]\">01 · Nền móng</a><a href=\"#dich-vu-02\" class=\"rounded-full border border-[#002F5B]/20 px-3 py-1.5 text-xs font-semibold text-[#002F5B] transition-colors hover:border-[#F76011] hover:text-[#C9500E]\">02 · Năng suất &amp; Lead time</a><a href=\"#dich-vu-03\" class=\"rounded-full border border-[#002F5B]/20 px-3 py-1.5 text-xs font-semibold text-[#002F5B] transition-colors hover:border-[#F76011] hover:text-[#C9500E]\">03 · Chất lượng</a><a href=\"#dich-vu-04\" class=\"rounded-full border border-[#002F5B]/20 px-3 py-1.5 text-xs font-semibold text-[#002F5B] transition-colors hover:border-[#F76011] hover:text-[#C9500E]\">04 · Chiến lược &amp; Văn hóa</a>",
   "t": "<a href=\"#dich-vu-01\" class=\"rounded-full border border-[#002F5B]/20 px-3 py-1.5 text-xs font-semibold text-[#002F5B] transition-colors hover:border-[#F76011] hover:text-[#C9500E]\">01 · Foundation</a><a href=\"#dich-vu-02\" class=\"rounded-full border border-[#002F5B]/20 px-3 py-1.5 text-xs font-semibold text-[#002F5B] transition-colors hover:border-[#F76011] hover:text-[#C9500E]\">02 · Productivity &amp; Lead time</a><a href=\"#dich-vu-03\" class=\"rounded-full border border-[#002F5B]/20 px-3 py-1.5 text-xs font-semibold text-[#002F5B] transition-colors hover:border-[#F76011] hover:text-[#C9500E]\">03 · Quality</a><a href=\"#dich-vu-04\" class=\"rounded-full border border-[#002F5B]/20 px-3 py-1.5 text-xs font-semibold text-[#002F5B] transition-colors hover:border-[#F76011] hover:text-[#C9500E]\">04 · Strategy &amp; Culture</a>"
  },
+ "46891a9fae11d9b9": {
+  "s": "Đào tạo <span class=\"text-[#FF7A30]\">Lean</span> nâng cao năng suất &amp; tối ưu vận hành doanh nghiệp",
+  "t": "<span class=\"text-[#FF7A30]\">Lean</span> training to raise productivity &amp; optimise operations"
+ },
  "4690055a3e14e47e": {
   "s": "🪢 Rope (Dây) - Tín hiệu ghìm phát nguyên liệu",
   "t": "🪢 Rope - the signal that paces material release"
@@ -4587,6 +4767,10 @@
   "s": "Để đánh giá mối tương quan, cần tính hệ số tương quan (r) giữa hai biến. Hệ số này được phát triển bởi nhà thống kê học nổi tiếng Karl Pearson. Công thức hệ số tương quan như sau:",
   "t": "To assess the correlation, calculate the correlation coefficient (r) between the two variables. This coefficient was developed by the famous statistician Karl Pearson. The correlation coefficient formula is:"
  },
+ "47f2d386c51016da": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Yellow Belt: nắm các công cụ nền tảng, là thành viên tích cực trong dự án cải tiến, có thể dẫn dắt cải tiến nhỏ tại khu vực mình.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Yellow Belt: knows the foundation tools, is an active member of improvement projects and can lead small improvements in their own area.</span>"
+ },
  "47fee25b92c2b64b": {
   "s": "Cách làm tốt được chuẩn hóa thành công việc tiêu chuẩn, duy trì bằng quản lý hằng ngày: họp đầu ca, bảng KPI, Gemba Walk của lãnh đạo. Đội Lean nội bộ tự nhân rộng sang khu vực khác và khởi động vòng cải tiến mới.",
   "t": "Good practices are standardised into standard work and sustained through daily management: shift-start meetings, KPI boards and leaders' Gemba Walks. The internal Lean team spreads them to other areas and starts a new improvement cycle."
@@ -4606,6 +4790,10 @@
  "483f69b6e76d9ff6": {
   "s": "Đánh giá và cải tiến hệ thống quản lý Lean tại 6 nhà máy, xây dựng ban chỉ đạo Lean, chương trình đào tạo và theo dõi Lean KPIs cho Kaizen.",
   "t": "Assessed and improved the Lean management system at 6 factories, set up a Lean steering committee, a training programme and Lean KPI tracking for Kaizen."
+ },
+ "484b6b66db7142b1": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Analyze (Phân tích): dùng công cụ thống kê và phân tích nguyên nhân gốc để tìm ra các yếu tố thực sự gây ra vấn đề.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Analyze: use statistical tools and root cause analysis to find the factors that really cause the problem.</span>"
  },
  "4852727035b4e1b4": {
   "s": "Mỗi lần nhân viên mất 5 phút tìm dụng cụ, mỗi lần nguyên liệu bị để sai chỗ, mỗi lần lỗi xảy ra vì khu vực làm việc lộn xộn - đó là tiền thật đang bốc hơi.",
@@ -4679,6 +4867,10 @@
   "s": "Bệnh viện Thống Nhất, Vinavit (Nam Quốc)",
   "t": "Thong Nhat Hospital, Vinavit (Nam Quoc)"
  },
+ "4993f0b69825b6ee": {
+  "s": "Ai nên học Lean Six Sigma?",
+  "t": "Who should learn Lean Six Sigma?"
+ },
  "49d64a347bc59ce7": {
   "s": "Game mô phỏng cải tiến 5S tại một xưởng cơ khí: sàng lọc, sắp xếp layout xưởng theo dòng chảy (kéo thả các trạm, xem sơ đồ spaghetti), lau chùi và báo cáo nguồn gây bẩn, dán băng keo định vị, lập kế hoạch duy trì. Không có gợi ý trong lúc chơi; cuối game chấm điểm từng chữ S và so sánh với xưởng đạt chuẩn.",
   "t": "A game that simulates a 5S improvement in a machine shop: sort, rearrange the shop layout along the flow (drag the stations around and check the spaghetti diagram), clean and report the sources of dirt, apply floor marking tape and plan how to sustain it. There are no hints while playing; at the end each S is scored and your shop is compared with one that meets the 5S standard."
@@ -4714,6 +4906,10 @@
  "4a2e085e28c433ad": {
   "s": "BRAINWRITING (6-3-5 Method) - ý tưởng đồng đều, không ai bị lấn át | Góc tri thức WISE Academy",
   "t": "BRAINWRITING (6-3-5 Method) - balanced ideas, no one dominates | WISE Academy Knowledge Hub"
+ },
+ "4a36ebdd43626fed": {
+  "s": "<span>Tất cả</span><span class=\"text-xs tabular-nums text-white/80\">113</span>",
+  "t": "<span>All</span><span class=\"text-xs tabular-nums text-white/80\">113</span>"
  },
  "4a3a0e79a0eb08ee": {
   "s": "Trưởng nhóm triển khai Lean, Trưởng nhóm đào tạo Lean, Trưởng nhóm Management Trainee",
@@ -4838,6 +5034,10 @@
  "4bfd27dbb8df75d6": {
   "s": "🟣 **O - Overprocessing (Gia công thừa)**",
   "t": "🟣 **O - Overprocessing**"
+ },
+ "4c06bf7639a71100": {
+  "s": "Bài viết này giải thích Lean Six Sigma là gì, quy trình DMAIC, ý nghĩa các cấp đai và cách chọn lộ trình chứng nhận Lean Six Sigma quốc tế phù hợp với từng vị trí.",
+  "t": "This article explains what Lean Six Sigma is, the DMAIC process, what the belt levels mean and how to choose an international Lean Six Sigma certification path for each role."
  },
  "4c10f7d20f022168": {
   "s": "ĐỊNH NGHĨA",
@@ -5083,6 +5283,14 @@
   "s": "Lãnh đạo Toyota không quản lý vi mô, nhưng yêu cầu thông tin được truyền đạt liên tục và hiệu quả - các cấp quản lý gửi báo cáo tóm tắt tình hình thực tế mỗi ngày, giúp lãnh đạo nắm bắt nhịp đập hệ thống và hỗ trợ kịp thời.",
   "t": "Toyota leaders do not micromanage, but they require information to flow continuously and effectively - managers send daily summaries of the real situation, helping leaders feel the pulse of the system and provide timely support."
  },
+ "4f6e63a7d89dbee8": {
+  "s": "Đào tạo & tư vấn Lean, Lean Six Sigma",
+  "t": "Lean & Lean Six Sigma training and consulting"
+ },
+ "4f87486315f91c66": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Define (Xác định): làm rõ vấn đề, phạm vi, mục tiêu và tiếng nói khách hàng; lập bản điều lệ dự án.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Define: clarify the problem, scope, goal and voice of the customer; draw up the project charter.</span>"
+ },
  "4f883ec7d330bcdb": {
   "s": "GEMBA 5S · AN TOÀN",
   "t": "GEMBA 5S · SAFETY"
@@ -5131,6 +5339,10 @@
   "s": "Pareto nhiều tầng",
   "t": "Multi-level Pareto"
  },
+ "500b8ff60d44f29b": {
+  "s": "Lean &amp; Chuỗi giá trị <span class=\"opacity-70\">(38)</span>",
+  "t": "Lean &amp; Value Stream <span class=\"opacity-70\">(38)</span>"
+ },
  "500d1ece3990edd3": {
   "s": "<a href=\"#định-nghĩa\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Định nghĩa</a><a href=\"#mục-đích\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Mục đích</a><a href=\"#ứng-dụng\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Ứng dụng</a><a href=\"#ví-dụ-thực-tế-mô-phỏng-đào-tạo\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Ví dụ thực tế (mô phỏng đào tạo)</a><a href=\"#khi-brainstorm-bằng-lời-không-hiệu-quả\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Khi brainstorm bằng lời không hiệu quả</a><a href=\"#cách-thực-hiện\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Cách thực hiện</a><a href=\"#ví-dụ-minh-hoạ\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Ví dụ minh hoạ</a><a href=\"#những-lỗi-thường-gặp\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Những lỗi thường gặp</a><a href=\"#mẹo-từ-chuyên-gia-wise\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Mẹo từ chuyên gia WISE Academy</a><a href=\"#liên-kết-trong-dmaic\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Liên kết trong DMAIC</a>",
   "t": "<a href=\"#định-nghĩa\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Definition</a><a href=\"#mục-đích\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Purpose</a><a href=\"#ứng-dụng\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Application</a><a href=\"#ví-dụ-thực-tế-mô-phỏng-đào-tạo\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Real example (training simulation)</a><a href=\"#khi-brainstorm-bằng-lời-không-hiệu-quả\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">When verbal brainstorming doesn't work</a><a href=\"#cách-thực-hiện\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">How to do it</a><a href=\"#ví-dụ-minh-hoạ\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">An illustrative example</a><a href=\"#những-lỗi-thường-gặp\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Common mistakes</a><a href=\"#mẹo-từ-chuyên-gia-wise\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Tips from WISE Academy experts</a><a href=\"#liên-kết-trong-dmaic\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Links within DMAIC</a>"
@@ -5142,6 +5354,10 @@
  "50288cb42b604485": {
   "s": "Chuyển đổi Lean cho nhà máy hiện hữu: tối ưu quy trình, cải tiến mặt bằng, tái thiết kế dòng giá trị và loại bỏ lãng phí",
   "t": "Lean transformation for existing factories: process optimisation, layout improvement, value stream redesign and waste elimination"
+ },
+ "502fb22ed04c076f": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Chẩn đoán hiện trạng: khảo sát hiện trường, đo các chỉ số năng suất, chất lượng, giao hàng, tồn kho; xác định lãng phí lớn nhất.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Diagnose the current state: survey the shop floor, measure productivity, quality, delivery and inventory; identify the biggest wastes.</span>"
  },
  "5042614e829678c2": {
   "s": "AFFINITY DIAGRAM - gom hàng chục ý tưởng rời rạc thành vài chủ đề | Góc tri thức WISE Academy",
@@ -5379,9 +5595,21 @@
   "s": "Doanh nghiệp muốn cải tiến mà bỏ qua 5S giống như xây nhà trên nền cát.",
   "t": "A company that wants to improve but skips 5S is building a house on sand."
  },
+ "540411e36bebbaaa": {
+  "s": "Six Sigma là gì?",
+  "t": "What is Six Sigma?"
+ },
+ "5411e99f3bc9f661": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Quản lý trực quan: bảng tiến độ, vạch kẻ, màu sắc, đèn báo giúp ai cũng thấy ngay tình trạng bình thường hay bất thường.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Visual management: progress boards, floor markings, colours and signal lights that let anyone see at a glance whether things are normal or not.</span>"
+ },
  "542d096816d5a548": {
   "s": "Biến ngôn ngữ cảm tính của khách hàng (\"bền\", \"chắc chắn\") thành chỉ tiêu kỹ thuật cụ thể có ngưỡng số.",
   "t": "Turn the customer's subjective language (\"durable\", \"solid\") into specific technical targets with numerical thresholds."
+ },
+ "5440fca12e50abc8": {
+  "s": "Sai lầm phổ biến là coi Lean như một phong trào dọn dẹp hoặc chỉ giao cho một phòng ban. Lean chỉ bền vững khi lãnh đạo trực tiếp tham gia và cải tiến trở thành công việc hằng ngày của mọi người.",
+  "t": "A common mistake is to treat Lean as a clean-up campaign or to hand it to a single department. Lean only lasts when leaders take part directly and improvement becomes part of everyone's daily work."
  },
  "547f628d6ce052ec": {
   "s": "WORKSHOP LEAN SIX SIGMA SIMULATION GAME [WISE ACADEMY X LDT GROUP] | Góc tri thức WISE Academy",
@@ -5739,6 +5967,10 @@
   "s": "Workshop Lean Six Sigma Simulation Game khóa học không chỉ là nghe và học, mà học viên được “chơi để nhớ, làm để hiểu” thông qua simulation game. Qua đó, học viên rèn luyện kỹ năng phân tích lãng phí, đo lường hiệu quả, cải tiến quy trình và ra quyết định đúng đắn.",
   "t": "In the Lean Six Sigma Simulation Game workshop, participants don't just listen and learn - they “play to remember, do to understand” through a simulation game. Along the way, they practise analysing waste, measuring effectiveness, improving processes and making the right decisions."
  },
+ "5958b31acd399c09": {
+  "s": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">3</span>Problem solving<span class=\"text-xs font-medium text-[#486581]\">1 chương trình</span>",
+  "t": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">3</span>Problem solving<span class=\"text-xs font-medium text-[#486581]\">1 programme</span>"
+ },
  "5995364851790739": {
   "s": "Chuyên gia",
   "t": "Experts"
@@ -5791,6 +6023,10 @@
   "s": "Phát triển Lean Leaders",
   "t": "Developing Lean Leaders"
  },
+ "5a4df907813912e7": {
+  "s": "Lean là gì? Nguyên lý, công cụ và cách áp dụng Lean trong doanh nghiệp",
+  "t": "What is Lean? Principles, tools and how to apply Lean in your business"
+ },
  "5a51b26f90d314a8": {
   "s": "Nhân viên vận hành, Trưởng phòng ban, Giám sát",
   "t": "Operators, department heads and supervisors"
@@ -5814,6 +6050,10 @@
  "5a7fe355620ed171": {
   "s": "PHIẾU KIỂM TRA ỨNG DỤNG TRONG NGÀNH SẢN XUẤT | Góc tri thức WISE Academy",
   "t": "CHECK SHEETS IN MANUFACTURING | WISE Academy Knowledge Hub"
+ },
+ "5a8c6cb998e0e2d3": {
+  "s": "Lean (còn gọi là sản xuất tinh gọn hay quản trị tinh gọn) là hệ thống tư duy và phương pháp giúp doanh nghiệp làm ra sản phẩm, dịch vụ nhanh hơn, chất lượng hơn và chi phí thấp hơn. Cốt lõi của Lean là phân biệt rõ hoạt động tạo giá trị (khách hàng sẵn sàng trả tiền) với hoạt động không tạo giá trị (lãng phí), rồi cắt giảm phần lãng phí.",
+  "t": "Lean (also called lean manufacturing or lean management) is a system of thinking and methods that helps businesses deliver products and services faster, at higher quality and lower cost. At its core, Lean draws a clear line between value-adding activities (what customers are willing to pay for) and non-value-adding activities (waste), and then cuts the waste."
  },
  "5ab7892a8b6401ed": {
   "s": "Phó Trưởng phòng Quản lý và Cải tiến Chất lượng",
@@ -5891,6 +6131,10 @@
   "s": "Phình phạm vi - kẻ giết dự án thầm lặng",
   "t": "Scope creep - the silent project killer"
  },
+ "5bd969a4c2f09201": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Defects (lỗi, khuyết tật): sản phẩm hỏng phải sửa hoặc huỷ, tốn vật tư, nhân công và uy tín.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Defects: faulty products that must be reworked or scrapped, costing materials, labour and reputation.</span>"
+ },
  "5bf1954bf8ddafc0": {
   "s": "Dạng 3 - Six Sigma / DMAIC: Chất lượng không ổn định, lỗi nhiều nhưng không biết tại sao. Cần dữ liệu, cần thống kê để tìm gốc rễ.",
   "t": "Type 3 - Six Sigma / DMAIC: quality is unstable, with many defects but no idea why. You need data and statistics to find the root cause."
@@ -5942,6 +6186,10 @@
  "5c5b0d8fbabddd51": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Nhét sẵn giải pháp vào Charter (\"dự án lắp máy quét keo tự động\") - khi đó dự án chỉ còn là thực hiện một quyết định đã có.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Building a solution into the Charter (\"a project to install an automatic glue-spraying machine\") - then the project is just carrying out a decision already made.</span>"
+ },
+ "5c601e2c7e070fc2": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>5S (Sàng lọc, Sắp xếp, Sạch sẽ, Săn sóc, Sẵn sàng): nền móng của mọi chương trình Lean, tạo nơi làm việc gọn gàng, an toàn và dễ phát hiện bất thường.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>5S (Sort, Set in order, Shine, Standardise, Sustain): the foundation of every Lean programme, creating a workplace that is tidy, safe and makes abnormalities easy to spot.</span>"
  },
  "5c727c3a90d45970": {
   "s": "A: Trong bối cảnh ngành công nghiệp và tổ chức hiện đại với môi trường làm việc ngày càng phức tạp và biến động nhanh chóng. Khác với thời kỳ công nghiệp truyền thống, con người giờ đây không chỉ là nguồn lực lao động mà còn là nhân tố sáng tạo, đa dạng với nhu cầu tâm lý và động lực khác biệt. Việc hiểu sâu sắc hành vi, động lực và sức khỏe tâm lý của nhân viên giúp các tổ chức xây dựng văn hóa linh hoạt, lãnh đạo truyền cảm hứng và quản lý hiệu quả trong bối cảnh cạnh tranh toàn cầu. Do đó, ứng dụng tâm lý học công nghiệp và tổ chức không chỉ nâng cao năng suất mà còn tạo dựng môi trường làm việc bền vững, thúc đẩy sự phát triển toàn diện của cả cá nhân và tổ chức.",
@@ -6187,6 +6435,14 @@
   "s": "Phạm Thế <span class=\"bg-gradient-to-r from-[#F76011] to-[#FF9F43] bg-clip-text text-transparent\">Linh</span>",
   "t": "Pham The<!-- --> <span class=\"bg-gradient-to-r from-[#F76011] to-[#FF9F43] bg-clip-text text-transparent\">Linh</span>"
  },
+ "6094410ff738e0f5": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>SMED: rút ngắn thời gian chuyển đổi mã hàng, cho phép sản xuất lô nhỏ linh hoạt.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>SMED: cutting changeover time between products, making small, flexible batches possible.</span>"
+ },
+ "60a71ee168641922": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Tạo dòng chảy: sắp xếp để sản phẩm và thông tin đi qua các bước liên tục, không bị dừng, chờ hay quay ngược.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Create flow: arrange the work so that products and information move through the steps continuously, without stopping, waiting or going backwards.</span>"
+ },
  "60af11d0056fbccc": {
   "s": "Tư vấn triển khai 5S và cải tiến tự động hóa.",
   "t": "Consulting on 5S implementation and automation improvement."
@@ -6210,6 +6466,10 @@
  "6106d3a6d0ab5ae4": {
   "s": "Dự Án & Câu Chuyện Chuyển Đổi Thực Tế",
   "t": "Projects & Real Transformation Stories"
+ },
+ "61075c090aa16187": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Inventory (tồn kho): nguyên liệu, bán thành phẩm, thành phẩm vượt mức cần thiết, chiếm vốn và che giấu vấn đề.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Inventory: raw materials, work in progress and finished goods beyond what is needed, tying up cash and hiding problems.</span>"
  },
  "6110b21e08fb6a62": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Ưu tiên khiếu nại khách hàng</span>",
@@ -6307,6 +6567,10 @@
   "s": "Tổ chức Năng suất châu Á (APO), chứng nhận 2024 - 2027",
   "t": "Asian Productivity Organization (APO), certified 2024 - 2027"
  },
+ "62c7cd536174e184": {
+  "s": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">1</span>Tổng quan về Lean<span class=\"text-xs font-medium text-[#486581]\">7 chương trình</span>",
+  "t": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">1</span>Lean overview<span class=\"text-xs font-medium text-[#486581]\">7 programmes</span>"
+ },
  "630784456b3d9c4a": {
   "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Ví dụ thực tế</span>",
   "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>A real example</span>"
@@ -6358,6 +6622,10 @@
  "637c56fe989da309": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Cpk &lt; 1,0: quy trình tạo ra sản phẩm ngoài dung sai.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Cpk &lt; 1.0: the process produces out-of-tolerance products.</span>"
+ },
+ "63802e7f3a956906": {
+  "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Học Green Belt có cần học Yellow Belt trước không?</span>",
+  "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Do I need Yellow Belt before Green Belt?</span>"
  },
  "6384c16538816f24": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Liệt kê các đầu việc chính theo giai đoạn: Define (Charter, SIPOC, VOC), Measure (kế hoạch thu thập dữ liệu, MSA, đo baseline), Analyze (phân tích nguyên nhân, kiểm chứng), Improve (thử nghiệm, pilot), Control (kế hoạch kiểm soát, bàn giao).</span>",
@@ -6467,6 +6735,10 @@
   "s": "Lãnh đạo &amp; Con người <span class=\"opacity-70\">(5)</span>",
   "t": "Leadership &amp; People<!-- --> <span class=\"opacity-70\">(<!-- -->5<!-- -->)</span>"
  },
+ "657c11ce20e9fcd9": {
+  "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Áp dụng Lean mất bao lâu thì thấy kết quả?</span>",
+  "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>How long does Lean take to show results?</span>"
+ },
  "65b2cc3d14f18fb1": {
   "s": "Từ nhà máy sản xuất, kho vận đến văn phòng dịch vụ, chuyên gia WISE Academy cùng ban lãnh đạo xuống tận hiện trường, quan sát từng bước để chỉ rõ chỗ nào đang tốn thời gian, nhân lực và chi phí, rồi cùng đội ngũ cải tiến cho đến khi có kết quả đo lường được.",
   "t": "From factories and warehouses to service offices, WISE Academy experts go to the Gemba with your leadership team, observe every step to pinpoint where time, labour and money are being lost, then improve alongside your people until the results are measurable."
@@ -6551,6 +6823,10 @@
   "s": "Tư duy và nguyên tắc thiết lập quy trình công nghệ chuẩn",
   "t": "Principles for establishing standard process routings"
  },
+ "6722658433a2c381": {
+  "s": "Không. Lean xuất phát từ sản xuất ô tô nhưng hiện được áp dụng rộng rãi trong logistics, kho vận, bệnh viện, ngân hàng, văn phòng và dịch vụ, ở bất cứ đâu có quy trình và có lãng phí.",
+  "t": "No. Lean started in car manufacturing but is now widely used in logistics, warehousing, hospitals, banks, offices and services: anywhere there are processes and waste."
+ },
  "672a43f49272a162": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Verify: Kiểm nghiệm và xác nhận thiết kế</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Verify: test and validate the design</span>"
@@ -6611,6 +6887,10 @@
   "s": "Dùng ở Measure để mô tả hiện trạng và ở Analyze để so sánh các nhóm (phân tầng). Công cụ liên quan: Pareto Chart, Histogram, Box Plot, kiểm định giả thuyết.",
   "t": "Used in Measure to describe the current state and in Analyze to compare groups (stratification). Related tools: Pareto Chart, Histogram, Box Plot, hypothesis testing."
  },
+ "6812a54a64764d49": {
+  "s": "Nhiều doanh nghiệp bắt đầu với Lean (5S, quản lý trực quan, Kaizen) để xây nền, sau đó đào tạo đội ngũ chủ chốt Lean Six Sigma Green Belt, Black Belt để giải quyết các bài toán chất lượng khó hơn. Xem thêm bài Lean Six Sigma là gì trong Góc tri thức của WISE Academy.",
+  "t": "Many businesses start with Lean (5S, visual management, Kaizen) to build the foundation, then train their key people as Lean Six Sigma Green Belts and Black Belts to tackle harder quality problems. See also the article What is Lean Six Sigma in the WISE Academy Knowledge Hub."
+ },
  "682039241aa02bef": {
   "s": "2️⃣ DO: Triển khai thí điểm ở quy mô nhỏ",
   "t": "2⃣ DO: pilot on a small scale"
@@ -6635,6 +6915,10 @@
   "s": "5S, Kaizen theo yêu cầu ISO 13485 và chuẩn 5S của Honda Việt Nam.",
   "t": "5S and Kaizen to ISO 13485 requirements and Honda Vietnam's 5S standard."
  },
+ "6873c02d65d3551c": {
+  "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Lean chỉ dành cho nhà máy sản xuất?</span>",
+  "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Is Lean only for manufacturing plants?</span>"
+ },
  "68753eb1ce257799": {
   "s": "BASIC SIX SIGMA METRICS - ngôn ngữ chung để đo \"chất lượng\" | Góc tri thức WISE Academy",
   "t": "BASIC SIX SIGMA METRICS - a common language for measuring \"quality\" | WISE Academy Knowledge Hub"
@@ -6642,6 +6926,10 @@
  "689109ae80d24d2d": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Ghi chú trên biểu đồ các sự kiện quan trọng (thay đổi nguyên liệu, bắt đầu áp dụng cải tiến).</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Annotate important events on the chart (material changes, start of an improvement).</span>"
+ },
+ "68bdee0013ea328b": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>White Belt: hiểu khái niệm cơ bản, tham gia hỗ trợ các dự án.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>White Belt: understands the basic concepts and supports projects.</span>"
  },
  "68ddd49d81489295": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Đầu ra của FMEA phải chảy thẳng vào Control Plan và hướng dẫn công việc - nếu không, FMEA chỉ là tài liệu trên giấy.</span>",
@@ -6702,6 +6990,10 @@
  "6964165089118981": {
   "s": "4️⃣ Phân tích nguyên nhân gốc rễ (Root Cause Analysis)",
   "t": "4⃣ Analyse the root cause (Root Cause Analysis)"
+ },
+ "6966fbaa3c644cd9": {
+  "s": "Lộ trình áp dụng Lean cho doanh nghiệp Việt Nam",
+  "t": "A Lean implementation roadmap for Vietnamese businesses"
  },
  "697076d1bfee516c": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Cpk từ 1,0 đến 1,33: chấp nhận có điều kiện, cần cải tiến.</span>",
@@ -7139,6 +7431,10 @@
   "s": "Theo kinh nghiệm tư vấn triển khai 5S cho nhiều công ty với đa ngành và dịch vụ, tôi nhận thấy một điều rằng. Nhiều doanh nghiệp tiếp cận phương pháp 5S từ rất nhiều năm nhưng vẫn chưa thành công, vẫn loay hoay làm đi làm lại 3S đầu tiên. Với trường hợp này, vấn đề của họ là chưa có S4 - Săn sóc (hay gọi là tiêu chuẩn hoá) đủ chuẩn để mọi người cùng làm theo. Nếu triển khai 5S mà “gãy ở khúc này” thì việc làm S5 - Sẵn sàng sẽ chỉ là việc duy trì hệ thống kiểm tra, đánh giá cực đoan dựa trên một checklist không được hình thành từ mục tiêu “tạo thuận lợi” cho người lao động khi thực hiện phương pháp này.",
   "t": "From my experience consulting on 5S implementation for many companies across industries and services, I have noticed one thing. Many businesses started with 5S years ago but still have not succeeded, and keep going round in circles with the first 3S. In these cases, their problem is that they do not yet have an S4 - Standardise good enough for everyone to follow. If 5S implementation “breaks at this point”, then S5 - Sustain becomes merely maintaining an extreme inspection and audit system based on a checklist that was not built around the goal of “making things easier” for workers applying the method."
  },
+ "70267798c5738de2": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Nhân rộng và duy trì: mở rộng sang các khu vực khác, quản trị bằng chỉ số, họp giao ca và Kaizen hằng ngày.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Scale up and sustain: extend to other areas, manage by KPIs, hold shift huddles and run daily Kaizen.</span>"
+ },
  "703febd478732d59": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Điều hành bảo dưỡng tự chủ: Quản lý và điều hành hoạt động bảo trì tự quản. Điều này giúp công nhân có khả năng sửa chữa và bảo trì máy móc hiệu quả.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Autonomous maintenance management: manage and run Autonomous Maintenance activities, enabling workers to repair and maintain machines effectively.</span>"
@@ -7298,6 +7594,10 @@
  "72d9127c800914ad": {
   "s": "6 phút đọc",
   "t": "6 min read"
+ },
+ "72e5fb26b16f60a4": {
+  "s": "Câu hỏi thường gặp về Lean",
+  "t": "Frequently asked questions about Lean"
  },
  "72ed0b363af6a2ea": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>IDOV: Identify - Design - Optimize - Validate. Thường dùng trong thiết kế sản phẩm kỹ thuật.</span>",
@@ -7542,6 +7842,10 @@
  "7611c597e369c06b": {
   "s": "STAKEHOLDER ANALYSIS - biết ai để nói đúng cách, đúng lúc | Góc tri thức WISE Academy",
   "t": "STAKEHOLDER ANALYSIS - know who to talk to, how and when | WISE Academy Knowledge Hub"
+ },
+ "762bf1520f2be1a8": {
+  "s": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">4</span>Kỹ năng<span class=\"text-xs font-medium text-[#486581]\">2 chương trình</span>",
+  "t": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">4</span>Skills<span class=\"text-xs font-medium text-[#486581]\">2 programmes</span>"
  },
  "763ca227d13ee8c3": {
   "s": "Tự học trực tuyến, chủ động thời gian.",
@@ -7807,6 +8111,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Đừng đầu tư vào tính năng gây thích thú khi nhu cầu cơ bản chưa được đảm bảo.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Don't invest in delighters before basic needs are secured.</span>"
  },
+ "7a12f0b5496cdbd0": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Black Belt: dẫn dắt dự án phức tạp, liên phòng ban, làm chuyên gia cải tiến toàn thời gian và huấn luyện cho Green Belt.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Black Belt: leads complex, cross-functional projects, works as a full-time improvement expert and coaches Green Belts.</span>"
+ },
  "7a2ecf08f552a5f7": {
   "s": "Gồm Lean Management, White, Yellow, Green và Black Belt - kiến thức nâng cao để lãnh đạo dự án và tạo tác động kinh doanh lớn.",
   "t": "Includes Lean Management, White, Yellow, Green and Black Belt - advanced knowledge to lead projects and create major business impact."
@@ -7814,6 +8122,10 @@
  "7a306d23abed80bd": {
   "s": "🏭 Case study thực tế: Toyota Georgetown (Mỹ) ứng dụng A3 cho vấn đề tỷ lệ lỗi sơn tăng đột biến 2,3% trên dòng Camry. Thay vì họp liên tục nhiều ngày, team hoàn thành A3 trong 48 giờ - phát hiện nguyên nhân gốc rễ là dao động nhiệt độ phòng sơn vào ca đêm. Sau khi chuẩn hóa nhiệt độ: lỗi giảm 78% trong 3 tuần.",
   "t": "🏭 A real case study: Toyota Georgetown (USA) used A3 on a sudden 2.3% spike in paint defects on the Camry line. Instead of days of meetings, the team completed the A3 in 48 hours - finding the root cause was temperature fluctuation in the paint booth on the night shift. After standardising the temperature, defects fell by 78% in 3 weeks."
+ },
+ "7a39a70b09d69be0": {
+  "s": "5 nguyên lý của Lean",
+  "t": "The 5 principles of Lean"
  },
  "7a41a474de24b47e": {
   "s": "DFMEA và PFMEA - hai góc nhìn",
@@ -7846,6 +8158,10 @@
  "7ab74487d0934611": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Xbar-R hoặc Xbar-S: dữ liệu liên tục theo nhóm con 2-10 mẫu (ví dụ 5 đôi mỗi 2 giờ).</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Xbar-R or Xbar-S: continuous data in subgroups of 2-10 samples (e.g. 5 pairs every 2 hours).</span>"
+ },
+ "7ac552d60eb04135": {
+  "s": "Lean tập trung vào tốc độ và dòng chảy: loại bỏ lãng phí để quy trình nhanh và gọn. Six Sigma tập trung vào độ ổn định và chất lượng: dùng dữ liệu và thống kê để giảm biến động, giảm lỗi. Lean Six Sigma kết hợp cả hai, dùng quy trình DMAIC để giải quyết các vấn đề phức tạp cần phân tích dữ liệu.",
+  "t": "Lean focuses on speed and flow: removing waste so processes are fast and lean. Six Sigma focuses on stability and quality: using data and statistics to reduce variation and defects. Lean Six Sigma combines the two, using the DMAIC process to solve complex problems that need data analysis."
  },
  "7acf9b270d6ffbd5": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Tỷ lệ tai nạn lao động: giảm 90%+</span>",
@@ -7939,6 +8255,10 @@
   "s": "Nghiên cứu nhà cung cấp công cụ, tự động hóa và giảm lãng phí; giám sát, phân tích máy tại hiện trường, tối ưu mặt bằng và cân bằng tải; xây dựng, phê duyệt quy trình và dẫn dắt chế tạo mẫu.",
   "t": "Researched tooling suppliers, automation and waste reduction; monitored and analysed machines on the shop floor, optimised layout and line balancing; developed and validated processes and led prototyping."
  },
+ "7be9fdc268c6cd40": {
+  "s": "Lộ trình học Lean Six Sigma gợi ý",
+  "t": "A suggested Lean Six Sigma learning path"
+ },
  "7bfbc88a4bf58d7e": {
   "s": "Buổi trải nghiệm game mô phỏng sản xuất",
   "t": "Production simulation game experience session"
@@ -7966,6 +8286,10 @@
  "7c30b860ed20fd2a": {
   "s": "Kaizen: Đột phá lớn đến từ những cải tiến nhỏ mỗi ngày | Góc tri thức WISE Academy",
   "t": "Kaizen: big breakthroughs come from small improvements every day | WISE Academy Knowledge Hub"
+ },
+ "7c367bda0d7682a6": {
+  "s": "Six Sigma là phương pháp quản lý chất lượng dựa trên dữ liệu, được Motorola phát triển từ giữa những năm 1980 và trở nên nổi tiếng khi General Electric áp dụng trên toàn tập đoàn vào cuối những năm 1990. Sigma là ký hiệu độ lệch chuẩn trong thống kê, đo mức độ biến động của một quá trình.",
+  "t": "Six Sigma is a data-driven quality management method developed by Motorola in the mid-1980s, which became famous when General Electric rolled it out across the whole group in the late 1990s. Sigma is the statistical symbol for standard deviation, which measures how much a process varies."
  },
  "7c48d99bcbf97cb9": {
   "s": "Nguyễn Hoàng Sơn | WISE Academy Expert",
@@ -8543,6 +8867,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Biến động thống kê (Statistical Fluctuations): không công đoạn nào cho ra kết quả giống hệt nhau mỗi lần - luôn có dao động nhanh chậm ngẫu nhiên.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Statistical Fluctuations: no process gives exactly the same result every time - there is always random variation in speed.</span>"
  },
+ "84bc77892746feaa": {
+  "s": "Có. Doanh nghiệp vừa và nhỏ thường triển khai Lean nhanh hơn vì quy trình ngắn, ra quyết định gọn. Nên bắt đầu từ 5S, quản lý trực quan và giảm tồn kho, vì các công cụ này tốn ít chi phí nhưng thấy kết quả sớm.",
+  "t": "Yes. Small and medium-sized businesses often implement Lean faster because their processes are shorter and decisions are quicker. Start with 5S, visual management and inventory reduction, as these tools cost little and show results early."
+ },
  "84c05592ef94a458": {
   "s": "Mỗi phản ứng đó là sự kết hợp giữa:",
   "t": "Each of these reactions is a combination of:"
@@ -8562,6 +8890,10 @@
  "84d5effe45843363": {
   "s": "Ba ý tưởng tại một nhà máy giày: giảm lỗi hở keo (COPQ khoảng 2 tỷ đồng/năm, dữ liệu sẵn có), giảm thời gian chuyển đổi mã hàng ở máy ép (tác động năng lực sản xuất, dữ liệu phải thu thập mới), số hoá báo cáo ca (lợi ích chủ yếu là soft savings). Sau khi chấm điểm, dự án hở keo đứng đầu và được chọn làm dự án Green Belt; dự án chuyển đổi mã hàng được đưa vào danh sách chờ quý sau.",
   "t": "Three ideas at a footwear factory: reducing glue-gap defects (COPQ of around VND 2 billion/year, data available), reducing changeover time on the presses (impact on capacity, data to be collected from scratch), and digitalising shift reports (mainly soft savings). After scoring, the glue-gap project came out on top and was chosen as a Green Belt project; the changeover project was put on the waiting list for the next quarter."
+ },
+ "84ebe75eaeca12dc": {
+  "s": "Lean Six Sigma là gì? DMAIC, các cấp đai và lộ trình chứng nhận quốc tế",
+  "t": "What is Lean Six Sigma? DMAIC, the belt levels and the path to international certification"
  },
  "84f8e7e0439d424a": {
   "s": "Sản xuất giày thể thao",
@@ -8694,6 +9026,10 @@
  "86d89b263a60d1aa": {
   "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Công thức</span>",
   "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>The formula</span>"
+ },
+ "86e7d8aee409097b": {
+  "s": "Khi chọn chương trình chứng nhận, nên xem xét ba yếu tố: tổ chức cấp chứng nhận có được kiểm định độc lập hay không, chương trình có yêu cầu dự án thực tế hay chỉ thi lý thuyết, và chứng nhận có được công nhận rộng rãi hay không.",
+  "t": "When choosing a certification programme, consider three things: whether the certifying body is independently accredited, whether the programme requires a real project or only a theory exam, and whether the certification is widely recognised."
  },
  "86f3fa31908cf6b7": {
   "s": "Giám đốc nhà máy sản xuất kem Monterosa",
@@ -8859,6 +9195,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Trên 30%: không chấp nhận, cần cải thiện hệ thống đo.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Above 30%: not acceptable; the measurement system must be improved.</span>"
  },
+ "899f5fcabc9c162d": {
+  "s": "<a href=\"#lean-là-gì\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Lean là gì?</a><a href=\"#nguồn-gốc-của-lean\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Nguồn gốc của Lean</a><a href=\"#5-nguyên-lý-của-lean\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">5 nguyên lý của Lean</a><a href=\"#8-loại-lãng-phí-trong-lean\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">8 loại lãng phí trong Lean</a><a href=\"#các-công-cụ-lean-cốt-lõi\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Các công cụ Lean cốt lõi</a><a href=\"#lợi-ích-khi-áp-dụng-lean\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Lợi ích khi áp dụng Lean</a><a href=\"#lean-khác-six-sigma-và-lean-six-sigma-như-thế-nào\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Lean khác Six Sigma và Lean Six Sigma như thế nào?</a><a href=\"#lộ-trình-áp-dụng-lean-cho-doanh-nghiệp-việt-nam\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Lộ trình áp dụng Lean cho doanh nghiệp Việt Nam</a><a href=\"#câu-hỏi-thường-gặp-về-lean\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Câu hỏi thường gặp về Lean</a>",
+  "t": "<a href=\"#lean-là-gì\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">What is Lean?</a><a href=\"#nguồn-gốc-của-lean\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">The origins of Lean</a><a href=\"#5-nguyên-lý-của-lean\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">The 5 principles of Lean</a><a href=\"#8-loại-lãng-phí-trong-lean\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">The 8 wastes in Lean</a><a href=\"#các-công-cụ-lean-cốt-lõi\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Core Lean tools</a><a href=\"#lợi-ích-khi-áp-dụng-lean\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">The benefits of Lean</a><a href=\"#lean-khác-six-sigma-và-lean-six-sigma-như-thế-nào\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">How is Lean different from Six Sigma and Lean Six Sigma?</a><a href=\"#lộ-trình-áp-dụng-lean-cho-doanh-nghiệp-việt-nam\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">A Lean implementation roadmap for Vietnamese businesses</a><a href=\"#câu-hỏi-thường-gặp-về-lean\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Frequently asked questions about Lean</a>"
+ },
  "89a7b24037f2ab41": {
   "s": "# PHÂN LOẠI BIỂU ĐỒ HISTOGRAM",
   "t": "# TYPES OF HISTOGRAM"
@@ -8938,6 +9278,10 @@
  "8ab13f982e372fc5": {
   "s": "Liên hệ với chúng tôi để sắp xếp lịch làm việc trực tiếp với chuyên gia phù hợp nhất cho lĩnh vực của bạn.",
   "t": "Contact us to arrange a direct meeting with the expert best suited to your field."
+ },
+ "8ab799cfa999fdd7": {
+  "s": "Đào tạo Lean Six Sigma chuẩn quốc tế",
+  "t": "International Lean Six Sigma training"
  },
  "8abebbf67f87286b": {
   "s": "Trưởng nhóm Tự động hóa, Chuyên viên Lean tại Trung tâm Hiện đại hóa Sản xuất",
@@ -9059,6 +9403,10 @@
   "s": "Hoàng Minh Nghiệp | Chuyên gia WISE Academy",
   "t": "Hoang Minh Nghiep | WISE Academy Expert"
  },
+ "8c67d8913d1168a5": {
+  "s": "Bài viết này tổng hợp những điều cốt lõi nhất về Lean: nguồn gốc, 5 nguyên lý, 8 loại lãng phí, các công cụ thường dùng, lợi ích thực tế và lộ trình áp dụng phù hợp với doanh nghiệp Việt Nam.",
+  "t": "This article brings together the essentials of Lean: its origins, the 5 principles, the 8 wastes, the most widely used tools, the real benefits and an implementation roadmap suited to Vietnamese businesses."
+ },
  "8c773d5bc4c7f2a7": {
   "s": "TPM: Cuộc cách mạng từ khủng hoảng",
   "t": "TPM: a revolution born from crisis"
@@ -9078,6 +9426,10 @@
  "8cd91a5c2834f4e6": {
   "s": "Value Stream Mapping (VSM) là công cụ giúp bạn NHÌN THẤY điều đó.",
   "t": "Value Stream Mapping (VSM) is the tool that helps you SEE it."
+ },
+ "8ce96c70c866448a": {
+  "s": "Một quá trình đạt mức Six Sigma chỉ tạo ra khoảng 3,4 lỗi trên một triệu cơ hội. Con số này thể hiện mục tiêu: hiểu nguyên nhân gây biến động và kiểm soát chúng, thay vì kiểm tra và loại bỏ hàng lỗi ở cuối quy trình.",
+  "t": "A process running at Six Sigma produces only about 3.4 defects per million opportunities. The figure expresses the goal: understand the causes of variation and control them, rather than inspecting and rejecting defective products at the end of the process."
  },
  "8cea7761ca871147": {
   "s": "và diễn đạt nó bằng những con số, thì bạn mới thật sự biết điều gì đó về nó…",
@@ -9219,9 +9571,17 @@
   "s": "Biểu đồ Histogram là dạng biểu đồ cột thể hiện tần suất các giá trị dữ liệu liên tục. Mỗi cột biểu thị một nhóm hoặc khoảng giá trị tần suất dữ liệu. Histogram giúp nhận biết quy luật và biến thiên của các thông số. Biểu đồ hỗ trợ đánh giá và phân tích dữ liệu trực quan, khách quan.",
   "t": "A histogram is a bar chart showing the frequency of continuous data values. Each bar represents a group or range of values and how often the data falls in it. A histogram helps reveal the patterns and variation of parameters, and supports visual, objective evaluation and analysis of data."
  },
+ "8f29de8a397e646e": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Waiting (chờ đợi): người chờ máy, máy chờ người, công đoạn sau chờ công đoạn trước.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Waiting: people waiting for machines, machines waiting for people, one process waiting for the one before it.</span>"
+ },
  "8f53130c0e3382a4": {
   "s": "Hội Khoa học Tâm lý Giáo dục TP.HCM (2018)",
   "t": "Ho Chi Minh City Association of Educational Psychology (2018)"
+ },
+ "8f5802e4a5cea31c": {
+  "s": "Giải quyết vấn đề <span class=\"opacity-70\">(8)</span>",
+  "t": "Problem solving <span class=\"opacity-70\">(8)</span>"
  },
  "8f60fb997333b2ad": {
   "s": "WISE Academy | Tư vấn & Đào tạo Lean Six Sigma cho doanh nghiệp",
@@ -9234,6 +9594,10 @@
  "8f6f05910a3e382f": {
   "s": "Đào tạo Lean Six Sigma Green Belt, hợp tác cùng LSSI Global.",
   "t": "Lean Six Sigma Green Belt training, in partnership with LSSI Global."
+ },
+ "8f823b52431470b7": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Người xây dựng chương trình cải tiến toàn công ty: hướng tới Master Black Belt.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Those building a company-wide improvement programme: aim for Master Black Belt.</span>"
  },
  "8f830fd7dda2c36b": {
   "s": "Đào tạo và chứng nhận Lean Six Sigma Black Belt (BoK cập nhật theo ISO 13053-1, ISO 13053-2)",
@@ -9291,6 +9655,10 @@
   "s": "Bạn nhận ra loại lãng phí nào phổ biến nhất trong tổ chức mình? Comment nhé! 👇",
   "t": "Which type of waste do you see most in your organisation? Leave a comment! 👇"
  },
+ "9035f68fd41bc54f": {
+  "s": "Trong một quy trình sản xuất điển hình, thời gian thực sự gia công làm thay đổi sản phẩm thường chỉ chiếm một phần rất nhỏ tổng thời gian từ lúc nhận đơn đến lúc giao hàng. Phần còn lại là chờ đợi, vận chuyển, tồn kho, kiểm tra và sửa lỗi. Lean nhắm vào chính khoảng thời gian không tạo giá trị đó.",
+  "t": "In a typical production process, the time actually spent transforming the product is usually only a tiny share of the total time from order to delivery. The rest is waiting, transport, inventory, inspection and rework. Lean targets exactly that non-value-adding time."
+ },
  "903cf865291dd49a": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>I-MR: dữ liệu liên tục, mỗi lần đo một giá trị (ví dụ nhiệt độ lò mỗi giờ).</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>I-MR: continuous data, one value per measurement (e.g. oven temperature every hour).</span>"
@@ -9302,6 +9670,10 @@
  "905f1322f7edddfc": {
   "s": "STARBURST BRAINSTORMING - đặt câu hỏi trước khi vội trả lời | Góc tri thức WISE Academy",
   "t": "STARBURST BRAINSTORMING - ask questions before rushing to answers | WISE Academy Knowledge Hub"
+ },
+ "90878ee03f617b50": {
+  "s": "TPM &amp; Bảo trì <span class=\"opacity-70\">(5)</span>",
+  "t": "TPM &amp; Maintenance <span class=\"opacity-70\">(5)</span>"
  },
  "908e58b8552e8e02": {
   "s": "Thủy là chuyên gia tư vấn chuyên nghiệp của Kim Đăng Consulting. Cô ấy luôn thể hiện đam mê, sự tận tâm và tinh thần trách nhiệm trong công việc, trở thành thành viên không thể thiếu của đội ngũ. Những đóng góp của cô được công ty và đồng nghiệp đánh giá rất cao.",
@@ -9375,6 +9747,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Vẽ một đường ngang và chia thành các khoảng bằng nhau (ví dụ: 12 khoảng). Tổng chiều rộng các khoảng phải bằng khoảng biến thiên của dữ liệu.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Draw a horizontal line and divide it into equal intervals (for example 12). The total width of the intervals must equal the range of the data.</span>"
  },
+ "91b64eedc5449b42": {
+  "s": "8 loại lãng phí trong Lean",
+  "t": "The 8 wastes in Lean"
+ },
  "91cf7e90c548eaa3": {
   "s": "🔵 **O - Overproduction (Sản xuất thừa)**",
   "t": "🔵 **O - Overproduction**"
@@ -9430,6 +9806,10 @@
  "92e9c6e285c4c1ba": {
   "s": "SIPOC giải quyết vấn đề đó trong 30 phút.",
   "t": "SIPOC solves that in 30 minutes."
+ },
+ "92f095beac1d3641": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Control (Kiểm soát): chuẩn hoá cách làm mới, lập kế hoạch kiểm soát để kết quả không bị trượt lại.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Control: standardise the new way of working and set up a control plan so the results do not slip back.</span>"
  },
  "92fc2f1449b159cf": {
   "s": "❌ Cuộc họp đứng",
@@ -9514,6 +9894,10 @@
  "944d503bf258d07b": {
   "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>3 lợi ích thực tế của Standard Work</span>",
   "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>3 practical benefits of Standard Work</span>"
+ },
+ "94546e5d5521ad92": {
+  "s": "WISE Academy có các chương trình đào tạo Lean thực chiến cho chuyên viên, quản lý và lãnh đạo, từ Lean Fundamental, 5S, TPM, VSM đến Lean Leadership, kết hợp huấn luyện ngay tại hiện trường doanh nghiệp.",
+  "t": "WISE Academy offers hands-on Lean training for specialists, managers and leaders, from Lean Fundamentals, 5S, TPM and VSM to Lean Leadership, combined with coaching on the client's own shop floor."
  },
  "9462f67fb853ab44": {
   "s": "Kanban: Quản lý luồng công việc trực quan | Góc tri thức WISE Academy",
@@ -9634,6 +10018,10 @@
  "96206054510c0ba7": {
   "s": "🐟 Fishbone Diagram - còn gọi là Ishikawa Diagram hay Cause & Effect Diagram.",
   "t": "🐟 Fishbone Diagram - also called the Ishikawa Diagram or Cause & Effect Diagram."
+ },
+ "962547e50ecaefec": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Transportation (vận chuyển): di chuyển vật tư, bán thành phẩm không cần thiết giữa các khu vực.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Transportation: unnecessary movement of materials and work in progress between areas.</span>"
  },
  "9645a3b468650e87": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Chạy thử theo thứ tự ngẫu nhiên, ghi nhận đầy đủ điều kiện.</span>",
@@ -9794,6 +10182,10 @@
  "98a4d876c5df2f5b": {
   "s": "Trong môi trường biến động, phức tạp và khó đoán định (VUCA), doanh nghiệp cần một hệ thống Đào tạo & Phát triển (L&D) bài bản: năng lực cốt lõi gắn với chiến lược, đội ngũ lãnh đạo kế cận vững vàng, nhân viên gắn kết và một văn hóa cải tiến liên tục.",
   "t": "In a volatile, complex and uncertain (VUCA) environment, the business needs a structured Learning & Development (L&D) system: core competencies linked to strategy, a strong succession of leaders, engaged employees and a culture of continuous improvement."
+ },
+ "98a547c3b984910f": {
+  "s": "Lean nhóm các hoạt động không tạo giá trị thành 8 loại lãng phí, thường được nhớ bằng từ viết tắt DOWNTIME:",
+  "t": "Lean groups non-value-adding activities into 8 wastes, often remembered by the acronym DOWNTIME:"
  },
  "98acbf6fba77edab": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Kiểm tra cuối chuyền - biện pháp kém hiệu quả nhất.</span>",
@@ -10043,6 +10435,10 @@
   "s": "Có thể đảo trật tự để triển khai 5S được không?",
   "t": "Can the order of 5S be changed during implementation?"
  },
+ "9c9fc68678ff5602": {
+  "s": "<span>Lean &amp; Chuỗi giá trị</span><span class=\"text-xs tabular-nums text-[#486581]\">38</span>",
+  "t": "<span>Lean &amp; Value Stream</span><span class=\"text-xs tabular-nums text-[#486581]\">38</span>"
+ },
  "9ca110a24f57b83f": {
   "s": "Lớp trực tuyến theo lịch cùng giảng viên.",
   "t": "Scheduled live online classes with a facilitator."
@@ -10143,6 +10539,10 @@
   "s": "🔑 Điểm quan trọng: Standard Work không phải SOP tĩnh. Nó là \"tiêu chuẩn hiện tại tốt nhất\" - và khi có cải tiến, tiêu chuẩn được cập nhật. Đây là sự khác biệt căn bản giữa Standard Work và ISO procedures truyền thống.",
   "t": "🔑 Key point: Standard Work is not a static SOP. It is the \"current best standard\" - and when improvements are made, the standard is updated. This is the fundamental difference between Standard Work and traditional ISO procedures."
  },
+ "9e0f9fd6b06384af": {
+  "s": "Lean Six Sigma là phương pháp cải tiến kết hợp hai hệ thống: Lean giúp quy trình nhanh và gọn bằng cách loại bỏ lãng phí, Six Sigma giúp quy trình ổn định và chính xác bằng cách giảm biến động dựa trên dữ liệu. Kết quả là doanh nghiệp vừa giao hàng nhanh hơn, vừa ít lỗi hơn, vừa giảm chi phí.",
+  "t": "Lean Six Sigma is an improvement method that combines two systems: Lean makes processes fast and lean by removing waste, and Six Sigma makes them stable and precise by reducing variation based on data. The result is a business that delivers faster, with fewer defects and at lower cost."
+ },
  "9e12db80e7aecddb": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Hoảng loạn và mất phương hướng (Get nervous and panic)</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Panicking and losing direction (Get nervous and panic)</span>"
@@ -10234,6 +10634,10 @@
  "9f87a547b2569e98": {
   "s": "The Toyota Way (4/15): Cân bằng khối lượng công việc (Heijunka) - hãy như Rùa, đừng như Thỏ",
   "t": "The Toyota Way (4/15): Level out the workload (Heijunka) - be the Tortoise, not the Hare"
+ },
+ "9f94053d0a7d5ff2": {
+  "s": "Lean có nhiều công cụ, nhưng doanh nghiệp không cần áp dụng tất cả cùng lúc. Các công cụ thường dùng nhất gồm:",
+  "t": "Lean has many tools, but a business does not need to apply them all at once. The most widely used are:"
  },
  "9f94f3a694a10fa6": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Nhờ bộ phận tài chính kiểm tra cách tính lợi ích - con số này sẽ bị hỏi lại ở mọi buổi review.</span>",
@@ -10358,6 +10762,10 @@
  "a12194d9e3abc892": {
   "s": "Dịch vụ tư vấn",
   "t": "Consulting services"
+ },
+ "a1223e286bbf7777": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Improve (Cải tiến): thiết kế, thử nghiệm và triển khai giải pháp, chứng minh hiệu quả bằng dữ liệu.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Improve: design, test and implement solutions, proving their effect with data.</span>"
  },
  "a152d7cd4dac1179": {
   "s": "Biết các mô-đun đào tạo - tư vấn phù hợp cho từng giai đoạn",
@@ -10583,6 +10991,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Maximum: 482. Giá trị lớn nhất trên trục tung là 482.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Maximum: 482. The largest value on the vertical axis is 482.</span>"
  },
+ "a3a477e1247cdf9e": {
+  "s": "WISE Academy là đối tác uỷ quyền chính thức của LSSI Global tại Việt Nam, đào tạo Lean Six Sigma Yellow Belt, Green Belt, Black Belt và Master Black Belt, có thể học trực tuyến hoặc trực tiếp và tổ chức lớp riêng tại doanh nghiệp.",
+  "t": "WISE Academy is the official authorised partner of LSSI Global in Vietnam, training Lean Six Sigma Yellow Belt, Green Belt, Black Belt and Master Black Belt, online or face to face, including in-house classes for companies."
+ },
  "a3a91d79c8588771": {
   "s": "Năm thành phần của SIPOC",
   "t": "The five elements of SIPOC"
@@ -10622,6 +11034,14 @@
  "a4236830d2c97cd3": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>OEE &gt; 85%: Đẳng cấp thế giới</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>OEE &gt; 85%: world class</span>"
+ },
+ "a4433a7790ddc257": {
+  "s": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">7</span>TPM - Quản lý năng suất thiết bị toàn phần<span class=\"text-xs font-medium text-[#486581]\">3 chương trình</span>",
+  "t": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">7</span>TPM: Total Productive Maintenance<span class=\"text-xs font-medium text-[#486581]\">3 programmes</span>"
+ },
+ "a44df848ca153572": {
+  "s": "Nguồn gốc của Lean",
+  "t": "The origins of Lean"
  },
  "a45662a4c6a703e7": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Performance hay hiệu suất thiết bị</span>",
@@ -11051,6 +11471,10 @@
   "s": "Trong phiên bản mới nhất, tác giả Jeffrey Liker cấu trúc lại 14 nguyên lý thành Mô hình 4P (Philosophy, Process, People, Problem Solving), tất cả xoay quanh một lõi trung tâm: Tư duy Khoa học - tiếp cận thách thức dựa trên thực tế, liên tục thử nghiệm và học hỏi lặp đi lặp lại (PDCA), thay vì vội vã áp đặt các giải pháp có sẵn.",
   "t": "In the latest edition, Jeffrey Liker restructured the 14 principles into the 4P Model (Philosophy, Process, People, Problem Solving), all revolving around a central core: Scientific Thinking - approaching challenges based on reality, constantly experimenting and learning iteratively (PDCA), rather than rushing to impose ready-made solutions."
  },
+ "aad28dbece34ef07": {
+  "s": "Các dự án Lean Six Sigma đi theo 5 giai đoạn DMAIC:",
+  "t": "Lean Six Sigma projects follow the 5 phases of DMAIC:"
+ },
  "aad49c8711206d27": {
   "s": "Lộ trình chuyển đổi",
   "t": "Transformation roadmap"
@@ -11159,6 +11583,10 @@
   "s": "GIZ và Cục Phát triển Doanh nghiệp (05/2023)",
   "t": "GIZ and the Agency for Enterprise Development (05/2023)"
  },
+ "ac68496f89d2d30a": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Measure (Đo lường): thu thập dữ liệu hiện trạng, kiểm tra hệ thống đo, tính năng lực quá trình.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Measure: collect data on the current state, validate the measurement system and calculate process capability.</span>"
+ },
  "ac83c76c75de1f9d": {
   "s": "I: Hồ sơ bệnh án, đơn thuốc, giấy tờ",
   "t": "I: Medical records, prescriptions, paperwork"
@@ -11247,6 +11675,10 @@
   "s": "Thủy là trưởng nhóm xuất sắc với kiến thức đặc biệt về hệ thống Lean và phát triển nguồn nhân lực. Kỹ năng điều phối lớp học đông người và cách trình diễn ngay tại hiện trường của cô thật tuyệt vời.",
   "t": "Thuy is an outstanding team leader with exceptional knowledge of Lean systems and human resource development. Her skill in facilitating large classes and her on-the-spot demonstrations on the shop floor are excellent."
  },
+ "ae10431b69d2e78a": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Master Black Belt: chuyên gia cấp cao nhất, xây dựng chiến lược cải tiến, đào tạo và hướng dẫn Black Belt.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Master Black Belt: the most senior expert, who builds the improvement strategy and trains and mentors Black Belts.</span>"
+ },
  "ae1b504b8c42f6c9": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Thúc đẩy văn hóa cải tiến liên tục:</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Fostering a culture of continuous improvement:</span>"
@@ -11271,6 +11703,10 @@
   "s": "Gage R&R (Repeatability & Reproducibility) định lượng bao nhiêu phần biến động quan sát được đến từ chính hệ thống đo, thay vì từ sự khác biệt thật giữa các sản phẩm. Nếu phần lớn biến động là do hệ thống đo, mọi kết luận về quy trình đều không đáng tin.",
   "t": "Gage R&R (Repeatability & Reproducibility) quantifies how much of the observed variation comes from the measurement system itself, rather than from real differences between products. If most of the variation is due to the measurement system, every conclusion about the process is unreliable."
  },
+ "ae6d41878df3b671": {
+  "s": "Các công cụ Lean cốt lõi",
+  "t": "Core Lean tools"
+ },
  "ae6e335719b4d801": {
   "s": "<span class=\"shrink-0 w-8 text-sm font-bold tabular-nums text-[#F76011]\">07</span><span class=\"text-[15px] leading-relaxed text-[#102A43] group-hover:text-[#002F5B] transition-colors\">Bình đẳng giới và phát triển lực lượng lao động (GEAR, IFC/ILO/Better Work)</span>",
   "t": "<span class=\"shrink-0 w-8 text-sm font-bold tabular-nums text-[#F76011]\">07</span><span class=\"text-[15px] leading-relaxed text-[#102A43] group-hover:text-[#002F5B] transition-colors\">Gender equality and workforce development (GEAR, IFC/ILO/Better Work)</span>"
@@ -11278,6 +11714,10 @@
  "ae7cb81428a0b77e": {
   "s": "Xem tất cả (",
   "t": "View all ("
+ },
+ "ae844cab1a634193": {
+  "s": "Lean khác Six Sigma và Lean Six Sigma như thế nào?",
+  "t": "How is Lean different from Six Sigma and Lean Six Sigma?"
  },
  "ae8ae53cfd7f2c02": {
   "s": "Kỹ sư Kỹ thuật Nhiệt năng",
@@ -11591,6 +12031,10 @@
   "s": "Lấy mẫu tốt quan trọng hơn lấy mẫu nhiều",
   "t": "Sampling well matters more than sampling a lot"
  },
+ "b37a0dc4b910a033": {
+  "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Học Lean Six Sigma ở đâu tại Việt Nam?</span>",
+  "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Where can I learn Lean Six Sigma in Vietnam?</span>"
+ },
  "b38d8d98ff284a29": {
   "s": "Rút ngắn thời gian chuyển đổi mã hàng mới (QCO) và chuyển đổi công cụ dụng cụ (SMED)",
   "t": "Shortening new-style changeovers (QCO) and tool changeovers (SMED)"
@@ -11674,6 +12118,10 @@
  "b4b401969b52f6d9": {
   "s": "Trần Thị Mỹ Hồng | WISE Academy Expert",
   "t": "Tran Thi My Hong | WISE Academy Expert"
+ },
+ "b4e53d49e781691a": {
+  "s": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">2</span>Kaizen mindset<span class=\"text-xs font-medium text-[#486581]\">2 chương trình</span>",
+  "t": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">2</span>Kaizen mindset<span class=\"text-xs font-medium text-[#486581]\">2 programmes</span>"
  },
  "b4fb82ca6abb59f8": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Dùng bảng đánh giá Kano để phân loại từng đặc tính dựa trên cặp câu trả lời.</span>",
@@ -12075,6 +12523,10 @@
   "s": "[Tài liệu miễn phí] Poster Lean Six Sigma",
   "t": "[Free resource] Lean Six Sigma Poster"
  },
+ "badd7cddb1b23f85": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Non-utilized talent (không tận dụng năng lực con người): không lắng nghe ý tưởng cải tiến của người trực tiếp làm việc.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Non-utilized talent: not listening to the improvement ideas of the people who do the work.</span>"
+ },
  "baedd21185e0ac2c": {
   "s": "Nhiều nhà máy chỉ tính chi phí chất lượng bằng số hàng phế phẩm. Thực tế, các nghiên cứu về chất lượng thường ước tính chi phí của chất lượng kém (COPQ) có thể chiếm tới 15-25% doanh thu ở các doanh nghiệp chưa có hệ thống quản lý tốt - phần lớn bị che giấu trong thời gian làm lại, kiểm tra thừa, tăng ca và khách hàng mất niềm tin.",
   "t": "Many plants count quality costs only as scrap. In reality, quality studies often estimate that the cost of poor quality (COPQ) can reach 15-25% of revenue in companies without a good management system - most of it hidden in rework time, extra inspection, overtime and lost customer trust."
@@ -12098,6 +12550,10 @@
  "bba3e62f229ab02d": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Dừng lại ở bốn ô mà không chuyển thành chiến lược và hành động.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Stopping at the four quadrants without turning them into strategy and action.</span>"
+ },
+ "bbb44db05e19a9a6": {
+  "s": "Xem khoá Lean Six Sigma",
+  "t": "View Lean Six Sigma courses"
  },
  "bbbf950bc780b20f": {
   "s": "Ngày viết: 02-06-2025",
@@ -12235,6 +12691,10 @@
   "s": "Mục tiêu dự án",
   "t": "Project objectives"
  },
+ "bdd5f3f14c024c56": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Motion (thao tác thừa): người lao động phải với, cúi, đi lại, tìm kiếm dụng cụ.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Motion: workers having to reach, bend, walk and search for tools.</span>"
+ },
  "bdd6f25a936343cf": {
   "s": "Ấn Độ",
   "t": "India"
@@ -12262,6 +12722,10 @@
  "be24348a1a83d690": {
   "s": "Ma trận chấm điểm có trọng số nhiều tiêu chí để so sánh và ưu tiên các dự án ứng viên.",
   "t": "A weighted multi-criteria scoring matrix for comparing and prioritising candidate projects."
+ },
+ "be376cdf88b09678": {
+  "s": "<span>5S &amp; Quản lý trực quan</span><span class=\"text-xs tabular-nums text-[#486581]\">5</span>",
+  "t": "<span>5S &amp; Visual management</span><span class=\"text-xs tabular-nums text-[#486581]\">5</span>"
  },
  "be473ec9c42e734e": {
   "s": "LIXIL (Long Đức, Bình Dương)",
@@ -12535,9 +12999,17 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>ȳ: Giá trị trung bình của biến Y.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>ȳ: the mean of variable Y.</span>"
  },
+ "c29cbb58d0eeaf4d": {
+  "s": "WISE Academy là đối tác uỷ quyền chính thức của LSSI Global (Lean Six Sigma Institute) tại Việt Nam. Chương trình của LSSI được Hội đồng Chứng nhận Six Sigma CSSC công nhận, gồm các cấp Yellow Belt, Green Belt, Black Belt và Master Black Belt, học theo ba hình thức: tự học trực tuyến, học trực tiếp hoặc lớp trực tuyến theo lịch, có giảng viên WISE Academy đồng hành và kèm cặp dự án thực tế tại doanh nghiệp.",
+  "t": "WISE Academy is the official authorised partner of LSSI Global (Lean Six Sigma Institute) in Vietnam. LSSI programmes are accredited by the Council for Six Sigma Certification (CSSC) and cover Yellow Belt, Green Belt, Black Belt and Master Black Belt, available in three formats: self-paced online, face to face or scheduled virtual live classes, with WISE Academy trainers supporting learners and coaching real projects in their companies."
+ },
  "c2a2585eeed9e83f": {
   "s": "Wise Academy là đối tác chính thức của LSSI, đảm bảo nội dung giảng dạy luôn cập nhật và có tính ứng dụng cao.",
   "t": "WISE Academy is an official partner of LSSI, ensuring the content is always up to date and highly practical."
+ },
+ "c2a42566df63678b": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Overproduction (sản xuất dư thừa): làm nhiều hơn hoặc sớm hơn nhu cầu, là lãng phí gây ra nhiều lãng phí khác.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Overproduction: making more, or earlier, than demand requires; the waste that causes many other wastes.</span>"
  },
  "c2aabd9662629297": {
   "s": "Nestlé, Vinamilk, CP Việt Nam, Vĩnh Hoàn, Lotte, NFC",
@@ -13095,6 +13567,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Coi Affinity Diagram là kết luận cuối cùng - thực ra đây mới là bước định hướng, cần dữ liệu để xác nhận.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Treating the Affinity Diagram as the final conclusion - it is only a direction-setting step that needs data to confirm.</span>"
  },
+ "cbb08ae22ffa6a23": {
+  "s": "Lấy chứng nhận Lean Six Sigma quốc tế LSSI",
+  "t": "Earn the international LSSI Lean Six Sigma certification"
+ },
  "cbbda13f8a8e6547": {
   "s": "Khảo sát hiện trạng",
   "t": "Assess the current state"
@@ -13118,6 +13594,10 @@
  "cc09816132d5b543": {
   "s": "Trung tâm Đào tạo Khu Công nghệ cao TP.HCM",
   "t": "Saigon Hi-Tech Park Training Centre"
+ },
+ "cc0fd6d87d00a2aa": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Sản xuất theo nhu cầu kéo: chỉ sản xuất khi khâu sau hoặc khách hàng thực sự cần, thay vì đẩy hàng theo kế hoạch rồi chất thành tồn kho.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Establish pull: produce only when the next process or the customer actually needs it, instead of pushing goods to a plan and piling up inventory.</span>"
  },
  "cc1f0aa1980a044e": {
   "s": "Mô hình Flow (dòng chảy) của Mihaly Csikszentmihalyi - Flow Theory: Being “In the Zone” | Góc tri thức WISE Academy",
@@ -13295,6 +13775,10 @@
   "s": "Kiểm nghiệm và quản lý chất lượng sản phẩm dệt",
   "t": "Textile product testing and quality management"
  },
+ "cf332f330e8bf51f": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Green Belt: dẫn dắt dự án DMAIC trong phạm vi bộ phận, sử dụng thành thạo công cụ phân tích dữ liệu. Đây là cấp đai phổ biến nhất với kỹ sư, chuyên viên và quản lý cấp trung.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Green Belt: leads DMAIC projects within a department and uses data analysis tools with confidence. This is the most common belt for engineers, specialists and middle managers.</span>"
+ },
  "cf33382f9b282e24": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Hệ số tương quan 0,82 cho thấy mối quan hệ tương quan thuận chặt chẽ.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>A correlation coefficient of 0.82 indicates a strong positive correlation.</span>"
@@ -13419,6 +13903,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Heijunka Box: Lịch sản xuất trực quan</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Heijunka Box: a visual production schedule</span>"
  },
+ "d0c353520cd2f4a8": {
+  "s": "Khi triển khai bài bản, doanh nghiệp thường thấy kết quả ở bốn nhóm chỉ số: năng suất lao động tăng, thời gian giao hàng rút ngắn, tồn kho và mặt bằng giảm, tỷ lệ lỗi giảm. Quan trọng hơn, Lean xây dựng đội ngũ biết tự phát hiện và giải quyết vấn đề, nên kết quả được duy trì thay vì quay về như cũ sau vài tháng.",
+  "t": "When Lean is implemented properly, businesses typically see results in four groups of indicators: higher labour productivity, shorter delivery lead times, less inventory and floor space, and lower defect rates. More importantly, Lean builds teams that can spot and solve problems themselves, so results are sustained instead of slipping back after a few months."
+ },
  "d0e2418a7e23756e": {
   "s": "Bạn sẽ làm khi dẫn dắt thay đổi tại một tổ chức?",
   "t": "What would you do when leading change in an organisation?"
@@ -13490,6 +13978,10 @@
  "d205eff82f15e584": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Ba nguyên tắc: ngẫu nhiên hoá thứ tự thử, lặp lại (replication) để ước lượng sai số, và khối (blocking) để tách ảnh hưởng của yếu tố nhiễu như ca làm việc hoặc lô nguyên liệu.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Three principles: randomise the run order, replicate to estimate error, and block to separate the effect of noise factors such as shift or material lot.</span>"
+ },
+ "d223305745e47828": {
+  "s": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">5</span>Chất lượng<span class=\"text-xs font-medium text-[#486581]\">2 chương trình</span>",
+  "t": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">5</span>Quality<span class=\"text-xs font-medium text-[#486581]\">2 programmes</span>"
  },
  "d22fb7a79d5f1a5a": {
   "s": "Lãnh đạo Lean (12)",
@@ -13682,6 +14174,10 @@
  "d52080d454476283": {
   "s": "<span class=\"shrink-0 w-7 h-7 rounded-full bg-[#F76011] text-white text-xs font-bold flex items-center justify-center\">L</span><span><strong class=\"text-[#002F5B]\">Lean là gì</strong>: Vì sao cần Lean và 5 nguyên lý Lean: giá trị, dòng giá trị, dòng chảy liên tục, hệ thống kéo và theo đuổi sự hoàn hảo.</span>",
   "t": "<span class=\"shrink-0 w-7 h-7 rounded-full bg-[#F76011] text-white text-xs font-bold flex items-center justify-center\">L</span><span><strong class=\"text-[#002F5B]\">What is Lean</strong>: <!-- -->Why Lean is needed and the 5 Lean principles: value, value stream, continuous flow, pull and the pursuit of perfection.</span>"
+ },
+ "d52f114365585e5f": {
+  "s": "Hơn 35 chuyên đề Lean thực chiến của WISE Academy: 5S, Kaizen, TPM, VSM, cân bằng chuyền, Lean Leadership, huấn luyện ngay tại hiện trường.",
+  "t": "More than 35 hands-on Lean programmes from WISE Academy: 5S, Kaizen, TPM, VSM, line balancing and Lean Leadership, coached on the shop floor."
  },
  "d54ecaa21f5cc3e5": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Xác định vấn đề và các nguyên nhân tiềm năng.</span>",
@@ -13891,6 +14387,10 @@
   "s": "Nguyễn Hoàng Sơn | Chuyên gia WISE Academy",
   "t": "Nguyen Hoang Son | WISE Academy Expert"
  },
+ "d949c238b1944a27": {
+  "s": "Lean Six Sigma phù hợp với kỹ sư sản xuất, kỹ sư chất lượng, kỹ sư công nghiệp, quản lý sản xuất, quản lý chuỗi cung ứng, nhân sự phụ trách cải tiến và cả khối văn phòng như tài chính, nhân sự, chăm sóc khách hàng. Với doanh nghiệp, đào tạo một nhóm Green Belt và Black Belt nòng cốt giúp hình thành đội ngũ tự giải quyết vấn đề, giảm phụ thuộc vào tư vấn bên ngoài.",
+  "t": "Lean Six Sigma suits production engineers, quality engineers, industrial engineers, production managers, supply chain managers, continuous improvement staff and office functions such as finance, HR and customer service. For a business, training a core group of Green Belts and Black Belts builds a team that solves its own problems and depends less on outside consultants."
+ },
  "d94a718d814cd711": {
   "s": "Chuyên gia Tự động hóa & Lean Manufacturing",
   "t": "Automation & Lean Manufacturing Expert"
@@ -14030,6 +14530,10 @@
  "db531fb0323cceea": {
   "s": "💡 Pillar quan trọng nhất để bắt đầu: Autonomous Maintenance.",
   "t": "💡 The most important pillar to start with: Autonomous Maintenance."
+ },
+ "db7d8e952ac259cc": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Làm mẫu tại một khu vực: chọn một chuyền hoặc một quy trình làm pilot, áp dụng 5S, quản lý trực quan, công việc chuẩn, cân bằng chuyền.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Build a model area: pick one line or process as a pilot and apply 5S, visual management, Standard Work and line balancing.</span>"
  },
  "db8cda579e9832eb": {
   "s": "CTQ TREE - dịch lời khách hàng thành con số đo được",
@@ -14266,6 +14770,10 @@
  "df1db8763b94a60a": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Làm một lần ở đầu dự án rồi cất đi.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Doing it once at the start of the project and then filing it away.</span>"
+ },
+ "df1ece8a727595eb": {
+  "s": "Đào tạo Lean doanh nghiệp: 5S, Kaizen, TPM",
+  "t": "Lean training for businesses: 5S, Kaizen, TPM"
  },
  "df22a19c86feb5d7": {
   "s": "Lean UX là một quyển sách quan trọng đối với các nhà phát triển sản phẩm, giúp họ áp dụng phương pháp Lean vào trải nghiệm người dùng (UX) của sản phẩm. Tác giả Jeff Gothelf đưa ra một phương pháp mới, giúp các nhà thiết kế, nhà phát triển và các thành viên khác trong nhóm sản phẩm làm việc cùng nhau để tạo ra sản phẩm mang tính đột phá và hướng đến khách hàng.",
@@ -14623,6 +15131,10 @@
   "s": "The Goal (1/7): Mục tiêu thực sự của một doanh nghiệp là gì?",
   "t": "The Goal (1/7): What is the real goal of a business?"
  },
+ "e3fa8ea77500da57": {
+  "s": "Quy trình DMAIC: xương sống của Lean Six Sigma",
+  "t": "DMAIC: the backbone of Lean Six Sigma"
+ },
  "e3fb2608c4a71d79": {
   "s": "Chuyên gia Tư vấn · Lean Management Consultant",
   "t": "Consultant · Lean Management Consultant"
@@ -14630,6 +15142,10 @@
  "e40d89dd0cb1a4f4": {
   "s": "5S không còn là dọn dẹp mà trở thành cách làm việc hiệu quả và an toàn của cả đội ngũ kho vận.",
   "t": "5S is no longer just tidying up: it has become an efficient and safe way of working for the whole warehouse team."
+ },
+ "e412fc8aba7a7146": {
+  "s": "Lean là phương thức quản trị vận hành tập trung tạo ra giá trị cho khách hàng và loại bỏ mọi lãng phí. Bài viết giải thích Lean là gì, 5 nguyên lý, 8 loại lãng phí, các công cụ cốt lõi và lộ trình áp dụng Lean cho doanh nghiệp Việt Nam.",
+  "t": "Lean is a way of managing operations that focuses on creating value for the customer and removing every form of waste. This article explains what Lean is, its 5 principles, the 8 wastes, the core tools and a roadmap for applying Lean in Vietnamese businesses."
  },
  "e44061b526064c75": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Y = kết quả muốn tối ưu (doanh số, chất lượng, thời gian giao hàng...)</span>",
@@ -14659,6 +15175,10 @@
   "s": "Sự chuyển đổi sang mô hình “kéo” có thể được thúc đẩy bằng cách di chuyển quá trình sản xuất gần hơn đến khu vực gần nơi tiêu thụ hoặc trong nước, cho phép sản xuất trong ngày và giao hàng trong ngày tiếp theo. Điều này khác xa so với quá khứ khi thời gian sản xuất từ thiết kế đến bán lẻ được tính bằng số tuần thay vì giờ. Theo một nghiên cứu của Goldman Sachs, có một mối tương quan nghịch trực tiếp giữa thời gian dẫn đầu chuỗi cung ứng và tăng trưởng doanh số tương tự. Tương tự, các nhà điều hành ngành dệt may mong đợi sự phát triển của gần nơi tiêu thụ. Theo kết quả khảo sát gần đây của McKinsey, 60% các nhà quản lý mua sắm đồ may dự kiến ​​hơn 20% khối lượng mua sắm của họ sẽ từ khu vực gần nơi tiêu thụ vào năm 2025 (theo triển lãm).",
   "t": "The shift to a “pull” model can be accelerated by moving production closer to or within the consumption region, enabling same-day production and next-day delivery. This is a far cry from the past, when production time from design to retail was measured in weeks rather than hours. According to a Goldman Sachs study, there is a direct inverse correlation between supply chain lead time and like-for-like sales growth. Likewise, apparel executives expect nearshoring to grow. According to a recent McKinsey survey, 60% of apparel sourcing managers expect more than 20% of their sourcing volume to come from nearshore regions by 2025 (see exhibit)."
  },
+ "e48aa5b98c5859ba": {
+  "s": "Xem chương trình đào tạo Lean",
+  "t": "View Lean training programmes"
+ },
  "e4a19608f8f2986a": {
   "s": "Quyển sách này cung cấp cho độc giả một số kỹ thuật quan trọng để áp dụng Lean trong phát triển phần mềm, như giá trị khách hàng, tối ưu hoá quy trình, loại bỏ lãng phí, và xây dựng chất lượng sản phẩm. Tác giả chia sẻ những kinh nghiệm thực tế của mình, giúp người đọc hiểu rõ hơn về cách áp dụng các nguyên tắc Lean trong phát triển phần mềm.",
   "t": "The book gives readers several important techniques for applying Lean in software development, such as customer value, process optimisation, waste elimination and building product quality. The authors share their practical experience, helping readers better understand how to apply Lean principles in software development."
@@ -14674,6 +15194,10 @@
  "e4afa5b384ac5ea7": {
   "s": "Theo yêu cầu Doanh nghiệp (In-house)",
   "t": "Tailored to your company (in-house)"
+ },
+ "e4c47cdcdcfd6f95": {
+  "s": "Lean là phương thức quản trị vận hành tập trung vào một mục tiêu: tạo ra đúng giá trị khách hàng cần, với ít nguồn lực nhất, bằng cách liên tục nhận diện và loại bỏ lãng phí. Lean không phải một công cụ hay một dự án ngắn hạn, mà là cách cả tổ chức suy nghĩ, ra quyết định và cải tiến mỗi ngày.",
+  "t": "Lean is a way of managing operations built around one goal: delivering exactly the value customers need with the fewest resources, by continuously finding and removing waste. Lean is not a single tool or a short-term project; it is how the whole organisation thinks, makes decisions and improves every day."
  },
  "e4cee190436c00d4": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Ghi hậu quả (effect) đối với công đoạn sau và khách hàng; chấm S.</span>",
@@ -14738,6 +15262,10 @@
  "e5a77b03d9bf4b31": {
   "s": "Measure: quan sát baseline và độ ổn định. Improve: đánh giá hiệu quả thử nghiệm. Control: theo dõi duy trì. Công cụ liên quan: biểu đồ kiểm soát (SPC), Histogram, kế hoạch thu thập dữ liệu.",
   "t": "Measure: observe the baseline and stability. Improve: evaluate trial effectiveness. Control: monitor sustainment. Related tools: control charts (SPC), Histogram, data collection plan."
+ },
+ "e5c022d8e3de2f42": {
+  "s": "Đào tạo Lean cho doanh nghiệp",
+  "t": "Lean training for businesses"
  },
  "e5cdbc761a1eb179": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Chi phí phòng ngừa (Prevention): đào tạo, FMEA, bảo trì phòng ngừa, thiết kế chống sai lỗi. Đây là khoản \"đầu tư tốt\".</span>",
@@ -15054,6 +15582,10 @@
  "eabef47bd58afde9": {
   "s": "Bài toán của doanh nghiệp là <span class=\"text-[#F76011]\">điểm khởi đầu</span> của chúng tôi",
   "t": "Your business challenge is <span class=\"text-[#F76011]\">where we start</span>"
+ },
+ "eac3895bbbf9fc17": {
+  "s": "<strong class=\"text-[#002F5B]\">113</strong> bài viết",
+  "t": "<strong class=\"text-[#002F5B]\">113</strong> articles"
  },
  "ead4a6a9c66f7bae": {
   "s": "Toàn cầu",
@@ -15463,6 +15995,10 @@
   "s": "Không có con số \"30 mẫu\" dùng cho mọi trường hợp. Cỡ mẫu cần thiết phụ thuộc vào mức độ chính xác mong muốn (sai số cho phép E), mức độ tin cậy (thường 95%), mức biến động của dữ liệu (độ lệch chuẩn σ hoặc tỷ lệ p), và mục đích - ước lượng hay kiểm định sự khác biệt.",
   "t": "There is no \"30 samples\" figure that fits every case. The required sample size depends on the desired precision (margin of error E), the confidence level (usually 95%), the variability of the data (standard deviation σ or proportion p), and the purpose - estimation or testing for a difference."
  },
+ "f1c459e62dabcb4e": {
+  "s": "<span>Giải quyết vấn đề</span><span class=\"text-xs tabular-nums text-[#486581]\">8</span>",
+  "t": "<span>Problem solving</span><span class=\"text-xs tabular-nums text-[#486581]\">8</span>"
+ },
  "f1c56355d27042fc": {
   "s": "Bitron Electronic (Thanh Đảo)",
   "t": "Bitron Electronic (Thanh Dao)"
@@ -15759,6 +16295,10 @@
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Khi tên nhóm dài, dùng biểu đồ cột ngang cho dễ đọc.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>When group names are long, use a horizontal bar chart for readability.</span>"
  },
+ "f63606daba83958a": {
+  "s": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">6</span>Năng suất<span class=\"text-xs font-medium text-[#486581]\">6 chương trình</span>",
+  "t": "<span class=\"w-8 h-8 rounded-full bg-[#F76011] text-white text-sm font-bold flex items-center justify-center shrink-0\">6</span>Productivity<span class=\"text-xs font-medium text-[#486581]\">6 programmes</span>"
+ },
  "f652f44cd881ce3b": {
   "s": "<a href=\"#khi-nào-cần-dfss-thay-vì-dmaic\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Khi nào cần DFSS thay vì DMAIC</a><a href=\"#các-lộ-trình-dfss-phổ-biến\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Các lộ trình DFSS phổ biến</a><a href=\"#công-cụ-tiêu-biểu\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Công cụ tiêu biểu</a><a href=\"#ví-dụ-minh-hoạ\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Ví dụ minh hoạ</a><a href=\"#những-lỗi-thường-gặp\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Những lỗi thường gặp</a><a href=\"#mẹo-từ-chuyên-gia-wise\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Mẹo từ chuyên gia WISE Academy</a><a href=\"#liên-kết-với-dmaic\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Liên kết với DMAIC</a>",
   "t": "<a href=\"#khi-nào-cần-dfss-thay-vì-dmaic\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">When to use DFSS instead of DMAIC</a><a href=\"#các-lộ-trình-dfss-phổ-biến\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Common DFSS roadmaps</a><a href=\"#công-cụ-tiêu-biểu\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Key tools</a><a href=\"#ví-dụ-minh-hoạ\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">An illustrative example</a><a href=\"#những-lỗi-thường-gặp\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Common mistakes</a><a href=\"#mẹo-từ-chuyên-gia-wise\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Tips from WISE Academy experts</a><a href=\"#liên-kết-với-dmaic\" class=\"block py-1 text-[#486581] hover:text-[#C9500E] transition-colors leading-snug font-semibold text-xs\">Links with DMAIC</a>"
@@ -15827,6 +16367,10 @@
   "s": "Kỹ thuật gom nhóm im lặng (silent grouping) hàng chục ý tưởng rời rạc thành vài chủ đề chính.",
   "t": "A silent grouping technique that organises dozens of scattered ideas into a few main themes."
  },
+ "f786606312643843": {
+  "s": "Đọc: Lean là gì? Nguyên lý và cách áp dụng",
+  "t": "Read: What is Lean? Principles and how to apply them"
+ },
  "f78aadd66bfdb92f": {
   "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>5S và an toàn - Tạo ra sự ổn định cho sản xuất</span>",
   "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>5S and safety - creating stability for production</span>"
@@ -15846,6 +16390,10 @@
  "f7d69940c730eea2": {
   "s": "Thử thách TPM: Bảo trì năng suất toàn diện | Toolkit | WISE Academy",
   "t": "TPM Challenge: Total Productive Maintenance | Toolkit | WISE Academy"
+ },
+ "f7ef13863b279de5": {
+  "s": "Ở khu vực làm mẫu, kết quả đầu tiên thường thấy sau 2 đến 3 tháng. Để Lean trở thành văn hoá của cả tổ chức thường cần 1 đến 3 năm, tuỳ quy mô và mức độ cam kết.",
+  "t": "In a model area, first results usually appear after 2 to 3 months. Making Lean part of the culture of the whole organisation typically takes 1 to 3 years, depending on size and commitment."
  },
  "f8031092a5e173f3": {
   "s": "Dự án Huali Industrial Group",
@@ -15991,6 +16539,10 @@
   "s": "Gọn Gàng & Tiết Kiệm Chi Phí",
   "t": "Lean & Cost-Efficient"
  },
+ "fab0180b79ae6ca2": {
+  "s": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Lean có phù hợp với doanh nghiệp vừa và nhỏ không?</span>",
+  "t": "<span class=\"w-2 h-2 rounded-full bg-[#F76011]\"></span><span>Is Lean suitable for small and medium-sized businesses?</span>"
+ },
  "fad0623b35a6b297": {
   "s": "VCCI và GIZ (IHK), CHLB Đức (2021, 2022)",
   "t": "VCCI and GIZ (IHK), Germany (2021, 2022)"
@@ -16018,6 +16570,10 @@
  "fb1cd027df82963b": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Đánh dấu các nguyên nhân có khả năng cao dựa trên dữ liệu đã có hoặc quan sát Gemba.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Mark the likely causes based on existing data or Gemba observation.</span>"
+ },
+ "fb33f7f442f12871": {
+  "s": "Lean tập trung loại bỏ lãng phí để quy trình nhanh và gọn. Lean Six Sigma bổ sung phương pháp DMAIC và công cụ thống kê của Six Sigma để giảm biến động và lỗi, phù hợp với các vấn đề phức tạp cần phân tích dữ liệu.",
+  "t": "Lean focuses on removing waste so processes are fast and lean. Lean Six Sigma adds the DMAIC method and the statistical tools of Six Sigma to reduce variation and defects, which suits complex problems that need data analysis."
  },
  "fb3c618dd4b808d4": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Cơ hội (Opportunities) - bên ngoài: khách hàng yêu cầu chứng nhận chất lượng, xu hướng dịch chuyển đơn hàng, công nghệ giám sát giá rẻ.</span>",
@@ -16271,6 +16827,10 @@
   "s": "TPM: Khi người vận hành máy cũng là người bảo trì máy | Góc tri thức WISE Academy",
   "t": "TPM: when machine operators are also machine maintainers | WISE Academy Knowledge Hub"
  },
+ "fe6c6ea316d786ce": {
+  "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Vẽ chuỗi giá trị: nhìn toàn bộ các bước từ nguyên liệu đến tay khách hàng để thấy bước nào tạo giá trị, bước nào là lãng phí.</span>",
+  "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Map the value stream: look at every step from raw material to the customer to see which steps add value and which are waste.</span>"
+ },
  "fe74574f3c656efc": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Tính RPN / AP, xếp hạng, đề xuất hành động cho các mục ưu tiên, giao người phụ trách và thời hạn.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Calculate RPN / AP, rank, propose actions for priority items, assign owners and deadlines.</span>"
@@ -16310,6 +16870,10 @@
  "ff1e56a3e2cc2c57": {
   "s": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Dùng mẫu quá giống nhau, khiến %GRR bị đánh giá cao hơn thực tế.</span>",
   "t": "<span class=\"w-1.5 h-1.5 rounded-full bg-[#F76011] mt-2.5 shrink-0\"></span><span>Using samples that are too similar, which inflates %GRR above its real level.</span>"
+ },
+ "ff331cf77091da14": {
+  "s": "Một quy trình nhanh nhưng nhiều lỗi sẽ phải làm lại, còn một quy trình chính xác nhưng chậm và tồn kho cao vẫn tốn kém. Lean Six Sigma giải quyết cả hai vấn đề trong cùng một khung làm việc, với ngôn ngữ chung cho cả tổ chức.",
+  "t": "A process that is fast but full of defects has to redo its work, while a process that is precise but slow with high inventory is still costly. Lean Six Sigma solves both problems in one framework, with a common language for the whole organisation."
  },
  "ff4e9741ef57f430": {
   "s": "OEE: Máy móc của bạn thực sự hoạt động bao nhiêu % thời gian?",

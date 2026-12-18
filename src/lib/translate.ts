@@ -26,7 +26,8 @@ export const normalize = (s: string) => s.replace(/<!-- -->/g, "").replace(/[\u0
 export const keyOf = (text: string) => createHash("sha1").update(normalize(text)).digest("hex").slice(0, 16);
 
 const MODEL = () => process.env.CLAUDE_TRANSLATE_MODEL || "claude-sonnet-5-5";
-const DEV = process.env.NODE_ENV === "development";
+// I18N_LOCAL=1 gives a local production build (`next start`) the same file-based behaviour as `npm run dev`
+const DEV = process.env.NODE_ENV === "development" || process.env.I18N_LOCAL === "1";
 const ON_NETLIFY = Boolean(process.env.NETLIFY || process.env.NETLIFY_BLOBS_CONTEXT);
 
 async function blobStore() {

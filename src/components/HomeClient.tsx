@@ -153,6 +153,7 @@ export default function HomeClient({
         <div className="hero-enter max-w-6xl mx-auto px-4 sm:px-6 pt-20 pb-24 sm:pt-24 sm:pb-32 lg:pb-36">
           <div className="max-w-2xl">
             <h1 className="text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight leading-[1.1]">
+              <span className="block mb-4 text-sm sm:text-base font-semibold tracking-normal text-[#FF9A5C]">Đào tạo & tư vấn Lean, Lean Six Sigma</span>{" "}
               <span className="block">Tối ưu vận hành,</span>
               <span className="block">tăng năng suất,</span>
               <span className="block text-[#FF7A30]">giảm chi phí</span>

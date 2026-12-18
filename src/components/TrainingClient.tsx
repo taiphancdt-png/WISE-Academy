@@ -236,7 +236,7 @@ export default function TrainingClient({ courses: allCourses }: { courses: Cours
       <PageHero
         eyebrow="Chương trình đào tạo thực chiến"
         image="/images/projects/pouchen-group-khoa-dao-tao-lean-six-sigma-green-belt/photo_2.webp"
-        title={<>Đào tạo nâng cao năng suất & <span className="text-[#FF7A30]">tối ưu vận hành</span> doanh nghiệp</>}
+        title={<>Đào tạo <span className="text-[#FF7A30]">Lean</span> nâng cao năng suất & tối ưu vận hành doanh nghiệp</>}
         description="3 nhóm chương trình với hơn 35 chuyên đề: kỹ năng thực hành Lean tại hiện trường, năng lực lãnh đạo và Lean 4.0 tích hợp AI."
       />
 

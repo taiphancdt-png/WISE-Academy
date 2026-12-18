@@ -19,12 +19,15 @@ const sans = Be_Vietnam_Pro({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "WISE Academy | Tối ưu vận hành, năng suất, chất lượng",
+    default: "Đào tạo & tư vấn Lean, Lean Six Sigma | WISE Academy",
     template: "%s",
   },
   description:
-    "WISE Academy đồng hành cùng doanh nghiệp tối ưu vận hành, tăng năng suất và chất lượng bền vững qua tư vấn hiện trường và đào tạo Lean Six Sigma, 5S, TPM.",
+    "WISE Academy đào tạo, tư vấn Lean và Lean Six Sigma cho doanh nghiệp: 5S, Kaizen, TPM, VSM, Green Belt, Black Belt chuẩn LSSI, cải tiến tại hiện trường.",
   keywords: [
+    "Lean",
+    "đào tạo Lean",
+    "tư vấn Lean",
     "Lean Six Sigma",
     "đào tạo Lean Six Sigma",
     "Green Belt",
@@ -42,8 +45,8 @@ export const metadata: Metadata = {
   authors: [{ name: "WISE Academy" }],
   openGraph: {
     siteName: SITE_NAME,
-    title: "WISE Academy | Tối ưu vận hành, năng suất, chất lượng",
-    description: "WISE Academy đồng hành cùng doanh nghiệp tối ưu vận hành, tăng năng suất và chất lượng bền vững qua tư vấn hiện trường và đào tạo Lean Six Sigma, 5S, TPM.",
+    title: "Đào tạo & tư vấn Lean, Lean Six Sigma | WISE Academy",
+    description: "WISE Academy đào tạo, tư vấn Lean và Lean Six Sigma cho doanh nghiệp: 5S, Kaizen, TPM, VSM, Green Belt, Black Belt chuẩn LSSI, cải tiến tại hiện trường.",
     images: [OG_IMAGE],
     locale: "vi_VN",
     type: "website",

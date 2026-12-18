@@ -17,6 +17,29 @@ import articlesData from "@/data/articles.json";
 import type { Article } from "@/types";
 import MarkdownArticle from "@/components/MarkdownArticle";
 
+// Articles on these topics point to the Lean Six Sigma page; the rest point to the Lean training page.
+const SIX_SIGMA_TOPICS = new Set(["Six Sigma", "Công cụ chất lượng", "Giải quyết vấn đề"]);
+const PROGRAM_LINKS = {
+  lean: {
+    eyebrow: "Đào tạo Lean cho doanh nghiệp",
+    title: "Áp dụng Lean vào chính nhà máy của bạn",
+    text: "Hơn 35 chuyên đề Lean thực chiến của WISE Academy: 5S, Kaizen, TPM, VSM, cân bằng chuyền, Lean Leadership, huấn luyện ngay tại hiện trường.",
+    cta: "Xem chương trình đào tạo Lean",
+    href: "/dao-tao",
+    pillarSlug: "lean-la-gi",
+    pillarLabel: "Đọc: Lean là gì? Nguyên lý và cách áp dụng",
+  },
+  lss: {
+    eyebrow: "Đào tạo Lean Six Sigma chuẩn quốc tế",
+    title: "Lấy chứng nhận Lean Six Sigma quốc tế LSSI",
+    text: "WISE Academy là đối tác uỷ quyền của LSSI Global tại Việt Nam: Yellow Belt, Green Belt, Black Belt, Master Black Belt, có kèm cặp dự án thực tế.",
+    cta: "Xem khoá Lean Six Sigma",
+    href: "/dao-tao-lean-six-sigma",
+    pillarSlug: "lean-six-sigma-la-gi",
+    pillarLabel: "Đọc: Lean Six Sigma là gì? DMAIC và các cấp đai",
+  },
+};
+
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
@@ -107,6 +130,18 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                 { "@type": "ListItem", position: 3, name: article.title, item: articleUrl },
               ],
             },
+            ...(article.faq?.length
+              ? [
+                  {
+                    "@type": "FAQPage",
+                    mainEntity: article.faq.map((f) => ({
+                      "@type": "Question",
+                      name: f.q,
+                      acceptedAnswer: { "@type": "Answer", text: f.a },
+                    })),
+                  },
+                ]
+              : []),
           ],
         })}
       />
@@ -184,6 +219,31 @@ export default async function ArticleDetailPage({ params }: PageProps) {
             <div className="pt-2">
               <MarkdownArticle content={article.content} />
             </div>
+
+            {/* The matching program and pillar guide: internal links from every article to the pages we want to rank */}
+            {(() => {
+              const sixSigma = SIX_SIGMA_TOPICS.has(article.category) || (article.topics || []).includes("Six Sigma");
+              const p = sixSigma ? PROGRAM_LINKS.lss : PROGRAM_LINKS.lean;
+              const ownPillar = (article.slug || article.id) === p.pillarSlug;
+              return (
+                <aside className="mt-12 rounded-2xl border border-slate-200 bg-[#F8F9FA] p-6 sm:p-8">
+                  <p className="text-sm font-semibold text-[#C9500E]">{p.eyebrow}</p>
+                  <h3 className="mt-2 text-lg sm:text-xl font-semibold text-[#002F5B]">{p.title}</h3>
+                  <p className="mt-2 text-sm text-[#486581] leading-relaxed">{p.text}</p>
+                  <div className="mt-5 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6">
+                    <Link href={p.href} className="inline-flex items-center justify-center gap-2 bg-[#002F5B] hover:bg-[#F76011] text-white font-semibold text-sm px-6 py-3 rounded-full transition-colors">
+                      {p.cta}
+                      <ArrowUpRight className="w-4 h-4" />
+                    </Link>
+                    {!ownPillar && (
+                      <Link href={`/tri-thuc/${p.pillarSlug}`} className="text-sm font-semibold text-[#002F5B] underline decoration-[#F76011]/60 underline-offset-4 hover:text-[#C9500E]">
+                        {p.pillarLabel}
+                      </Link>
+                    )}
+                  </div>
+                </aside>
+              );
+            })()}
 
             {/* Post CTA Box */}
             <div className="mt-12 bg-[#002F5B] rounded-2xl p-6 sm:p-8 text-white space-y-4">
